@@ -10,6 +10,7 @@ from PIL import Image, ImageDraw, ImageEnhance, ImageFont
 TMDB_API_KEY = os.environ["TMDB_API_KEY"]
 GITHUB_REPO = os.environ.get("GITHUB_REPOSITORY", "97vkverma/Movies")
 RAW_BASE = f"https://raw.githubusercontent.com/{GITHUB_REPO}/main"
+BRAND_WATERMARK = "MOVIES ON DEMAND  •  TRAILER FRAME EDIT"  # Update if you rename your Page
 
 BASE_URL = "https://api.themoviedb.org/3"
 IMG_POSTER = "https://image.tmdb.org/t/p/w780"
@@ -105,6 +106,31 @@ def get_trailer_url(movie_id: int):
     except Exception:
         pass
     return None
+
+
+def get_movie_credits(movie_id: int) -> dict:
+    """Fetches director, top 3 cast, runtime, and rating for AI commentary scripts."""
+    try:
+        r = requests.get(
+            f"{BASE_URL}/movie/{movie_id}",
+            params={"api_key": TMDB_API_KEY, "append_to_response": "credits"},
+            timeout=15,
+        )
+        if r.status_code != 200:
+            return {"director": None, "cast": [], "runtime": None, "rating": None}
+        data = r.json()
+        crew = data.get("credits", {}).get("crew", [])
+        cast = data.get("credits", {}).get("cast", [])
+        director = next((c["name"] for c in crew if c.get("job") == "Director"), None)
+        top_cast = [c["name"] for c in cast[:3] if c.get("name")]
+        return {
+            "director": director,
+            "cast": top_cast,
+            "runtime": data.get("runtime"),
+            "rating": round(data["vote_average"], 1) if data.get("vote_average") else None,
+        }
+    except Exception:
+        return {"director": None, "cast": [], "runtime": None, "rating": None}
 
 
 def extract_trailer_frames(trailer_url: str, movie_id: str) -> list:
@@ -237,7 +263,7 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
 
     # Subtle bottom branding
     brand_font = load_font(26, bold=True)
-    d.text((60, 1865), "MOVIES ON DEMAND  •  TRAILER FRAME EDIT", fill=(160, 165, 180), font=brand_font)
+    d.text((60, 1865), BRAND_WATERMARK, fill=(160, 165, 180), font=brand_font)
 
     final_path = OUT_DIR / f"{movie['id']}_poster.jpg"
     canvas.save(final_path, "JPEG", quality=92)
@@ -259,6 +285,7 @@ def format_movie(m: dict, category: str, channel: str) -> dict:
     backdrop = f"{IMG_BACKDROP}{m['backdrop_path']}" if m.get("backdrop_path") else None
     ott = get_ott_provider(m["id"]) if channel == "OTT" else None
     trailer_url = get_trailer_url(m["id"])
+    details = get_movie_credits(m["id"])
 
     movie = {
         "id": mid,
@@ -268,6 +295,10 @@ def format_movie(m: dict, category: str, channel: str) -> dict:
         "category": category,
         "channel": channel,
         "ott_platform": ott,
+        "director": details["director"],
+        "cast": details["cast"],
+        "runtime": details["runtime"],
+        "rating": details["rating"],
         "overview": m.get("overview", ""),
         "trailer_url": trailer_url,
         "poster_url": tmdb_poster,
