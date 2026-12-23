@@ -1,0 +1,18 @@
+[
+  {
+    "id": "sample-1",
+    "title": "Sample Upcoming Movie",
+    "genres": ["Sci-Fi", "Thriller"],
+    "release_date": "2027-02-14",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "overview": "Starter record before first Actions sync.",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  }
+]
