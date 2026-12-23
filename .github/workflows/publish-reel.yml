@@ -7,14 +7,16 @@ on:
         description: "Movie ID from data/movies.json"
         required: true
         type: string
-      reel_path:
-        description: "Repo path to 5-10s MP4 reel (e.g. reels/12345.mp4)"
-        required: true
-        type: string
       caption:
         description: "Facebook Reel caption"
-        required: true
+        required: false
         type: string
+        default: ""
+      is_ai_generated:
+        description: "Set true if the Reel uses AI voiceover or synthetic audio/visuals"
+        required: false
+        type: boolean
+        default: true
 
 permissions:
   contents: write
@@ -23,21 +25,52 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-      - run: pip install requests
-      - env:
-          MOVIE_ID: ${{ inputs.movie_id }}
-          REEL_PATH: ${{ inputs.reel_path }}
-          CAPTION: ${{ inputs.caption }}
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Publish Reel via Meta Graph API (v27.0)
+        env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
-        run: python scripts/publish_facebook_reel.py
-      - name: Commit posted lock state
+          MOVIE_ID: ${{ github.event.inputs.movie_id }}
+          CAPTION: ${{ github.event.inputs.caption }}
+          IS_AI: ${{ github.event.inputs.is_ai_generated }}
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/movies.json
-          git diff --staged --quiet || (git commit -m "chore: lock posted state for movie ${{ inputs.movie_id }}" && git push)
+          set -e
+          VIDEO_PATH="reels/${MOVIE_ID}.mp4"
+          if [ ! -f "$VIDEO_PATH" ]; then
+            echo "Error: $VIDEO_PATH not found."
+            exit 1
+          fi
+
+          # 1. Start upload session
+          START_RES=$(curl -s -X POST "https://graph.facebook.com/v27.0/${FB_PAGE_ID}/video_reels" \
+            -H "Content-Type: application/json" \
+            -d "{\"upload_phase\":\"start\",\"access_token\":\"${FB_PAGE_ACCESS_TOKEN}\"}")
+
+          VIDEO_ID=$(echo "$START_RES" | jq -r '.video_id')
+          UPLOAD_URL=$(echo "$START_RES" | jq -r '.upload_url')
+
+          if [ -z "$VIDEO_ID" ] || [ "$VIDEO_ID" = "null" ]; then
+            echo "Start phase failed: $START_RES"
+            exit 1
+          fi
+
+          # 2. Upload MP4 binary
+          FILE_SIZE=$(stat -c%s "$VIDEO_PATH")
+          curl -s -X POST "$UPLOAD_URL" \
+            -H "Authorization: OAuth ${FB_PAGE_ACCESS_TOKEN}" \
+            -H "offset: 0" \
+            -H "file_size: ${FILE_SIZE}" \
+            --data-binary "@${VIDEO_PATH}" > /dev/null
+
+          # 3. Finish upload & publish with is_ai_generated flag
+          FINISH_RES=$(curl -s -X POST "https://graph.facebook.com/v27.0/${FB_PAGE_ID}/video_reels" \
+            -d "access_token=${FB_PAGE_ACCESS_TOKEN}" \
+            -d "video_id=${VIDEO_ID}" \
+            -d "upload_phase=finish" \
+            -d "video_state=PUBLISHED" \
+            -d "is_ai_generated=${IS_AI}" \
+            --data-urlencode "description=${CAPTION}")
+
+          echo "Publish response: $FINISH_RES"
