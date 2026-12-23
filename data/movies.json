@@ -7,10 +7,15 @@
       "Action",
       "Adventure"
     ],
-    "release_date": "2026-12-16",
+    "release_date": "2026-12-17",
+    "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
+    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1003596_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -20,56 +25,22 @@
     }
   },
   {
-    "id": "969681",
-    "title": "Spider-Man: Brand New Day",
+    "id": "1170608",
+    "title": "Dune: Part Three",
     "genres": [
       "Sci-Fi",
-      "Action",
-      "Adventure"
-    ],
-    "release_date": "2026-07-29",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him\u2014and the pressure of seeing his old friends move on without him\u2014sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "656908",
-    "title": "Ramayana: Rise of a Legend",
-    "genres": [
-      "Action",
-      "Adventure",
-      "Drama"
-    ],
-    "release_date": "2026-11-05",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1286656",
-    "title": "I Play Rocky",
-    "genres": [
       "Drama",
-      "Drama"
+      "Action"
     ],
-    "release_date": "2026-11-06",
+    "release_date": "2026-12-18",
+    "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role.",
+    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+    "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1170608_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -79,97 +50,21 @@
     }
   },
   {
-    "id": "1117898",
-    "title": "The Cat in the Hat",
-    "genres": [
-      "Animation",
-      "Drama",
-      "Adventure",
-      "Drama",
-      "Comedy"
-    ],
-    "release_date": "2026-10-31",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1381273",
-    "title": "Paper Tiger",
-    "genres": [
-      "Crime",
-      "Drama",
-      "Thriller"
-    ],
-    "release_date": "2026-11-13",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "791523",
-    "title": "Wildwood",
-    "genres": [
-      "Animation",
-      "Drama",
-      "Adventure"
-    ],
-    "release_date": "2026-10-22",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1765072",
-    "title": "You Can See Everything",
-    "genres": [
-      "Drama"
-    ],
-    "release_date": "2026-10-16",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1480276",
-    "title": "Inherit",
+    "id": "1675315",
+    "title": "Love Bite",
     "genres": [
       "Horror",
-      "Thriller",
-      "Drama"
+      "Comedy"
     ],
-    "release_date": "2026-11-19",
+    "release_date": "2026-12-18",
+    "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "Follows a wealthy family whose polished exterior begins to crack when an ancient centipede spirit infiltrates their bloodline.",
+    "overview": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival.",
+    "trailer_url": null,
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1675315_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -179,17 +74,22 @@
     }
   },
   {
-    "id": "1458099",
-    "title": "The Only Living Pickpocket in New York",
+    "id": "1881182",
+    "title": "Tholi Prema Katha",
     "genres": [
       "Drama",
-      "Thriller",
-      "Crime"
+      "Family",
+      "Romance"
     ],
-    "release_date": "2026-10-16",
+    "release_date": "2026-12-18",
+    "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+    "overview": "A couple on the same bus are caught in a crash after a diary slips from one of their hands. When the man wakes from a coma nearly a month later, the woman from his village acts as if she has never met him. As family pressure mounts and old memories clash with new suspicions, the truth behind the mystery slowly comes to light.",
+    "trailer_url": null,
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1881182_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/n9sf0ti3dsnoNdVrhBDaBT7gGQO.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -204,51 +104,17 @@
     "genres": [
       "Adventure",
       "Comedy",
-      "Drama",
-      "Action"
+      "Fantasy"
     ],
-    "release_date": "2026-12-23",
+    "release_date": "2026-12-31",
+    "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home\u2014as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1585239",
-    "title": "Club Kid",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ],
-    "release_date": "2026-11-04",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1422041",
-    "title": "LA BOLA NEGRA",
-    "genres": [
-      "Drama",
-      "Drama"
-    ],
-    "release_date": "2026-09-25",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "The intertwined lives of three men in three different eras, three lives intimately linked by sexuality and desire, pain, and legacy.",
+    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
+    "trailer_url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1260649_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -263,14 +129,17 @@
     "genres": [
       "Adventure",
       "Animation",
-      "Comedy",
-      "Drama",
-      "Sci-Fi"
+      "Comedy"
     ],
-    "release_date": "2026-12-23",
+    "release_date": "2027-01-01",
+    "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "Red faces his greatest challenge yet\u2014surviving fatherhood\u2026 while saving the world.",
+    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
+    "trailer_url": "https://www.youtube.com/watch?v=FjYzudbOzlY",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1300926_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -280,18 +149,220 @@
     }
   },
   {
-    "id": "1204680",
-    "title": "Coyote vs. Acme",
+    "id": "1145110",
+    "title": "King",
     "genres": [
-      "Comedy",
-      "Adventure",
-      "Drama",
-      "Animation"
+      "Action",
+      "Thriller"
     ],
-    "release_date": "2026-08-20",
+    "release_date": "2026-12-24",
+    "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
-    "overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation.",
+    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+    "trailer_url": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1145110_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1147572",
+    "title": "Narnia: The Magician's Nephew",
+    "genres": [
+      "Action",
+      "Fantasy",
+      "Family"
+    ],
+    "release_date": "2027-02-12",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
+    "trailer_url": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1147572_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1384758",
+    "title": "Ice Age: Boiling Point",
+    "genres": [
+      "Adventure",
+      "Animation",
+      "Family"
+    ],
+    "release_date": "2027-02-05",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
+    "trailer_url": "https://www.youtube.com/watch?v=uYtay82EPfk",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384758_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1214368",
+    "title": "Golmaal 5",
+    "genres": [
+      "Action",
+      "Comedy",
+      "Horror"
+    ],
+    "release_date": "2027-01-08",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
+    "trailer_url": "https://www.youtube.com/watch?v=lb8FebGKTIg",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1214368_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "940009",
+    "title": "Ray Gunn",
+    "genres": [
+      "Animation",
+      "Sci-Fi",
+      "Crime"
+    ],
+    "release_date": "2026-12-18",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": "Netflix",
+    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+    "trailer_url": "https://www.youtube.com/watch?v=oAmCTknTA6I",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/940009_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "656908",
+    "title": "Ramayana: Rise of a Legend",
+    "genres": [
+      "Action",
+      "Adventure",
+      "Fantasy"
+    ],
+    "release_date": "2026-12-17",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": null,
+    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
+    "trailer_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/656908_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1417487",
+    "title": "Chor Nikal Ke Bhaga 2",
+    "genres": [
+      "Action",
+      "Drama"
+    ],
+    "release_date": "2026-12-17",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": "Netflix",
+    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
+    "trailer_url": "https://www.youtube.com/watch?v=-ETeqJjZlKs",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1417487_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1384528",
+    "title": "O.M: Operation Mole",
+    "genres": [
+      "Crime",
+      "Action",
+      "Thriller"
+    ],
+    "release_date": "2026-12-18",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": "Netflix",
+    "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
+    "trailer_url": null,
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384528_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1457866",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "genres": [
+      "Thriller",
+      "Comedy",
+      "Drama"
+    ],
+    "release_date": "2026-12-23",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": null,
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "trailer_url": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1457866_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+    "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
       "reel_created": false,
