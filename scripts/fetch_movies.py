@@ -15,6 +15,7 @@ BRAND_WATERMARK = "MOVIES ON DEMAND  •  TRAILER FRAME EDIT"  # Update if you r
 BASE_URL = "https://api.themoviedb.org/3"
 IMG_POSTER = "https://image.tmdb.org/t/p/w780"
 IMG_BACKDROP = "https://image.tmdb.org/t/p/w1280"
+IMG_PROFILE = "https://image.tmdb.org/t/p/w500"
 
 OUT_DIR = Path("posters")
 OUT_DIR.mkdir(exist_ok=True)
@@ -37,9 +38,9 @@ GENRE_MAP = {
 }
 
 BADGE_COLORS = {
-    "Now in Cinema": (220, 38, 38),   # Red
-    "Upcoming": (37, 99, 235),        # Blue
-    "OTT Release": (147, 51, 234),    # Purple
+    "Now in Cinema": (220, 38, 38),
+    "Upcoming": (37, 99, 235),
+    "OTT Release": (147, 51, 234),
 }
 
 
@@ -108,8 +109,63 @@ def get_trailer_url(movie_id: int):
     return None
 
 
-def get_movie_credits(movie_id: int) -> dict:
-    """Fetches director, top 3 cast, runtime, and rating for AI commentary scripts."""
+def get_movie_backgrounds(movie_id: int, fallback_backdrop: str | None) -> list:
+    """Fetches up to 10 backdrop/scene images from the same movie."""
+    bgs = []
+    try:
+        r = requests.get(
+            f"{BASE_URL}/movie/{movie_id}/images",
+            params={"api_key": TMDB_API_KEY, "include_image_language": "en,null"},
+            timeout=15,
+        )
+        if r.status_code == 200:
+            for bd in r.json().get("backdrops", [])[:10]:
+                fp = bd.get("file_path")
+                if fp:
+                    url = f"{IMG_BACKDROP}{fp}"
+                    if url not in bgs:
+                        bgs.append(url)
+    except Exception:
+        pass
+    if fallback_backdrop and fallback_backdrop not in bgs:
+        bgs.insert(0, fallback_backdrop)
+    return bgs[:10]
+
+
+def get_person_images(person_id: int, primary_profile: str | None) -> list:
+    """Fetches up to 5 photo options for a single cast member."""
+    imgs = []
+    if primary_profile:
+        imgs.append(primary_profile)
+    try:
+        r = requests.get(
+            f"{BASE_URL}/person/{person_id}/images",
+            params={"api_key": TMDB_API_KEY},
+            timeout=10,
+        )
+        if r.status_code == 200:
+            for p in r.json().get("profiles", []):
+                fp = p.get("file_path")
+                if fp:
+                    url = f"{IMG_PROFILE}{fp}"
+                    if url not in imgs:
+                        imgs.append(url)
+                if len(imgs) >= 5:
+                    break
+    except Exception:
+        pass
+    return imgs[:5]
+
+
+def get_movie_details(movie_id: int) -> dict:
+    """Fetches director, up to 7 main characters (5 photos each), runtime, and rating."""
+    empty = {
+        "director": None,
+        "cast": [],
+        "characters": [],
+        "runtime": None,
+        "rating": None,
+    }
     try:
         r = requests.get(
             f"{BASE_URL}/movie/{movie_id}",
@@ -117,20 +173,37 @@ def get_movie_credits(movie_id: int) -> dict:
             timeout=15,
         )
         if r.status_code != 200:
-            return {"director": None, "cast": [], "runtime": None, "rating": None}
+            return empty
         data = r.json()
         crew = data.get("credits", {}).get("crew", [])
-        cast = data.get("credits", {}).get("cast", [])
+        cast_raw = data.get("credits", {}).get("cast", [])
         director = next((c["name"] for c in crew if c.get("job") == "Director"), None)
-        top_cast = [c["name"] for c in cast[:3] if c.get("name")]
+
+        top_cast_names = [c["name"] for c in cast_raw[:7] if c.get("name")]
+        characters = []
+        for c in cast_raw[:7]:
+            pid = c.get("id")
+            if not pid:
+                continue
+            primary = f"{IMG_PROFILE}{c['profile_path']}" if c.get("profile_path") else None
+            options = get_person_images(pid, primary)
+            if options:
+                characters.append({
+                    "id": str(pid),
+                    "actor": c.get("name", ""),
+                    "character": c.get("character", ""),
+                    "images": options,
+                })
+
         return {
             "director": director,
-            "cast": top_cast,
+            "cast": top_cast_names,
+            "characters": characters,
             "runtime": data.get("runtime"),
             "rating": round(data["vote_average"], 1) if data.get("vote_average") else None,
         }
     except Exception:
-        return {"director": None, "cast": [], "runtime": None, "rating": None}
+        return empty
 
 
 def extract_trailer_frames(trailer_url: str, movie_id: str) -> list:
@@ -198,7 +271,6 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
     """Combines trailer frames into a custom 1080x1920 vertical poster."""
     canvas = Image.new("RGB", (1080, 1920), (10, 10, 14))
 
-    # Hero frame (top ~66%)
     hero = Image.open(frames[0]).convert("RGB")
     hero = ImageEnhance.Contrast(hero).enhance(1.18)
     hero = ImageEnhance.Color(hero).enhance(1.15)
@@ -216,7 +288,6 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
     hero = hero.resize((1080, hero_h), Image.Resampling.LANCZOS)
     canvas.paste(hero, (0, 0))
 
-    # Secondary 2-frame trailer strip when 3 frames were extracted
     if len(frames) >= 3:
         for i, fp in enumerate(frames[1:3]):
             im = Image.open(fp).convert("RGB")
@@ -225,7 +296,6 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
             im = im.resize((536, 330), Image.Resampling.LANCZOS)
             canvas.paste(im, (i * 544, 1290))
 
-    # Dark cinematic gradient fade at bottom
     overlay = Image.new("RGBA", (1080, 1920), (0, 0, 0, 0))
     od = ImageDraw.Draw(overlay)
     for y in range(1180, 1920):
@@ -235,7 +305,6 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
     canvas = Image.alpha_composite(canvas.convert("RGBA"), overlay).convert("RGB")
     d = ImageDraw.Draw(canvas)
 
-    # Category Badge
     category = movie.get("category", "Upcoming")
     badge_text = category.upper()
     if movie.get("ott_platform"):
@@ -247,7 +316,6 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
     d.rounded_rectangle([54, 54, 54 + bw + 56, 124], radius=16, fill=badge_color)
     d.text((82, 70), badge_text, fill=(255, 255, 255), font=badge_font)
 
-    # Movie Title
     title_font = load_font(62, bold=True)
     title_lines = wrap_text(d, movie["title"], title_font, 960)
     y_cursor = 1650 if len(title_lines) == 2 else 1705
@@ -255,20 +323,17 @@ def build_vertical_poster(frames: list, movie: dict) -> str:
         d.text((60, y_cursor), line, fill=(255, 255, 255), font=title_font)
         y_cursor += 72
 
-    # Release Date + Genres
     meta_font = load_font(32, bold=False)
     genres_str = " • ".join(movie.get("genres", []))
     meta_text = f"{movie.get('release_date', '')}   |   {genres_str}" if genres_str else movie.get("release_date", "")
     d.text((60, 1815), meta_text, fill=(210, 215, 225), font=meta_font)
 
-    # Subtle bottom branding
     brand_font = load_font(26, bold=True)
     d.text((60, 1865), BRAND_WATERMARK, fill=(160, 165, 180), font=brand_font)
 
     final_path = OUT_DIR / f"{movie['id']}_poster.jpg"
     canvas.save(final_path, "JPEG", quality=92)
 
-    # Clean up temporary raw frames
     for fp in frames:
         try:
             fp.unlink()
@@ -285,7 +350,8 @@ def format_movie(m: dict, category: str, channel: str) -> dict:
     backdrop = f"{IMG_BACKDROP}{m['backdrop_path']}" if m.get("backdrop_path") else None
     ott = get_ott_provider(m["id"]) if channel == "OTT" else None
     trailer_url = get_trailer_url(m["id"])
-    details = get_movie_credits(m["id"])
+    details = get_movie_details(m["id"])
+    backgrounds = get_movie_backgrounds(m["id"], backdrop)
 
     movie = {
         "id": mid,
@@ -297,6 +363,8 @@ def format_movie(m: dict, category: str, channel: str) -> dict:
         "ott_platform": ott,
         "director": details["director"],
         "cast": details["cast"],
+        "characters": details["characters"],
+        "backgrounds": backgrounds,
         "runtime": details["runtime"],
         "rating": details["rating"],
         "overview": m.get("overview", ""),
@@ -328,21 +396,18 @@ def format_movie(m: dict, category: str, channel: str) -> dict:
 
 
 def main():
-    # 1. Now in Cinema (released in the last 7 days)
     now_cinema = discover({
         "with_release_type": "2|3",
         "release_date.gte": week_ago,
         "release_date.lte": today_str,
     })[:5]
 
-    # 2. Upcoming Cinema (tomorrow through next 90 days)
     upcoming_cinema = discover({
         "with_release_type": "2|3",
         "release_date.gte": tomorrow_str,
         "release_date.lte": next_90,
     })[:6]
 
-    # 3. OTT / Digital (released in last 7 days or coming in next 7 days)
     ott_movies = discover({
         "with_release_type": "4",
         "release_date.gte": week_ago,
