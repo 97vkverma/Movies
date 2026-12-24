@@ -11,6 +11,14 @@
     "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Joe Russo",
+    "cast": [
+      "Robert Downey Jr.",
+      "Chris Evans",
+      "Chris Hemsworth"
+    ],
+    "runtime": 152,
+    "rating": 6.6,
     "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
     "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1003596_poster.jpg",
@@ -36,10 +44,83 @@
     "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Denis Villeneuve",
+    "cast": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Jason Momoa"
+    ],
+    "runtime": 151,
+    "rating": 7.5,
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1170608_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1145110",
+    "title": "King",
+    "genres": [
+      "Action",
+      "Thriller"
+    ],
+    "release_date": "2026-12-24",
+    "category": "Now in Cinema",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Siddharth Anand",
+    "cast": [
+      "Shah Rukh Khan",
+      "Suhana Khan",
+      "Deepika Padukone"
+    ],
+    "runtime": 198,
+    "rating": null,
+    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
+    "trailer_url": "https://www.youtube.com/watch?v=6AEju7_sZxg",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1145110_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1504729",
+    "title": "Athimanoharam",
+    "genres": [
+      "Crime",
+      "Drama",
+      "Thriller"
+    ],
+    "release_date": "2026-12-24",
+    "category": "Now in Cinema",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Tharun Moorthy",
+    "cast": [
+      "Mohanlal",
+      "Meera Jasmine",
+      "Manoj K Jayan"
+    ],
+    "runtime": 180,
+    "rating": null,
+    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
+    "trailer_url": null,
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1504729_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -60,35 +141,18 @@
     "category": "Now in Cinema",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Selvin Raj Xavier",
+    "cast": [
+      "Santhanam",
+      "Aparna Das",
+      "Anandaraj"
+    ],
+    "runtime": 141,
+    "rating": null,
     "overview": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival.",
     "trailer_url": null,
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1675315_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1881182",
-    "title": "Tholi Prema Katha",
-    "genres": [
-      "Drama",
-      "Family",
-      "Romance"
-    ],
-    "release_date": "2026-12-18",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "A couple on the same bus are caught in a crash after a diary slips from one of their hands. When the man wakes from a coma nearly a month later, the woman from his village acts as if she has never met him. As family pressure mounts and old memories clash with new suspicions, the truth behind the mystery slowly comes to light.",
-    "trailer_url": null,
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1881182_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/n9sf0ti3dsnoNdVrhBDaBT7gGQO.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -110,10 +174,18 @@
     "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Jake Kasdan",
+    "cast": [
+      "Dwayne Johnson",
+      "Kevin Hart",
+      "Jack Black"
+    ],
+    "runtime": 121,
+    "rating": 7.6,
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "trailer_url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1260649_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -135,34 +207,18 @@
     "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "John Rice",
+    "cast": [
+      "Jason Sudeikis",
+      "Josh Gad",
+      "Rachel Bloom"
+    ],
+    "runtime": 96,
+    "rating": 6.4,
     "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "trailer_url": "https://www.youtube.com/watch?v=FjYzudbOzlY",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1300926_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1145110",
-    "title": "King",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "release_date": "2026-12-24",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-    "trailer_url": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1145110_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -184,6 +240,14 @@
     "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Greta Gerwig",
+    "cast": [
+      "David McKenna",
+      "Beatrice Campbell",
+      "Daniel Craig"
+    ],
+    "runtime": 0,
+    "rating": null,
     "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
     "trailer_url": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1147572_poster.jpg",
@@ -209,6 +273,14 @@
     "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "John Donkin",
+    "cast": [
+      "Ray Romano",
+      "John Leguizamo",
+      "Denis Leary"
+    ],
+    "runtime": 88,
+    "rating": null,
     "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
     "trailer_url": "https://www.youtube.com/watch?v=uYtay82EPfk",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384758_poster.jpg",
@@ -234,11 +306,51 @@
     "category": "Upcoming",
     "channel": "Cinema",
     "ott_platform": null,
+    "director": "Rohit Shetty",
+    "cast": [
+      "Ajay Devgn",
+      "Akshay Kumar",
+      "Arshad Warsi"
+    ],
+    "runtime": 150,
+    "rating": null,
     "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
     "trailer_url": "https://www.youtube.com/watch?v=lb8FebGKTIg",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1214368_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
     "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1652778",
+    "title": "Operation Tral",
+    "genres": [
+      "Drama",
+      "Thriller"
+    ],
+    "release_date": "2027-01-22",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Ratheesh Vegha",
+    "cast": [
+      "Jayasurya",
+      "Ritika Singh",
+      "Vinay Rai"
+    ],
+    "runtime": 0,
+    "rating": null,
+    "overview": "",
+    "trailer_url": null,
+    "poster_url": "https://image.tmdb.org/t/p/w780/aP3ftOfM893CcKXt2Ej0lM8RWO6.jpg",
+    "backdrop_url": null,
+    "poster_source": "tmdb",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -259,6 +371,14 @@
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": "Netflix",
+    "director": "Brad Bird",
+    "cast": [
+      "Sam Rockwell",
+      "Scarlett Johansson",
+      "Tom Waits"
+    ],
+    "runtime": 120,
+    "rating": 7.9,
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "trailer_url": "https://www.youtube.com/watch?v=oAmCTknTA6I",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/940009_poster.jpg",
@@ -284,6 +404,14 @@
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": null,
+    "director": "Nitesh Tiwari",
+    "cast": [
+      "Ranbir Kapoor",
+      "Yash",
+      "Sai Pallavi"
+    ],
+    "runtime": 195,
+    "rating": 7.3,
     "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
     "trailer_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/656908_poster.jpg",
@@ -308,6 +436,14 @@
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": "Netflix",
+    "director": "Ajay Singh",
+    "cast": [
+      "Yami Gautam Dhar",
+      "Sunny Kaushal",
+      "Shreyaa Chaudhry"
+    ],
+    "runtime": 113,
+    "rating": 4.4,
     "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
     "trailer_url": "https://www.youtube.com/watch?v=-ETeqJjZlKs",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1417487_poster.jpg",
@@ -333,6 +469,14 @@
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": "Netflix",
+    "director": "Rajkumar Periasamy",
+    "cast": [
+      "Dhanush",
+      "Mammootty",
+      "Sai Pallavi"
+    ],
+    "runtime": 178,
+    "rating": 7.6,
     "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
     "trailer_url": null,
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384528_poster.jpg",
@@ -358,10 +502,18 @@
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": null,
+    "director": "David Fincher",
+    "cast": [
+      "Brad Pitt",
+      "Elizabeth Debicki",
+      "Scott Caan"
+    ],
+    "runtime": 141,
+    "rating": 7.6,
     "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
     "trailer_url": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1457866_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
