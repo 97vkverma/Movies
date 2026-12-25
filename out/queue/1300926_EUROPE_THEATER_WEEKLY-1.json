@@ -1,0 +1,13 @@
+{
+  "job_id": "1300926_EUROPE_THEATER_WEEKLY-1",
+  "movie_id": 1300926,
+  "movie_name": "The Angry Birds Movie 3",
+  "region": "EUROPE",
+  "window_type": "THEATER",
+  "milestone": "WEEKLY-1",
+  "image_path": "out\/queue\/1300926_EUROPE_THEATER_WEEKLY-1.png",
+  "caption": "The Angry Birds Movie 3\nAvailable in Theaters \/ Cinema\n\nMain Cast: Jason Sudeikis, Josh Gad, Rachel Bloom\nGenre: Adventure, Animation\nRuntime: 1h 38 min\nRating: U\nIMDb: 7.0 (TMDb)\n\n#EUROPE #THEATER #WEEKLY1 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "e7c876804d36",
+  "created_at": "2026-12-25T16:12:17Z"
+}
