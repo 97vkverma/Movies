@@ -1,0 +1,37 @@
+{
+  "presented_by": "me",
+  "default_cast_placeholder": "you",
+  "imdb_source_note": "N/A (TMDb vote used if no override)",
+  "europe_countries": ["GB", "FR", "DE", "IT", "ES"],
+  "max_active_theater_days": 56,
+  "max_active_ott_days": 90,
+  "region_templates": {
+    "default": "bauhaus_tiles",
+    "WORLDWIDE": "emerald_grid",
+    "USA": "swiss_navy",
+    "EUROPE": "ceramic_slabs",
+    "INDIA": "woodcut_print"
+  },
+  "templates": [
+    { "id": "bauhaus_tiles", "name": "Bauhaus Tiles", "palette": "stone_crimson_mustard_green" },
+    { "id": "emerald_grid", "name": "Emerald Editorial Grid", "palette": "slate_emerald" },
+    { "id": "ceramic_slabs", "name": "Ceramic Glaze Slabs", "palette": "slate_blue_terracotta_sage" },
+    { "id": "woodcut_print", "name": "Woodcut Print", "palette": "newsprint_ink_vermilion" },
+    { "id": "memphis_pastel", "name": "Memphis Pastel", "palette": "lilac_coral_mint" },
+    { "id": "swiss_navy", "name": "Swiss Navy & Cobalt", "palette": "navy_cobalt_ivory" },
+    { "id": "marquee_board", "name": "Cinema Marquee Board", "palette": "charcoal_tungsten" },
+    { "id": "blueprint_cyan", "name": "Architectural Blueprint", "palette": "prussian_cyan_white" },
+    { "id": "art_deco_plum", "name": "Art Deco Plum & Gold", "palette": "plum_gold_ivory" },
+    { "id": "neo_brutalist_browser", "name": "Neo-Brutalist Window", "palette": "lavender_mint_tangerine" },
+    { "id": "constructivist_70s", "name": "1970s Constructivist", "palette": "ochre_slate_cream" },
+    { "id": "japanese_ink", "name": "Sumi & Rice Paper", "palette": "rice_ink_vermilion" },
+    { "id": "ticket_filmstrip", "name": "Ticket & Filmstrip", "palette": "burgundy_cream" },
+    { "id": "stained_glass", "name": "Stained Glass Lead", "palette": "indigo_amber_emerald" },
+    { "id": "museum_wallchart", "name": "Museum Wall-Chart", "palette": "sand_plum_ochre_mint" },
+    { "id": "brutalist_concrete", "name": "Brutalist Concrete", "palette": "concrete_neon_yellow" },
+    { "id": "magazine_grid", "name": "Magazine Cover Grid", "palette": "black_coral_cobalt" },
+    { "id": "risograph_halftone", "name": "Risograph Halftone", "palette": "cream_terracotta_charcoal" },
+    { "id": "archival_index", "name": "Archival Index Card", "palette": "stone_forest_amber" },
+    { "id": "ott_telemetry", "name": "OTT Telemetry Slate", "palette": "charcoal_cobalt_emerald" }
+  ]
+}
