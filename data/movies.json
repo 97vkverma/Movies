@@ -1,140 +1,5 @@
 [
   {
-    "id": "1003596",
-    "title": "Avengers: Doomsday",
-    "genres": [
-      "Sci-Fi",
-      "Action",
-      "Adventure"
-    ],
-    "release_date": "2026-12-17",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Joe Russo",
-    "cast": [
-      "Robert Downey Jr.",
-      "Chris Evans",
-      "Chris Hemsworth",
-      "Pedro Pascal",
-      "Paul Rudd",
-      "Anthony Mackie",
-      "Florence Pugh"
-    ],
-    "characters": [
-      {
-        "id": "3223",
-        "actor": "Robert Downey Jr.",
-        "character": "Victor von Doom",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5qHNjhtjMD4YWH3UP0rm4tKwxCL.jpg",
-          "https://image.tmdb.org/t/p/w500/57nMfnfdaI9oE9yNne8BF3PPbnH.jpg",
-          "https://image.tmdb.org/t/p/w500/pJoC25zxFmG4kP8uoMYb8LhRbNP.jpg",
-          "https://image.tmdb.org/t/p/w500/1YjdSym1jTG7xjHSI0yGGWEsw5i.jpg",
-          "https://image.tmdb.org/t/p/w500/8qLqYvGvXewL8pU5e2IoTj6sdM8.jpg"
-        ]
-      },
-      {
-        "id": "16828",
-        "actor": "Chris Evans",
-        "character": "Steve Rogers",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3bOGNsHlrswhyW79uvIHH1V43JI.jpg",
-          "https://image.tmdb.org/t/p/w500/a52ncG9JskJtqrryE0KakPPBkHJ.jpg",
-          "https://image.tmdb.org/t/p/w500/jEzGktEMdEkQKemPVR0YGlIYEVl.jpg",
-          "https://image.tmdb.org/t/p/w500/xMvOV5GrT7ZATC45fdCdHWXE8sy.jpg",
-          "https://image.tmdb.org/t/p/w500/khBnHpcFMPT8unAOcfOGzQT2UEH.jpg"
-        ]
-      },
-      {
-        "id": "74568",
-        "actor": "Chris Hemsworth",
-        "character": "Thor",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/piQGdoIQOF3C1EI5cbYZLAW1gfj.jpg",
-          "https://image.tmdb.org/t/p/w500/jpurJ9jAcLCYjgHHfYF32m3zJYm.jpg",
-          "https://image.tmdb.org/t/p/w500/oSGVmWhn4WT4TI4PCiQrpym6LfW.jpg",
-          "https://image.tmdb.org/t/p/w500/ljuD3sLT4dWBW2zwXpJpZFhOZXw.jpg",
-          "https://image.tmdb.org/t/p/w500/tlkDiLn2G75Xr7m1ybK8QFzZBso.jpg"
-        ]
-      },
-      {
-        "id": "1253360",
-        "actor": "Pedro Pascal",
-        "character": "Reed Richards / Mr. Fantastic",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/oKcMbVn0NJTNzQt0ClKKvVXkm60.jpg",
-          "https://image.tmdb.org/t/p/w500/9VYK7oxcqhjd5LAH6ZFJ3XzOlID.jpg",
-          "https://image.tmdb.org/t/p/w500/cuhkTL3MezjArl80MnYl6QJQ4PQ.jpg",
-          "https://image.tmdb.org/t/p/w500/nms0d0ExYtiOke82oqr3vOb3smF.jpg",
-          "https://image.tmdb.org/t/p/w500/k9XreOAzSshcVFdIT3wPeR8Gdzu.jpg"
-        ]
-      },
-      {
-        "id": "22226",
-        "actor": "Paul Rudd",
-        "character": "Scott Lang / Ant-Man",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/6jtwNOLKy0LdsRAKwZqgYMAfd5n.jpg",
-          "https://image.tmdb.org/t/p/w500/wE6YRoDRZfupSwHgfpxrcHBpX81.jpg",
-          "https://image.tmdb.org/t/p/w500/9iBLPdj6AVnfBI1B2c0vTnGRR24.jpg",
-          "https://image.tmdb.org/t/p/w500/34gclzuR5WU0WDhwO74mvz3IinR.jpg",
-          "https://image.tmdb.org/t/p/w500/1pl6Nefp7BzDSjFKVCF5Eq30QYp.jpg"
-        ]
-      },
-      {
-        "id": "53650",
-        "actor": "Anthony Mackie",
-        "character": "Sam Wilson / Captain America",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vecvTm7SimizluJkyIwBxeLbvRm.jpg",
-          "https://image.tmdb.org/t/p/w500/kfTwOYr3iUucmYz8kPjhYy07G2Z.jpg",
-          "https://image.tmdb.org/t/p/w500/eZSIDrtTzhvabyjrmIITQLsjx8h.jpg",
-          "https://image.tmdb.org/t/p/w500/c5cIOHWcgUXfJPhJfzS4RvQCtR9.jpg",
-          "https://image.tmdb.org/t/p/w500/6c2qwhdlDBaStOHjiPqX5gSJN2c.jpg"
-        ]
-      },
-      {
-        "id": "1373737",
-        "actor": "Florence Pugh",
-        "character": "Yelena Belova",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
-          "https://image.tmdb.org/t/p/w500/32bSZwIdTnq60JuJk8o9rbJewF5.jpg",
-          "https://image.tmdb.org/t/p/w500/6Sjz9teWjrMY9lF2o9FCo4XmoRh.jpg",
-          "https://image.tmdb.org/t/p/w500/xZtmmhOE3pq4lnm1vmn9KkaW7eT.jpg",
-          "https://image.tmdb.org/t/p/w500/f8e41Oon18FiEZr4zgyJDVUqOeh.jpg"
-        ]
-      }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "https://image.tmdb.org/t/p/w1280/s4v0UX1anfXm0UvloLsTTJ4v222.jpg",
-      "https://image.tmdb.org/t/p/w1280/4NxnrRmI7goXMsRASwSegf50MC8.jpg",
-      "https://image.tmdb.org/t/p/w1280/rObL4of4eFA8yWaN9pRFo9aOVNi.jpg",
-      "https://image.tmdb.org/t/p/w1280/dWqNVcZ0NOK9MCNdI6qHTcuSzZ3.jpg",
-      "https://image.tmdb.org/t/p/w1280/hCzWbUoksNNCIjrLmyyYDRnI410.jpg",
-      "https://image.tmdb.org/t/p/w1280/vEfc6KRianTgAw66NXxNtHX0zap.jpg",
-      "https://image.tmdb.org/t/p/w1280/g3gpP5YDbA85DsA0bt5mgGQIe5q.jpg",
-      "https://image.tmdb.org/t/p/w1280/6KDDoTq8Vq3HuQHULzuvPiCJbMI.jpg",
-      "https://image.tmdb.org/t/p/w1280/Ad0C6CKwmp9mNz2iit2r9shuZTN.jpg"
-    ],
-    "runtime": 152,
-    "rating": 6.6,
-    "overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-    "trailer_url": "https://www.youtube.com/watch?v=Wb8Tq_HD4E8",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1003596_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
     "id": "1170608",
     "title": "Dune: Part Three",
     "genres": [
@@ -251,7 +116,7 @@
       "https://image.tmdb.org/t/p/w1280/h7DKstNedRrnJn1CVGQID7WEZKy.jpg"
     ],
     "runtime": 151,
-    "rating": 7.5,
+    "rating": 7.4,
     "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
     "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1170608_poster.jpg",
@@ -302,10 +167,10 @@
       {
         "id": "2543453",
         "actor": "Suhana Khan",
-        "character": "Meher",
+        "character": "Mahek",
         "images": [
-          "https://image.tmdb.org/t/p/w500/13UtaaBHz1UeX7Rm5tEQL20yI0b.jpg",
           "https://image.tmdb.org/t/p/w500/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg",
+          "https://image.tmdb.org/t/p/w500/13UtaaBHz1UeX7Rm5tEQL20yI0b.jpg",
           "https://image.tmdb.org/t/p/w500/yErEO9xHDjSm4mhG9UvP1xD9Yn2.jpg",
           "https://image.tmdb.org/t/p/w500/nLp8OT5PdWx3bWhEVTJPAS0qh74.jpg",
           "https://image.tmdb.org/t/p/w500/zJsaDjJf3J0hsHaeFEbC77cFX68.jpg"
@@ -314,7 +179,7 @@
       {
         "id": "53975",
         "actor": "Deepika Padukone",
-        "character": "",
+        "character": "Ginny",
         "images": [
           "https://image.tmdb.org/t/p/w500/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg",
           "https://image.tmdb.org/t/p/w500/sXgEh0z6NzyvmEeBeLPK1ON7NBY.jpg",
@@ -326,7 +191,7 @@
       {
         "id": "35793",
         "actor": "Abhishek Bachchan",
-        "character": "",
+        "character": "Samar",
         "images": [
           "https://image.tmdb.org/t/p/w500/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg",
           "https://image.tmdb.org/t/p/w500/o2hWC004VnRyGLOgg8OjiP1Ch5A.jpg",
@@ -348,7 +213,7 @@
       {
         "id": "72118",
         "actor": "Anil Kapoor",
-        "character": "",
+        "character": "Vikram Raizada",
         "images": [
           "https://image.tmdb.org/t/p/w500/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg",
           "https://image.tmdb.org/t/p/w500/6RcrXGFzO50Tazqc8tbDlzYKvTd.jpg",
@@ -358,7 +223,7 @@
       {
         "id": "973402",
         "actor": "Jaideep Ahlawat",
-        "character": "",
+        "character": "Jayant",
         "images": [
           "https://image.tmdb.org/t/p/w500/uILn4y8EWbMdeu71laMsh8zHY0M.jpg",
           "https://image.tmdb.org/t/p/w500/enozGh9xcnJSQ8L4bIJ58kZDg6Z.jpg",
@@ -379,8 +244,8 @@
       "https://image.tmdb.org/t/p/w1280/legcPRSOLsbDDQjppNYy7akOazM.jpg",
       "https://image.tmdb.org/t/p/w1280/dbyFp8tGiPzeNzJWJQ0gKastIY8.jpg"
     ],
-    "runtime": 198,
-    "rating": null,
+    "runtime": 197,
+    "rating": 7.3,
     "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
     "trailer_url": "https://www.youtube.com/watch?v=6AEju7_sZxg",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1145110_poster.jpg",
@@ -398,9 +263,9 @@
     "id": "1504729",
     "title": "Athimanoharam",
     "genres": [
-      "Crime",
       "Drama",
-      "Thriller"
+      "Thriller",
+      "Comedy"
     ],
     "release_date": "2026-12-24",
     "category": "Now in Cinema",
@@ -413,8 +278,8 @@
       "Manoj K Jayan",
       "Jagadish",
       "Lalu Alex",
-      "Binu Pappu",
-      "Bhama Arun"
+      "Mukesh",
+      "Manju Pillai"
     ],
     "characters": [
       {
@@ -466,19 +331,22 @@
         ]
       },
       {
-        "id": "1855733",
-        "actor": "Binu Pappu",
+        "id": "82733",
+        "actor": "Mukesh",
         "character": "",
         "images": [
-          "https://image.tmdb.org/t/p/w500/zDVvCDE3cdxrAqfZ9J0LgqXfJpY.jpg"
+          "https://image.tmdb.org/t/p/w500/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg",
+          "https://image.tmdb.org/t/p/w500/zFdvuL90ek2U32lJdGM9ePZA8jC.jpg",
+          "https://image.tmdb.org/t/p/w500/54hOamoZQZRK4E6xORg664l4Ajj.jpg"
         ]
       },
       {
-        "id": "2071307",
-        "actor": "Bhama Arun",
+        "id": "1292383",
+        "actor": "Manju Pillai",
         "character": "",
         "images": [
-          "https://image.tmdb.org/t/p/w500/tFtpSXaRTddnRDAnQonDjVOIeDX.jpg"
+          "https://image.tmdb.org/t/p/w500/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg",
+          "https://image.tmdb.org/t/p/w500/sYIELF2pFLckSem9GMiew9GEvdP.jpg"
         ]
       }
     ],
@@ -616,6 +484,108 @@
     }
   },
   {
+    "id": "1306500",
+    "title": "Moon Walk",
+    "genres": [
+      "Comedy",
+      "Drama"
+    ],
+    "release_date": "2026-12-24",
+    "category": "Now in Cinema",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Manoj Nirmala Sreedharan",
+    "cast": [
+      "Prabhu Deva",
+      "Yogi Babu",
+      "A.R. Rahman",
+      "Aju Varghese",
+      "Arjun Ashokan",
+      "Sathish Kumar",
+      "Nishma Chengappa"
+    ],
+    "characters": [
+      {
+        "id": "89154",
+        "actor": "Prabhu Deva",
+        "character": "Babooty",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg",
+          "https://image.tmdb.org/t/p/w500/d6swsmuzdeWiwOHMQJjCudiuL0e.jpg"
+        ]
+      },
+      {
+        "id": "1540764",
+        "actor": "Yogi Babu",
+        "character": "Doctor Muthuvel Pandian/Nolan Kumar/95 Ram/Beedalal/Shreyas Iyer/Dhodanna/Bavaji/Bureau Babu/Pappu/Dubai Mathew/Kamalam",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg",
+          "https://image.tmdb.org/t/p/w500/vjUkJ67Bkv47TVHYIcQfQdjDqJw.jpg",
+          "https://image.tmdb.org/t/p/w500/lTNb5POaftGHXzgN9aIegcehh89.jpg",
+          "https://image.tmdb.org/t/p/w500/dYRCNyYzCTrzTznqMd8EMcpU5TO.jpg"
+        ]
+      },
+      {
+        "id": "5288",
+        "actor": "A.R. Rahman",
+        "character": "A.R. Rahman",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg",
+          "https://image.tmdb.org/t/p/w500/wOamROCjVADuatLulQI4aSswiGH.jpg",
+          "https://image.tmdb.org/t/p/w500/vRkSrUAI2qyMMtpAAggAcxBJjPC.jpg",
+          "https://image.tmdb.org/t/p/w500/4t20bjZrqpSRNH68svsNaMJ1QPS.jpg",
+          "https://image.tmdb.org/t/p/w500/lB7L8O8C7WWtDkzpeTsvziu1Opg.jpg"
+        ]
+      },
+      {
+        "id": "1130154",
+        "actor": "Aju Varghese",
+        "character": "Lord Djokovic",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/1kP34TpAdUt174VZWCaxHua2sy1.jpg",
+          "https://image.tmdb.org/t/p/w500/pKoRksGJj2yRmRZ1pVwbu9uO07m.jpg",
+          "https://image.tmdb.org/t/p/w500/x0gYhSZQBka2B3l2sbPriGuIqXL.jpg",
+          "https://image.tmdb.org/t/p/w500/72qO5f9O0SKFj44oUaZESjnreiF.jpg",
+          "https://image.tmdb.org/t/p/w500/qkyes83s2pqpPfVh20IuZu2E5lV.jpg"
+        ]
+      },
+      {
+        "id": "1440952",
+        "actor": "Arjun Ashokan",
+        "character": "Luna",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/3uynYipF0acOdIz1cthnfabOs1r.jpg",
+          "https://image.tmdb.org/t/p/w500/fA9V9ImvGlLGQ9HWB68j8d8eo0J.jpg"
+        ]
+      },
+      {
+        "id": "3919865",
+        "actor": "Nishma Chengappa",
+        "character": "Nagma",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/tAoGB8HnY9EZCCZy1ZQhhLKRmbw.jpg"
+        ]
+      }
+    ],
+    "backgrounds": [
+      "https://image.tmdb.org/t/p/w1280/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg"
+    ],
+    "runtime": 0,
+    "rating": null,
+    "overview": "",
+    "trailer_url": null,
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1306500_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
     "id": "1260649",
     "title": "Jumanji: Open World",
     "genres": [
@@ -734,7 +704,7 @@
       "https://image.tmdb.org/t/p/w1280/103Rtn9L9CnTJMzv1opxNWIZUKe.jpg"
     ],
     "runtime": 121,
-    "rating": 7.6,
+    "rating": 7.7,
     "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
     "trailer_url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1260649_poster.jpg",
@@ -865,12 +835,266 @@
       "https://image.tmdb.org/t/p/w1280/4NF75qOdlKGWNPwTBaDpnipUtv8.jpg",
       "https://image.tmdb.org/t/p/w1280/rUpDnynt5pLIxiDb6Hz8lHxaOvA.jpg"
     ],
-    "runtime": 96,
-    "rating": 6.4,
+    "runtime": 98,
+    "rating": 7.0,
     "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
     "trailer_url": "https://www.youtube.com/watch?v=FjYzudbOzlY",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1300926_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1391239",
+    "title": "The Debut",
+    "genres": [
+      "Music",
+      "Comedy",
+      "Drama"
+    ],
+    "release_date": "2027-01-15",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Jesse Eisenberg",
+    "cast": [
+      "Julianne Moore",
+      "Paul Giamatti",
+      "Halle Bailey",
+      "Colton Ryan",
+      "Eldar Isgandarov",
+      "K. Todd Freeman",
+      "Susan Blommaert"
+    ],
+    "characters": [
+      {
+        "id": "1231",
+        "actor": "Julianne Moore",
+        "character": "Mona Friedman",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/3YF19rWusxWfEI59ZM33dFhasRq.jpg",
+          "https://image.tmdb.org/t/p/w500/AlL6a3s7m8hVfPJzeRXPQU1wTZj.jpg",
+          "https://image.tmdb.org/t/p/w500/qQZ7L0nqtd4ihscXughRYsnhLYn.jpg",
+          "https://image.tmdb.org/t/p/w500/8Yp64Alqv2pJhfGfy39vXBZaENC.jpg",
+          "https://image.tmdb.org/t/p/w500/gMlzcLE3cww534aq3hWikqti6IG.jpg"
+        ]
+      },
+      {
+        "id": "13242",
+        "actor": "Paul Giamatti",
+        "character": "Jerry Blankenbuehler",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg",
+          "https://image.tmdb.org/t/p/w500/zjEoPF9hVW3NAdoMtryxPBPGtj4.jpg",
+          "https://image.tmdb.org/t/p/w500/ayEWNIXLVNYOrZQsNXrtlZTIZM8.jpg",
+          "https://image.tmdb.org/t/p/w500/kn7LAbFYP5RPC2r61tDx2CRUeuw.jpg",
+          "https://image.tmdb.org/t/p/w500/3XB79QJ1x7qyWS78xufdCwdbXSC.jpg"
+        ]
+      },
+      {
+        "id": "1735828",
+        "actor": "Halle Bailey",
+        "character": "Stef Mercer",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg",
+          "https://image.tmdb.org/t/p/w500/yaR9BvS4OkCtdJDucLYcQetlJ2V.jpg",
+          "https://image.tmdb.org/t/p/w500/epyCeULu4sFBMSXYGUskiSTpDKL.jpg",
+          "https://image.tmdb.org/t/p/w500/6Y1P18T8NtRbCKD4Q8UvHUeLLwi.jpg",
+          "https://image.tmdb.org/t/p/w500/8rXfDvRn5ZKTjMYmJG8XJJtYpo8.jpg"
+        ]
+      },
+      {
+        "id": "1948602",
+        "actor": "Colton Ryan",
+        "character": "Zachary Feldman",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/vy2NSD9O8n7K1HFK5Kct1SHPk5U.jpg"
+        ]
+      },
+      {
+        "id": "5857295",
+        "actor": "Eldar Isgandarov",
+        "character": "Piotr",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
+        ]
+      },
+      {
+        "id": "143328",
+        "actor": "K. Todd Freeman",
+        "character": "Martin Reed",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/oH93DHGXt2NTzW1sqrqEYKGBrt2.jpg",
+          "https://image.tmdb.org/t/p/w500/4SrNyXqLy1Kd1II21exV4LsZx2o.jpg",
+          "https://image.tmdb.org/t/p/w500/2v7WacMtmuX6MrUx6X5bvy0gk8O.jpg"
+        ]
+      },
+      {
+        "id": "1913",
+        "actor": "Susan Blommaert",
+        "character": "Sybil Hart",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
+        ]
+      }
+    ],
+    "backgrounds": [
+      "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+      "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
+      "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
+      "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
+      "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg",
+      "https://image.tmdb.org/t/p/w1280/ebGTlQygbCgnjA8sECPMbMmjIpc.jpg",
+      "https://image.tmdb.org/t/p/w1280/8dWh1XO4CrDCG7d7X5A6v5ETKot.jpg",
+      "https://image.tmdb.org/t/p/w1280/qayqojQ8JF1ldCI4HOc3Ho9AY2S.jpg",
+      "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
+      "https://image.tmdb.org/t/p/w1280/qLHmL3y2M82dhBoS1ZYHmT7nYxv.jpg"
+    ],
+    "runtime": 105,
+    "rating": 6.5,
+    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
+    "trailer_url": "https://www.youtube.com/watch?v=lF9n06SMDPU",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1391239_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1492198",
+    "title": "Artificial",
+    "genres": [
+      "Drama",
+      "Comedy"
+    ],
+    "release_date": "2027-01-08",
+    "category": "Upcoming",
+    "channel": "Cinema",
+    "ott_platform": null,
+    "director": "Luca Guadagnino",
+    "cast": [
+      "Andrew Garfield",
+      "Yura Borisov",
+      "Jason Schwartzman",
+      "Cooper Koch",
+      "Cooper Hoffman",
+      "Monica Barbaro",
+      "Billie Lourd"
+    ],
+    "characters": [
+      {
+        "id": "37625",
+        "actor": "Andrew Garfield",
+        "character": "Sam Altman",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
+          "https://image.tmdb.org/t/p/w500/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
+          "https://image.tmdb.org/t/p/w500/mUzapkiUn2kp17yedwoeAa2rK8C.jpg",
+          "https://image.tmdb.org/t/p/w500/amGkwrFGIuNsbbCE1O84MJJ2ZSa.jpg",
+          "https://image.tmdb.org/t/p/w500/ldXjvfrL8CGX9sgYMn6KSwMlFR8.jpg"
+        ]
+      },
+      {
+        "id": "1266686",
+        "actor": "Yura Borisov",
+        "character": "Ilya Sutskever",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg",
+          "https://image.tmdb.org/t/p/w500/glnTf0SIvVPnpy9COP0AZexX9UN.jpg",
+          "https://image.tmdb.org/t/p/w500/gQDqoGxrhHxtuFyg2VmDCPjiyL.jpg",
+          "https://image.tmdb.org/t/p/w500/rW7GuS7srqbjg303Jb2npgkQiCB.jpg",
+          "https://image.tmdb.org/t/p/w500/fMLwNKivNRlRWWi7jyg0RNhBuhL.jpg"
+        ]
+      },
+      {
+        "id": "17881",
+        "actor": "Jason Schwartzman",
+        "character": "Zeke",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg",
+          "https://image.tmdb.org/t/p/w500/1Ll7e8j6eMD54cDBQqL3ZdYFIbH.jpg",
+          "https://image.tmdb.org/t/p/w500/A4uwhGqdLgTCNqy3ucmpquVnjzV.jpg",
+          "https://image.tmdb.org/t/p/w500/kba5LWYtUpGuaAMPVNyENdhCDOw.jpg",
+          "https://image.tmdb.org/t/p/w500/3WDQYEqcqZDp5mOhDN8XSo0NVUK.jpg"
+        ]
+      },
+      {
+        "id": "2402029",
+        "actor": "Cooper Koch",
+        "character": "Patrick",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg",
+          "https://image.tmdb.org/t/p/w500/vcNDm1EBBmrGSi2yPA82pGEeGdG.jpg",
+          "https://image.tmdb.org/t/p/w500/1S4V8liRfBDMlw4WssrRhn0Xkmi.jpg",
+          "https://image.tmdb.org/t/p/w500/1qFX6vaQ7YC0T79fMcYd2nOtxvn.jpg",
+          "https://image.tmdb.org/t/p/w500/gDYd8OqdCMRBEnR0Mw3Rh389P6e.jpg"
+        ]
+      },
+      {
+        "id": "2764542",
+        "actor": "Cooper Hoffman",
+        "character": "Greg Brockman",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg",
+          "https://image.tmdb.org/t/p/w500/6VY3YOg5o2k8CTldr8lYLijGnsN.jpg",
+          "https://image.tmdb.org/t/p/w500/4L8EiqAgMk1HI3VTcKBUsdbOoRv.jpg",
+          "https://image.tmdb.org/t/p/w500/AfXwhsn6KH2RMM01HdtRgZVZdDP.jpg",
+          "https://image.tmdb.org/t/p/w500/ug14fb0BevDNCibocXrDC8wsJ9Q.jpg"
+        ]
+      },
+      {
+        "id": "1525043",
+        "actor": "Monica Barbaro",
+        "character": "Mira Murati",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/5vwytS9o5t8EINBGOGx677iowQi.jpg",
+          "https://image.tmdb.org/t/p/w500/nxkFcvDIC4tC3st1K1BJXJm1F2h.jpg",
+          "https://image.tmdb.org/t/p/w500/hiOYXzSkkuKyCEcjLxBoAc4bLZS.jpg",
+          "https://image.tmdb.org/t/p/w500/wjBhSVEPhHjNxzEfLafIv4Vx2K2.jpg",
+          "https://image.tmdb.org/t/p/w500/ztNbzFrEG9BlQ1DYLt1TosnjHtu.jpg"
+        ]
+      },
+      {
+        "id": "1399531",
+        "actor": "Billie Lourd",
+        "character": "Helen Toner",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg",
+          "https://image.tmdb.org/t/p/w500/ZNvGBzuLyVYzqHlWDFmBjaCW2E.jpg",
+          "https://image.tmdb.org/t/p/w500/esss7m91GLXucqqmXnMEwtmOwEG.jpg",
+          "https://image.tmdb.org/t/p/w500/2QAg4b8tuEVfUIMR1qWASp5bcP2.jpg"
+        ]
+      }
+    ],
+    "backgrounds": [
+      "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
+      "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
+      "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
+      "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
+      "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg",
+      "https://image.tmdb.org/t/p/w1280/s2Emea7ZefKa7b1xcwOc4dCwZti.jpg",
+      "https://image.tmdb.org/t/p/w1280/AoVuAMlahtjXKCNpqIdRYGXmu6M.jpg",
+      "https://image.tmdb.org/t/p/w1280/sTKpFaObARrgKXU3099qbBjLLod.jpg",
+      "https://image.tmdb.org/t/p/w1280/qU3kOz3ml9LwnG1CRHG995b82g6.jpg",
+      "https://image.tmdb.org/t/p/w1280/sKN2dIxsKbS9ch2lmV7SgI4DfA5.jpg"
+    ],
+    "runtime": 141,
+    "rating": 6.3,
+    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
+    "trailer_url": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1492198_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -1025,7 +1249,7 @@
       "John Leguizamo",
       "Denis Leary",
       "Simon Pegg",
-      "Queen Latifah",
+      "Dana Owens",
       "Ashley Park",
       "Josh Peck"
     ],
@@ -1080,7 +1304,7 @@
       },
       {
         "id": "15758",
-        "actor": "Queen Latifah",
+        "actor": "Dana Owens",
         "character": "Ellie (voice)",
         "images": [
           "https://image.tmdb.org/t/p/w500/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg",
@@ -1132,224 +1356,6 @@
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384758_poster.jpg",
     "backdrop_url": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
     "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1214368",
-    "title": "Golmaal 5",
-    "genres": [
-      "Action",
-      "Comedy",
-      "Horror"
-    ],
-    "release_date": "2027-01-08",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Rohit Shetty",
-    "cast": [
-      "Ajay Devgn",
-      "Akshay Kumar",
-      "Arshad Warsi",
-      "Kunal Kemmu",
-      "Shreyas Talpade",
-      "Tusshar Kapoor",
-      "Sharman Joshi"
-    ],
-    "characters": [
-      {
-        "id": "42803",
-        "actor": "Ajay Devgn",
-        "character": "Gopal Kumar Santoshi",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vnHQQFzTjJ0sv14DGMIoKa3qTxN.jpg",
-          "https://image.tmdb.org/t/p/w500/83jDgHAPf4hPCFoF1OTF08xkhd6.jpg",
-          "https://image.tmdb.org/t/p/w500/c5VLsWr8KRXTuM7BSWqPSg1xF4M.jpg"
-        ]
-      },
-      {
-        "id": "35070",
-        "actor": "Akshay Kumar",
-        "character": "Bala Bhau",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/sR8nASRtTpiwXqkFHjG2jdRBZ7a.jpg",
-          "https://image.tmdb.org/t/p/w500/gaINfJtR19rNTIsI2cF3KFjyAB7.jpg",
-          "https://image.tmdb.org/t/p/w500/cQFyhvWEKyx37pkjpftNC0rNgaE.jpg",
-          "https://image.tmdb.org/t/p/w500/1d77rFiN8h2JXE6vS8VCuc2k20J.jpg",
-          "https://image.tmdb.org/t/p/w500/pntibzr2qYdJI68ZQ6zqkJmY337.jpg"
-        ]
-      },
-      {
-        "id": "85889",
-        "actor": "Arshad Warsi",
-        "character": "Madhav Singh Ghai",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1Hv35hhpfwNXNm0DqJxpfNJt1q.jpg",
-          "https://image.tmdb.org/t/p/w500/tpqumno8pPSrBXFuCTG4sM4uDu2.jpg",
-          "https://image.tmdb.org/t/p/w500/lNWK1aR11uqM04dnzDnFdcF3Gao.jpg",
-          "https://image.tmdb.org/t/p/w500/iXSA1C7B5mtoUrfDZ2sULE28bww.jpg"
-        ]
-      },
-      {
-        "id": "85454",
-        "actor": "Kunal Kemmu",
-        "character": "Laxman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/b14MYOFVeebBGyD2Zr86DIMNH0h.jpg",
-          "https://image.tmdb.org/t/p/w500/7JKTOE7PlwZnNz0FJOWEEM3zj8P.jpg",
-          "https://image.tmdb.org/t/p/w500/1ciT64c6matkBXHW1nOTou8ISe7.jpg"
-        ]
-      },
-      {
-        "id": "53974",
-        "actor": "Shreyas Talpade",
-        "character": "Laxman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/rKORFoIrI4GlcIfzzyVwCQNL9no.jpg"
-        ]
-      },
-      {
-        "id": "85891",
-        "actor": "Tusshar Kapoor",
-        "character": "Lucky Gill",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5ApUsEt56R0SVQMu11fbmUSHCIi.jpg"
-        ]
-      },
-      {
-        "id": "53674",
-        "actor": "Sharman Joshi",
-        "character": "Laxman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/mQr8ynFFVq08qgQ4aSNl5B0ko8v.jpg",
-          "https://image.tmdb.org/t/p/w500/lzF6wCzRmveV0hbF1au7JwMiqYV.jpg",
-          "https://image.tmdb.org/t/p/w500/vFTNmigsoDYoqpNdt8qhhJOLkOF.jpg"
-        ]
-      }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg"
-    ],
-    "runtime": 150,
-    "rating": null,
-    "overview": "After 20 years of laughter, chaos and unforgettable memories, the iconic Golmaal gang returns with a brand-new adventure.",
-    "trailer_url": "https://www.youtube.com/watch?v=lb8FebGKTIg",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1214368_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/q1MAIU5EZPgd5qwVef0NmgNiI3y.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1652778",
-    "title": "Operation Tral",
-    "genres": [
-      "Drama",
-      "Thriller"
-    ],
-    "release_date": "2027-01-22",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Ratheesh Vegha",
-    "cast": [
-      "Jayasurya",
-      "Ritika Singh",
-      "Vinay Rai",
-      "Siddique",
-      "Saikumar",
-      "Amyra Dastur",
-      "Anson Paul"
-    ],
-    "characters": [
-      {
-        "id": "591070",
-        "actor": "Jayasurya",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/m3M0skefVc1wMJBKW5CMjKt4orJ.jpg",
-          "https://image.tmdb.org/t/p/w500/dlbgJVOrr6RJ49AfjRnnpUqnrC8.jpg",
-          "https://image.tmdb.org/t/p/w500/8ol95a0slfgD4lbUeMHsooTNW96.jpg",
-          "https://image.tmdb.org/t/p/w500/8wipIdqugilsa82n2imn1055vzs.jpg",
-          "https://image.tmdb.org/t/p/w500/sAnwkI9sOY0LdLts41YhvpWMUUG.jpg"
-        ]
-      },
-      {
-        "id": "1504436",
-        "actor": "Ritika Singh",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qAheudLsok1DODKvT85EiwayhUZ.jpg",
-          "https://image.tmdb.org/t/p/w500/eooesvkjEkfrVLBzHdmQ5xi0RAB.jpg",
-          "https://image.tmdb.org/t/p/w500/qBd14G1reEpX4frVODM1cp6Xo4O.jpg",
-          "https://image.tmdb.org/t/p/w500/pG0X3QEkaRUd0nuwYUlugjOjYQo.jpg"
-        ]
-      },
-      {
-        "id": "586584",
-        "actor": "Vinay Rai",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/8xRUq54pt2p6SHc80ezhXnm9nnf.jpg"
-        ]
-      },
-      {
-        "id": "111668",
-        "actor": "Siddique",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tMv7QsmYlXAXtP75D3eIxXHpgTv.jpg"
-        ]
-      },
-      {
-        "id": "584763",
-        "actor": "Saikumar",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/shnJkiBgcsnr4sozTZib4MXN1ou.jpg",
-          "https://image.tmdb.org/t/p/w500/bl63H6NMyIlBGbBJ2ofl6PAS0re.jpg"
-        ]
-      },
-      {
-        "id": "1274570",
-        "actor": "Amyra Dastur",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jUXu3sSVTDZYvWFCmICNfTtMvGZ.jpg",
-          "https://image.tmdb.org/t/p/w500/9nKCDyfHRCZtAIu6Pe7lmdf8rJ9.jpg",
-          "https://image.tmdb.org/t/p/w500/ahi5jcodlIDPoNLKlr9FMdmE7at.jpg",
-          "https://image.tmdb.org/t/p/w500/lCAjUsqWpDZ7yESFLoOlOP7hj8J.jpg",
-          "https://image.tmdb.org/t/p/w500/7Pn1CMreBHY91dypQT6uOzzEpF.jpg"
-        ]
-      },
-      {
-        "id": "1657965",
-        "actor": "Anson Paul",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tuuQTQFh4qMY7EOP9rgVlz0Y57y.jpg"
-        ]
-      }
-    ],
-    "backgrounds": [],
-    "runtime": 0,
-    "rating": null,
-    "overview": "",
-    "trailer_url": null,
-    "poster_url": "https://image.tmdb.org/t/p/w780/aP3ftOfM893CcKXt2Ej0lM8RWO6.jpg",
-    "backdrop_url": null,
-    "poster_source": "tmdb",
     "reel_path": null,
     "status": {
       "reel_created": false,
@@ -1472,14 +1478,14 @@
       "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
       "https://image.tmdb.org/t/p/w1280/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
       "https://image.tmdb.org/t/p/w1280/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-      "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "https://image.tmdb.org/t/p/w1280/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
+      "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
       "https://image.tmdb.org/t/p/w1280/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
       "https://image.tmdb.org/t/p/w1280/eKZ4XMdi8iRx9xNtOXoMN4DnBqE.jpg",
       "https://image.tmdb.org/t/p/w1280/11kJHW3JdoZi6hIH9R0rArRp9Wt.jpg"
     ],
     "runtime": 120,
-    "rating": 7.9,
+    "rating": 7.8,
     "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
     "trailer_url": "https://www.youtube.com/watch?v=oAmCTknTA6I",
     "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/940009_poster.jpg",
@@ -1494,236 +1500,127 @@
     }
   },
   {
-    "id": "656908",
-    "title": "Ramayana: Rise of a Legend",
+    "id": "1457866",
+    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
     "genres": [
-      "Action",
-      "Adventure",
-      "Fantasy"
-    ],
-    "release_date": "2026-12-17",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": null,
-    "director": "Nitesh Tiwari",
-    "cast": [
-      "Ranbir Kapoor",
-      "Yash",
-      "Sai Pallavi",
-      "Ravi Dubey",
-      "Arun Govil",
-      "Shobana",
-      "Lara Dutta"
-    ],
-    "characters": [
-      {
-        "id": "85034",
-        "actor": "Ranbir Kapoor",
-        "character": "Rama / Parashurama",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/ymYNHV9luwgyrw17NXHqbOWTQkg.jpg",
-          "https://image.tmdb.org/t/p/w500/A2be7BVSTAma98DMUABD5Lx2KU1.jpg",
-          "https://image.tmdb.org/t/p/w500/1CqVz7mdBpTGRJ7c53DiVUnOYSl.jpg",
-          "https://image.tmdb.org/t/p/w500/bJkDP2wBCZbCpbTDcedCiorH5X3.jpg",
-          "https://image.tmdb.org/t/p/w500/iIdjOJNt7F7v8TX5iqjf7dcRizx.jpg"
-        ]
-      },
-      {
-        "id": "1293681",
-        "actor": "Yash",
-        "character": "Dashanan Ravana",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/es8St0vl9otL1XAAZJKYmNpL3Wy.jpg",
-          "https://image.tmdb.org/t/p/w500/ixHvgN8hGh8YgWd3j9RqUATvBiy.jpg",
-          "https://image.tmdb.org/t/p/w500/8zK6pHrFJGRj89eS5onIrpkq7wc.jpg",
-          "https://image.tmdb.org/t/p/w500/zsuOwUCdILo4eaL189Q5k5Wq4gp.jpg",
-          "https://image.tmdb.org/t/p/w500/eN4AXetHfg8sFOI4tCFBCaq1iac.jpg"
-        ]
-      },
-      {
-        "id": "1473119",
-        "actor": "Sai Pallavi",
-        "character": "Sita",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qAPdGKUIUEzLibdgVCey7oKvvME.jpg",
-          "https://image.tmdb.org/t/p/w500/vn28J0CYDNrsXSiA7XiCTNTV1m.jpg"
-        ]
-      },
-      {
-        "id": "1252841",
-        "actor": "Ravi Dubey",
-        "character": "Lakshmana",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/dUhZ0E8nchBkjYV0okWfj4BLxy2.jpg",
-          "https://image.tmdb.org/t/p/w500/5hrHSf1zLkVB0LxCodje76Cuwt3.jpg"
-        ]
-      },
-      {
-        "id": "1228593",
-        "actor": "Arun Govil",
-        "character": "King Dashrath",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/xgefRNWurCiwyLSlpnDGgfMIF7H.jpg",
-          "https://image.tmdb.org/t/p/w500/9jPA7CiQ9G6YKfuNIk2iqcvYsCJ.jpg"
-        ]
-      },
-      {
-        "id": "110298",
-        "actor": "Shobana",
-        "character": "Kaikesi",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/t6niRFC3xCV6hJSuyC9ACWLSVXu.jpg"
-        ]
-      },
-      {
-        "id": "55063",
-        "actor": "Lara Dutta",
-        "character": "Kaikeyi",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tt0qUlMx7tlDa8XyhBm6OQPurG0.jpg",
-          "https://image.tmdb.org/t/p/w500/tyaQ2zPkhT86lfqzo4Ey8kUF8as.jpg",
-          "https://image.tmdb.org/t/p/w500/uiF0BZ9YWFqqwZQ2VOtazXWaMIX.jpg",
-          "https://image.tmdb.org/t/p/w500/nlC7c68nNYQ7P0M6rIQwwBsSwbM.jpg",
-          "https://image.tmdb.org/t/p/w500/jagkxIjmotek0ExtHriv2H5AaMF.jpg"
-        ]
-      }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-      "https://image.tmdb.org/t/p/w1280/yHVZncPRZr63mezRX20IyKLrSkv.jpg",
-      "https://image.tmdb.org/t/p/w1280/kheHanb28KxJy0LgVjgmyDDVejN.jpg",
-      "https://image.tmdb.org/t/p/w1280/38tpY7awJvWRyVzmNezmFXbsKZY.jpg",
-      "https://image.tmdb.org/t/p/w1280/mAYpYjhsz92zD2JWhjEglIyrLV.jpg",
-      "https://image.tmdb.org/t/p/w1280/ks72NqTPhpupk207NXiqmZIQQVI.jpg",
-      "https://image.tmdb.org/t/p/w1280/o8PMOYYbVRMXUmBoVOMuhzMmRpb.jpg",
-      "https://image.tmdb.org/t/p/w1280/oYQIjM49aq1MWanjTSd0A6lHNkT.jpg",
-      "https://image.tmdb.org/t/p/w1280/wE38Vvr1w577h1ndljzaEnXTKQ3.jpg",
-      "https://image.tmdb.org/t/p/w1280/kJAklyTOaIu3BTxYGtlw3m1HlHo.jpg"
-    ],
-    "runtime": 195,
-    "rating": 7.3,
-    "overview": "An ancient epic follows a young prince and princess whose marriage and subsequent exile mark the beginning of a legendary journey. Their story of love, duty and destiny sets the stage for greater challenges ahead.",
-    "trailer_url": "https://www.youtube.com/watch?v=AYkPRN874m8",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/656908_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/prbMZ3DPf8taS6JYQd6igPnm2mA.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1417487",
-    "title": "Chor Nikal Ke Bhaga 2",
-    "genres": [
-      "Action",
+      "Thriller",
+      "Comedy",
       "Drama"
     ],
-    "release_date": "2026-12-17",
+    "release_date": "2026-12-23",
     "category": "OTT Release",
     "channel": "OTT",
     "ott_platform": "Netflix",
-    "director": "Ajay Singh",
+    "director": "David Fincher",
     "cast": [
-      "Yami Gautam Dhar",
-      "Sunny Kaushal",
-      "Shreyaa Chaudhry",
-      "Sharad Kelkar",
-      "Indraneil Sengupta",
-      "Shruti Pandey",
-      "Mark Bennington"
+      "Brad Pitt",
+      "Elizabeth Debicki",
+      "Scott Caan",
+      "Yahya Abdul-Mateen II",
+      "Carla Gugino",
+      "Peter Weller",
+      "Matt Groove"
     ],
     "characters": [
       {
-        "id": "1115720",
-        "actor": "Yami Gautam Dhar",
-        "character": "Neha Grover",
+        "id": "287",
+        "actor": "Brad Pitt",
+        "character": "Cliff Booth",
         "images": [
-          "https://image.tmdb.org/t/p/w500/wQwYuofypdW7JnglmyFbeWKu33j.jpg",
-          "https://image.tmdb.org/t/p/w500/2sHizrhea3aAlg3KxX93NnkE00A.jpg",
-          "https://image.tmdb.org/t/p/w500/1jWvjbiCFxmPzae3EP3VYtVnLPJ.jpg",
-          "https://image.tmdb.org/t/p/w500/7wIIBUTIjN010mh2j5gpZWdDHup.jpg",
-          "https://image.tmdb.org/t/p/w500/qcbOTAdGGwmodTSIh8HTtq4QWDv.jpg"
+          "https://image.tmdb.org/t/p/w500/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
+          "https://image.tmdb.org/t/p/w500/cckcYc2v0yh1tc9QjRelptcOBko.jpg",
+          "https://image.tmdb.org/t/p/w500/kU3B75TyRiCgE270EyZnHjfivoq.jpg",
+          "https://image.tmdb.org/t/p/w500/1k9MVNS9M3Y4KejBHusNdbGJwRw.jpg",
+          "https://image.tmdb.org/t/p/w500/tJiSUYst4ddIaz1zge2LqCtu9tw.jpg"
         ]
       },
       {
-        "id": "1675317",
-        "actor": "Sunny Kaushal",
-        "character": "Ankit Sethi",
+        "id": "1133349",
+        "actor": "Elizabeth Debicki",
+        "character": "Karen Crosby",
         "images": [
-          "https://image.tmdb.org/t/p/w500/joZ9wth0ize3hZonqv7zuSmF8gZ.jpg",
-          "https://image.tmdb.org/t/p/w500/8041yfOqM63W4wjGJkUbGUHFsQV.jpg"
+          "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
+          "https://image.tmdb.org/t/p/w500/etzJKGHJPEB28CVMnW55JqucjNI.jpg",
+          "https://image.tmdb.org/t/p/w500/b7KNiEv0GNZuKbfWDtk5V0M6rp0.jpg",
+          "https://image.tmdb.org/t/p/w500/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg",
+          "https://image.tmdb.org/t/p/w500/yUB5Q0pE7e81tYCWNkaOTdhVkWZ.jpg"
         ]
       },
       {
-        "id": "1812516",
-        "actor": "Shreyaa Chaudhry",
-        "character": "Farah Bin Rosnah",
+        "id": "1894",
+        "actor": "Scott Caan",
+        "character": "Charlie Peters",
         "images": [
-          "https://image.tmdb.org/t/p/w500/ciPWWyNxfqw5rkO7t5YxqbwVWNO.jpg",
-          "https://image.tmdb.org/t/p/w500/o7bN6wYh94Sz952ry6VuGlyxV51.jpg",
-          "https://image.tmdb.org/t/p/w500/h1E31pZQ5PsupsWNv9PUGrp3d7g.jpg",
-          "https://image.tmdb.org/t/p/w500/a5ZR1QVNMEse5ehgORU54uwO0iy.jpg"
+          "https://image.tmdb.org/t/p/w500/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg",
+          "https://image.tmdb.org/t/p/w500/67V8YrMglGzvuTOZGpqygDhNK1z.jpg",
+          "https://image.tmdb.org/t/p/w500/5FTSlCoVeGIygE6Ikq5ExjHA3ZU.jpg",
+          "https://image.tmdb.org/t/p/w500/g3moPykPVZtJNk4uMfX8TMl9WzM.jpg"
         ]
       },
       {
-        "id": "1139872",
-        "actor": "Sharad Kelkar",
-        "character": "Parvez Shaikh",
+        "id": "1639847",
+        "actor": "Yahya Abdul-Mateen II",
+        "character": "Hot Rod Harrison",
         "images": [
-          "https://image.tmdb.org/t/p/w500/9UWI0fQUW5JRCS4tOb2w4ugmgJ2.jpg"
+          "https://image.tmdb.org/t/p/w500/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg",
+          "https://image.tmdb.org/t/p/w500/WrijXrf1g1e7zGBrihqf7jJ6Ht.jpg",
+          "https://image.tmdb.org/t/p/w500/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg",
+          "https://image.tmdb.org/t/p/w500/iyciE4Wgc07gQDvipd3gbZD01a1.jpg",
+          "https://image.tmdb.org/t/p/w500/zuYgESOACcrtWZpIx3cw0Vem08E.jpg"
         ]
       },
       {
-        "id": "86033",
-        "actor": "Indraneil Sengupta",
-        "character": "Sudhanshu Roy",
+        "id": "17832",
+        "actor": "Carla Gugino",
+        "character": "Toni Becka",
         "images": [
-          "https://image.tmdb.org/t/p/w500/vjigFQVRuIHMd6ztGsR0jeDAT92.jpg",
-          "https://image.tmdb.org/t/p/w500/9UJGrJ1bmkFGxVe9WalypY9NNMo.jpg",
-          "https://image.tmdb.org/t/p/w500/jeq7yRqF55preGlnzQcE83gHlvZ.jpg",
-          "https://image.tmdb.org/t/p/w500/kBOU9zkh8zrLXOoZT1WorFzNwVV.jpg",
-          "https://image.tmdb.org/t/p/w500/sntO5KcGYn27qFSg40Or6Xdgy8O.jpg"
+          "https://image.tmdb.org/t/p/w500/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg",
+          "https://image.tmdb.org/t/p/w500/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg",
+          "https://image.tmdb.org/t/p/w500/7lSH5LOexOHwvt9lOTsLTbXdU1G.jpg",
+          "https://image.tmdb.org/t/p/w500/38bzuVpNbkLX3hofJnPSRWJ6iJ1.jpg",
+          "https://image.tmdb.org/t/p/w500/cw34x8EO7vjRGgOiFZ20ytmHEvs.jpg"
         ]
       },
       {
-        "id": "3514735",
-        "actor": "Shruti Pandey",
-        "character": "Sreeja Roy",
+        "id": "27811",
+        "actor": "Peter Weller",
+        "character": "Gus Booth",
         "images": [
-          "https://image.tmdb.org/t/p/w500/dYFACuRuX8840LIXRdZj4JJhcoh.jpg"
+          "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg",
+          "https://image.tmdb.org/t/p/w500/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg",
+          "https://image.tmdb.org/t/p/w500/3xevrmofgDhXBqV0UzSLOgR3jkk.jpg",
+          "https://image.tmdb.org/t/p/w500/kNNTo1qS56LIhN3vQAx542Ao64b.jpg",
+          "https://image.tmdb.org/t/p/w500/qr4JgKPMjgWbdTMSsu64hfIzHcN.jpg"
         ]
       },
       {
-        "id": "177225",
-        "actor": "Mark Bennington",
-        "character": "ICB Chief Ridlock",
+        "id": "4946987",
+        "actor": "Matt Groove",
+        "character": "Eddie Verdusco",
         "images": [
-          "https://image.tmdb.org/t/p/w500/kr1Nv0Q2cZEO4wVRFrUzdoXtM01.jpg"
+          "https://image.tmdb.org/t/p/w500/hXRrRlaGVJoTZJhc91EgqaejO7X.jpg",
+          "https://image.tmdb.org/t/p/w500/mi5j53C24Pfc338xwzZnzfQ6MQF.jpg"
         ]
       }
     ],
     "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
-      "https://image.tmdb.org/t/p/w1280/sboZCmdRo0Mtq6JS3ahA4N9BUG0.jpg",
-      "https://image.tmdb.org/t/p/w1280/cGUM9jt6bGW5EJX0Ce4J6h8La8D.jpg",
-      "https://image.tmdb.org/t/p/w1280/rFLYKMs6noj5z7NeHJsE4oHaF73.jpg",
-      "https://image.tmdb.org/t/p/w1280/m3qhYSBHhXbHnHcqn3sO4pHw8Rb.jpg",
-      "https://image.tmdb.org/t/p/w1280/50yWYJ4yRZhTzFmaMtdEpjofduk.jpg",
-      "https://image.tmdb.org/t/p/w1280/zlZPQlLNAgEnKQ8s7IwjoFFbgEl.jpg",
-      "https://image.tmdb.org/t/p/w1280/3YYXJzatFN8cb3JtO5orMy40LtZ.jpg",
-      "https://image.tmdb.org/t/p/w1280/3HuPAEhtPZlyp8MQSI4D8ytGDFx.jpg",
-      "https://image.tmdb.org/t/p/w1280/jKi1QRZkdebpdNisYtMZrXtJ727.jpg"
+      "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+      "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
+      "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
+      "https://image.tmdb.org/t/p/w1280/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
+      "https://image.tmdb.org/t/p/w1280/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
+      "https://image.tmdb.org/t/p/w1280/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
+      "https://image.tmdb.org/t/p/w1280/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
+      "https://image.tmdb.org/t/p/w1280/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg",
+      "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg",
+      "https://image.tmdb.org/t/p/w1280/ucenozHdONo8WmaxlW6DQT1fDKY.jpg"
     ],
-    "runtime": 113,
-    "rating": 4.4,
-    "overview": "Cornered and on the run, master thief Neha faces vengeful enemies who blackmail her into pulling off an impossible cruise heist: swiping a royal crown.",
-    "trailer_url": "https://www.youtube.com/watch?v=-ETeqJjZlKs",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1417487_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/hflmFzOxsxxBrHifrGfMiohqJEw.jpg",
+    "runtime": 143,
+    "rating": 7.4,
+    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
+    "trailer_url": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1457866_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
@@ -1839,12 +1736,12 @@
       "https://image.tmdb.org/t/p/w1280/xMZwOd6yZB5xyT2bEuZAXbkqab7.jpg",
       "https://image.tmdb.org/t/p/w1280/9M93SUJaDBAJkXN5GfdoFSjzhSE.jpg",
       "https://image.tmdb.org/t/p/w1280/r0CliRoVddOLJ5zVT2Zd8ldbLuu.jpg",
+      "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
       "https://image.tmdb.org/t/p/w1280/gJqVeWZF537IUfjHlA7apBAJBBR.jpg",
       "https://image.tmdb.org/t/p/w1280/zUTF0zPCYFoiEAhCOcROmNurluq.jpg",
-      "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
-      "https://image.tmdb.org/t/p/w1280/kzOOus3MDF96CSXB3hn2GovpRjr.jpg",
-      "https://image.tmdb.org/t/p/w1280/8PJ2HUCUpsgKopH2Yy0ttQc7Hiy.jpg",
-      "https://image.tmdb.org/t/p/w1280/8MK0OnDE7lQYBsQE2fhyjScpZuM.jpg"
+      "https://image.tmdb.org/t/p/w1280/m2lNFqYgGcaS70qfw45qqLE9xjA.jpg",
+      "https://image.tmdb.org/t/p/w1280/oTknVcUnfny9ZOLnIscpgCzs9dp.jpg",
+      "https://image.tmdb.org/t/p/w1280/tr1uH7wQJhWk6M96gubR77kptw3.jpg"
     ],
     "runtime": 178,
     "rating": 7.6,
@@ -1862,126 +1759,224 @@
     }
   },
   {
-    "id": "1457866",
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+    "id": "1375156",
+    "title": "Udta Teer",
     "genres": [
-      "Thriller",
       "Comedy",
-      "Drama"
+      "Action"
     ],
-    "release_date": "2026-12-23",
+    "release_date": "2026-12-18",
     "category": "OTT Release",
     "channel": "OTT",
-    "ott_platform": null,
-    "director": "David Fincher",
+    "ott_platform": "Netflix",
+    "director": "Aakash Kaushik",
     "cast": [
-      "Brad Pitt",
-      "Elizabeth Debicki",
-      "Scott Caan",
-      "Yahya Abdul-Mateen II",
-      "Carla Gugino",
-      "Peter Weller",
-      "Matt Groove"
+      "Ayushmann Khurrana",
+      "Sara Ali Khan",
+      "Rahul Bose",
+      "Supriya Pilgaonkar",
+      "Brijendra Kala",
+      "Ram Kapoor",
+      "Mukul Dev"
     ],
     "characters": [
       {
-        "id": "287",
-        "actor": "Brad Pitt",
-        "character": "Cliff Booth",
+        "id": "1033157",
+        "actor": "Ayushmann Khurrana",
+        "character": "Vikrant Thapar / Bilal Ahmad",
         "images": [
-          "https://image.tmdb.org/t/p/w500/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
-          "https://image.tmdb.org/t/p/w500/cckcYc2v0yh1tc9QjRelptcOBko.jpg",
-          "https://image.tmdb.org/t/p/w500/kU3B75TyRiCgE270EyZnHjfivoq.jpg",
-          "https://image.tmdb.org/t/p/w500/1k9MVNS9M3Y4KejBHusNdbGJwRw.jpg",
-          "https://image.tmdb.org/t/p/w500/tJiSUYst4ddIaz1zge2LqCtu9tw.jpg"
+          "https://image.tmdb.org/t/p/w500/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
         ]
       },
       {
-        "id": "1133349",
-        "actor": "Elizabeth Debicki",
-        "character": "Karen Crosby",
+        "id": "1848952",
+        "actor": "Sara Ali Khan",
+        "character": "Yamini",
         "images": [
-          "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
-          "https://image.tmdb.org/t/p/w500/etzJKGHJPEB28CVMnW55JqucjNI.jpg",
-          "https://image.tmdb.org/t/p/w500/b7KNiEv0GNZuKbfWDtk5V0M6rp0.jpg",
-          "https://image.tmdb.org/t/p/w500/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg",
-          "https://image.tmdb.org/t/p/w500/yUB5Q0pE7e81tYCWNkaOTdhVkWZ.jpg"
+          "https://image.tmdb.org/t/p/w500/nRtF9kNgIt9q52jy89cyZBimUPs.jpg",
+          "https://image.tmdb.org/t/p/w500/kowEx1EQHNPISHeYdDoLm5OC72N.jpg",
+          "https://image.tmdb.org/t/p/w500/epdgfvl35oFGHJNk0qQE8Ykwzwu.jpg"
         ]
       },
       {
-        "id": "1894",
-        "actor": "Scott Caan",
-        "character": "Charlie Peters",
+        "id": "86212",
+        "actor": "Rahul Bose",
+        "character": "M D Burman",
         "images": [
-          "https://image.tmdb.org/t/p/w500/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg",
-          "https://image.tmdb.org/t/p/w500/67V8YrMglGzvuTOZGpqygDhNK1z.jpg",
-          "https://image.tmdb.org/t/p/w500/5FTSlCoVeGIygE6Ikq5ExjHA3ZU.jpg",
-          "https://image.tmdb.org/t/p/w500/g3moPykPVZtJNk4uMfX8TMl9WzM.jpg"
+          "https://image.tmdb.org/t/p/w500/6T0xhsganOB8SI48HCGd99XKj9l.jpg"
         ]
       },
       {
-        "id": "1639847",
-        "actor": "Yahya Abdul-Mateen II",
-        "character": "Hot Rod Harrison",
+        "id": "1245856",
+        "actor": "Supriya Pilgaonkar",
+        "character": "Maa",
         "images": [
-          "https://image.tmdb.org/t/p/w500/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg",
-          "https://image.tmdb.org/t/p/w500/WrijXrf1g1e7zGBrihqf7jJ6Ht.jpg",
-          "https://image.tmdb.org/t/p/w500/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg",
-          "https://image.tmdb.org/t/p/w500/iyciE4Wgc07gQDvipd3gbZD01a1.jpg",
-          "https://image.tmdb.org/t/p/w500/zuYgESOACcrtWZpIx3cw0Vem08E.jpg"
+          "https://image.tmdb.org/t/p/w500/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg"
         ]
       },
       {
-        "id": "17832",
-        "actor": "Carla Gugino",
-        "character": "Toni Becka",
+        "id": "230440",
+        "actor": "Brijendra Kala",
+        "character": "K K Srivastav",
         "images": [
-          "https://image.tmdb.org/t/p/w500/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg",
-          "https://image.tmdb.org/t/p/w500/7lSH5LOexOHwvt9lOTsLTbXdU1G.jpg",
-          "https://image.tmdb.org/t/p/w500/38bzuVpNbkLX3hofJnPSRWJ6iJ1.jpg",
-          "https://image.tmdb.org/t/p/w500/cw34x8EO7vjRGgOiFZ20ytmHEvs.jpg",
-          "https://image.tmdb.org/t/p/w500/156yJgmPBhEd8p4kDPL7INKHnPd.jpg"
+          "https://image.tmdb.org/t/p/w500/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
         ]
       },
       {
-        "id": "27811",
-        "actor": "Peter Weller",
-        "character": "Gus Booth",
+        "id": "112953",
+        "actor": "Ram Kapoor",
+        "character": "Niyazi",
         "images": [
-          "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg",
-          "https://image.tmdb.org/t/p/w500/3xevrmofgDhXBqV0UzSLOgR3jkk.jpg",
-          "https://image.tmdb.org/t/p/w500/kNNTo1qS56LIhN3vQAx542Ao64b.jpg",
-          "https://image.tmdb.org/t/p/w500/qr4JgKPMjgWbdTMSsu64hfIzHcN.jpg"
+          "https://image.tmdb.org/t/p/w500/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg",
+          "https://image.tmdb.org/t/p/w500/tCyitgkFx8R1AuG9vQu6SbKSHy0.jpg"
         ]
       },
       {
-        "id": "4946987",
-        "actor": "Matt Groove",
-        "character": "Eddie Verdusco",
+        "id": "227326",
+        "actor": "Mukul Dev",
+        "character": "Azhar Maqsood",
         "images": [
-          "https://image.tmdb.org/t/p/w500/hXRrRlaGVJoTZJhc91EgqaejO7X.jpg",
-          "https://image.tmdb.org/t/p/w500/mi5j53C24Pfc338xwzZnzfQ6MQF.jpg"
+          "https://image.tmdb.org/t/p/w500/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg"
         ]
       }
     ],
     "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-      "https://image.tmdb.org/t/p/w1280/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-      "https://image.tmdb.org/t/p/w1280/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
-      "https://image.tmdb.org/t/p/w1280/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
-      "https://image.tmdb.org/t/p/w1280/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
-      "https://image.tmdb.org/t/p/w1280/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg",
-      "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg",
-      "https://image.tmdb.org/t/p/w1280/ucenozHdONo8WmaxlW6DQT1fDKY.jpg"
+      "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+      "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
+      "https://image.tmdb.org/t/p/w1280/40p7DlH7VARV2NrW3dJAPa8gYmu.jpg",
+      "https://image.tmdb.org/t/p/w1280/gKXglEalCq75kWjlASXhUeRJocP.jpg",
+      "https://image.tmdb.org/t/p/w1280/anbi8KRsAe3FD5l7WwcnHiX6Ez8.jpg",
+      "https://image.tmdb.org/t/p/w1280/6jCGEsQICi9pUBrUJX1dTxwwTR.jpg",
+      "https://image.tmdb.org/t/p/w1280/ejiGuiCVapmPZtQpVApuuGQx2Yl.jpg",
+      "https://image.tmdb.org/t/p/w1280/67m3h67VYlOdScQT96IuHFRMTDw.jpg",
+      "https://image.tmdb.org/t/p/w1280/yLGb1DpxNn6W9k07sKZOxdEU999.jpg",
+      "https://image.tmdb.org/t/p/w1280/zWHXcaT60aIbt6G5PHaUWntHif2.jpg"
     ],
-    "runtime": 141,
-    "rating": 7.6,
-    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-    "trailer_url": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1457866_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
+    "runtime": 137,
+    "rating": 5.7,
+    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
+    "trailer_url": "https://www.youtube.com/watch?v=_OoRiGvO02s",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1375156_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
+    "poster_source": "backdrop_edit",
+    "reel_path": null,
+    "status": {
+      "reel_created": false,
+      "posted_github": false,
+      "posted_facebook": false,
+      "posted_at": null
+    }
+  },
+  {
+    "id": "1437696",
+    "title": "Fatherland",
+    "genres": [
+      "Drama",
+      "History"
+    ],
+    "release_date": "2026-12-25",
+    "category": "OTT Release",
+    "channel": "OTT",
+    "ott_platform": null,
+    "director": "Paweł Pawlikowski",
+    "cast": [
+      "Sandra Hüller",
+      "Hanns Zischler",
+      "August Diehl",
+      "Anna Madeley",
+      "Devid Striesow",
+      "David Menkin",
+      "Joachim Meyerhoff"
+    ],
+    "characters": [
+      {
+        "id": "7152",
+        "actor": "Sandra Hüller",
+        "character": "Erika Mann",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg",
+          "https://image.tmdb.org/t/p/w500/eytKTAVD9fP8kklbW4dMilbceig.jpg",
+          "https://image.tmdb.org/t/p/w500/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg",
+          "https://image.tmdb.org/t/p/w500/t7wGqC2dRwTEnt9Fk5pxQ0uXTqs.jpg",
+          "https://image.tmdb.org/t/p/w500/sMiseg2XoPTVpMyMTspEHXaC7lN.jpg"
+        ]
+      },
+      {
+        "id": "169",
+        "actor": "Hanns Zischler",
+        "character": "Thomas Mann",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/5O4Dum1OuKI4RMB24xjACkL22iA.jpg",
+          "https://image.tmdb.org/t/p/w500/7A0smz1O5McRVmddt2oprvMNlxj.jpg"
+        ]
+      },
+      {
+        "id": "6091",
+        "actor": "August Diehl",
+        "character": "Klaus Mann",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg",
+          "https://image.tmdb.org/t/p/w500/eJyovCbPaDMptkdDYNM3RGnooEp.jpg",
+          "https://image.tmdb.org/t/p/w500/ihfZxWkxFH1FZG98aM9g9icf1gJ.jpg",
+          "https://image.tmdb.org/t/p/w500/nvyVOWA41WsTJR3lXLc0NzF6kES.jpg",
+          "https://image.tmdb.org/t/p/w500/yXqPlfTMiESwWrssDuJTTfoFvNS.jpg"
+        ]
+      },
+      {
+        "id": "72857",
+        "actor": "Anna Madeley",
+        "character": "Betty Knox",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
+          "https://image.tmdb.org/t/p/w500/jtFt53GcMYfkWW65q4Js2XGW3Rc.jpg"
+        ]
+      },
+      {
+        "id": "6086",
+        "actor": "Devid Striesow",
+        "character": "Johannes R. Becher",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/dV5Sdfa7ED8gkbof8pWuBfPR7lo.jpg",
+          "https://image.tmdb.org/t/p/w500/bg7OQzIJuh5kZIqWYflP8SpToFJ.jpg",
+          "https://image.tmdb.org/t/p/w500/qp6kyEzczKQgnHVIjms8G8LKuz5.jpg"
+        ]
+      },
+      {
+        "id": "1242987",
+        "actor": "David Menkin",
+        "character": "Arthur Quint",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/wRMjAjsSwFk1HDOFNvH2r2nL9mO.jpg",
+          "https://image.tmdb.org/t/p/w500/rdLzSTbXYGiqRAZM0LHggWUArNi.jpg"
+        ]
+      },
+      {
+        "id": "1335455",
+        "actor": "Joachim Meyerhoff",
+        "character": "Gustaf Gründgens",
+        "images": [
+          "https://image.tmdb.org/t/p/w500/b5ViVvTgKtJXd2z5zPRPRTfYrOF.jpg"
+        ]
+      }
+    ],
+    "backgrounds": [
+      "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "https://image.tmdb.org/t/p/w1280/sSyeRXg3posPAF8XNTHtDurR7sB.jpg",
+      "https://image.tmdb.org/t/p/w1280/jOw1bxrB3TjYF6KAG7CVRxxJW2S.jpg",
+      "https://image.tmdb.org/t/p/w1280/z4e11QijBpkEresCnzWK9CcD1d7.jpg",
+      "https://image.tmdb.org/t/p/w1280/gaH5vjWYFtaEFPVbcuXz9KQxRxG.jpg",
+      "https://image.tmdb.org/t/p/w1280/f7plF7QuPfucWQU5DxqkgLp9gFN.jpg",
+      "https://image.tmdb.org/t/p/w1280/5NM2cwtoxQDVhITAbfxZCG8DXNG.jpg",
+      "https://image.tmdb.org/t/p/w1280/g0qlY0fWimpRap1B3l83624xJVx.jpg",
+      "https://image.tmdb.org/t/p/w1280/3GhA5vGZyLhJDMTjZAobdGxRknB.jpg",
+      "https://image.tmdb.org/t/p/w1280/jJPm9A8FZU6jxUrHf1Dk9ACRQoU.jpg"
+    ],
+    "runtime": 82,
+    "rating": 7.0,
+    "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
+    "trailer_url": "https://www.youtube.com/watch?v=52zHLYf25M0",
+    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1437696_poster.jpg",
+    "backdrop_url": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
     "poster_source": "backdrop_edit",
     "reel_path": null,
     "status": {
