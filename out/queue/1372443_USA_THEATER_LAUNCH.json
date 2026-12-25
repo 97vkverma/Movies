@@ -1,0 +1,13 @@
+{
+  "job_id": "1372443_USA_THEATER_LAUNCH",
+  "movie_id": 1372443,
+  "movie_name": "Mr. Irrelevant",
+  "region": "USA",
+  "window_type": "THEATER",
+  "milestone": "LAUNCH",
+  "image_path": "out\/queue\/1372443_USA_THEATER_LAUNCH.png",
+  "caption": "Mr. Irrelevant\nAvailable in Theaters \/ Cinema\n\nMain Cast: David Corenswet, Isabel May, Michael Shannon\nGenre: Drama\nRuntime: 2h 05 min\nRating: PG-13\nIMDb: Rating: N\/A\n\n#USA #THEATER #LAUNCH #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "661b384d8e8d",
+  "created_at": "2026-12-25T16:12:42Z"
+}
