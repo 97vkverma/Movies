@@ -149,7 +149,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.6,
+      "vote_average": 8.597,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.866,
+      "vote_average": 7.867,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -215,7 +215,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.402,
+      "vote_average": 8.401,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -285,7 +285,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.582,
+      "vote_average": 7.6,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.442,
+      "vote_average": 7.439,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -373,7 +373,7 @@
       "main_cast": "Diego Boneta, Xolo Maridueña, KiKi Layne",
       "genre": "Drama, History",
       "runtime": "1h 42 min",
-      "vote_average": 5.667,
+      "vote_average": 5.7,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 7.768,
+      "vote_average": 7.8,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.078,
+      "vote_average": 8.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -501,7 +501,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 7.0,
+      "vote_average": 7.429,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -527,7 +527,7 @@
       "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
       "genre": "Science Fiction, Action",
       "runtime": "2h 39 min",
-      "vote_average": 7.58,
+      "vote_average": 7.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -637,7 +637,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.062,
+      "vote_average": 7.051,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -689,7 +689,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 7.0,
+      "vote_average": 6.989,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -821,7 +821,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Drama",
       "runtime": "2h 23 min",
-      "vote_average": 7.407,
+      "vote_average": 7.385,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -847,7 +847,7 @@
       "main_cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck",
       "genre": "Drama, History",
       "runtime": "1h 48 min",
-      "vote_average": 8.197,
+      "vote_average": 8.2,
       "ott_providers": "Angel Studios",
       "ott_region": "US",
       "regions": {
@@ -1065,28 +1065,6 @@
         },
         "EUROPE": {
           "date": "2027-02-05",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1599230,
-      "title": "Elsinore",
-      "release_date": "2026-11-20",
-      "presented_by": "me",
-      "main_cast": "Andrew Scott, Olivia Colman, Billie Piper",
-      "genre": "Drama",
-      "runtime": "1h 51 min",
-      "vote_average": 8.1,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-11-20",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2027-01-28",
           "certification": "N/A"
         }
       }
