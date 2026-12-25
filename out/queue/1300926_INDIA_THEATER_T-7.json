@@ -1,0 +1,13 @@
+{
+  "job_id": "1300926_INDIA_THEATER_T-7",
+  "movie_id": 1300926,
+  "movie_name": "The Angry Birds Movie 3",
+  "region": "INDIA",
+  "window_type": "THEATER",
+  "milestone": "T-7",
+  "image_path": "out\/queue\/1300926_INDIA_THEATER_T-7.png",
+  "caption": "The Angry Birds Movie 3\nReleasing on 01 January 2027\n\nMain Cast: Jason Sudeikis, Josh Gad, Rachel Bloom\nGenre: Adventure, Animation\nRuntime: 1h 38 min\nIMDb: 7.0 (TMDb)\n\n#INDIA #THEATER #T7 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "4dbd35bda7c3",
+  "created_at": "2026-12-25T16:12:22Z"
+}
