@@ -1,0 +1,13 @@
+{
+  "job_id": "1170608_EUROPE_THEATER_WEEKLY-2",
+  "movie_id": 1170608,
+  "movie_name": "Dune: Part Three",
+  "region": "EUROPE",
+  "window_type": "THEATER",
+  "milestone": "WEEKLY-2",
+  "image_path": "out\/queue\/1170608_EUROPE_THEATER_WEEKLY-2.png",
+  "caption": "Dune: Part Three\nAvailable in Theaters \/ Cinema\n\nMain Cast: Timothée Chalamet, Zendaya, Jason Momoa\nGenre: Science Fiction, Drama\nRuntime: 2h 31 min\nRating: TP\nIMDb: 7.4 (TMDb)\n\n#EUROPE #THEATER #WEEKLY2 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "3409a2c7cedc",
+  "created_at": "2026-12-25T16:11:37Z"
+}
