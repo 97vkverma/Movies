@@ -1,0 +1,13 @@
+{
+  "job_id": "1091227_USA_THEATER_T-15",
+  "movie_id": 1091227,
+  "movie_name": "Hurricanna",
+  "region": "USA",
+  "window_type": "THEATER",
+  "milestone": "T-15",
+  "image_path": "out\/queue\/1091227_USA_THEATER_T-15.png",
+  "caption": "Hurricanna\nReleasing on 08 January 2027\n\nMain Cast: Sylvia Hoeks, Holly Hunter, Mark Duplass\nGenre: Drama\nRuntime: 1h 36 min\nRating: R\nIMDb: Rating: N\/A\n\n#USA #THEATER #T15 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "d76338c02158",
+  "created_at": "2026-12-25T16:11:28Z"
+}
