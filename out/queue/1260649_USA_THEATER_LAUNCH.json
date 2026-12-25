@@ -1,0 +1,13 @@
+{
+  "job_id": "1260649_USA_THEATER_LAUNCH",
+  "movie_id": 1260649,
+  "movie_name": "Jumanji: Open World",
+  "region": "USA",
+  "window_type": "THEATER",
+  "milestone": "LAUNCH",
+  "image_path": "out\/queue\/1260649_USA_THEATER_LAUNCH.png",
+  "caption": "Jumanji: Open World\nAvailable in Theaters \/ Cinema\n\nMain Cast: Dwayne Johnson, Kevin Hart, Jack Black\nGenre: Adventure, Comedy\nRuntime: 2h 01 min\nRating: PG-13\nIMDb: 7.8 (TMDb)\n\n#USA #THEATER #LAUNCH #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "8de62c39e5fe",
+  "created_at": "2026-12-25T16:11:48Z"
+}
