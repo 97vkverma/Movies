@@ -1,0 +1,13 @@
+{
+  "job_id": "1422_IN_OTT_LIVE",
+  "movie_id": 1422,
+  "movie_name": "The Departed",
+  "region": "INDIA",
+  "window_type": "OTT",
+  "milestone": "OTT_LIVE",
+  "image_path": "out\/queue\/1422_IN_OTT_LIVE.png",
+  "caption": "The Departed\nAvailable on Amazon Prime Video, Amazon Prime Video with Ads\n\nMain Cast: Leonardo DiCaprio, Matt Damon, Jack Nicholson\nGenre: Drama, Thriller\nRuntime: 2h 31 min\nIMDb: 8.2 (TMDb)\n\n#INDIA #OTT #OTT_LIVE #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "ac985ec65f71",
+  "created_at": "2026-12-25T16:11:45Z"
+}
