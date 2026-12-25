@@ -1,1989 +1,1287 @@
-[
-  {
-    "id": "1170608",
-    "title": "Dune: Part Three",
-    "genres": [
-      "Sci-Fi",
-      "Drama",
-      "Action"
-    ],
-    "release_date": "2026-12-18",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Denis Villeneuve",
-    "cast": [
-      "Timothée Chalamet",
-      "Zendaya",
-      "Jason Momoa",
-      "Florence Pugh",
-      "Anya Taylor-Joy",
-      "Robert Pattinson",
-      "Dave Whitehead"
-    ],
-    "characters": [
-      {
-        "id": "1190668",
-        "actor": "Timothée Chalamet",
-        "character": "Paul Atreides",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/dFxpwRpmzpVfP1zjluH68DeQhyj.jpg",
-          "https://image.tmdb.org/t/p/w500/c3NJxKbnKkQsttxA2XVh4pwPpIt.jpg",
-          "https://image.tmdb.org/t/p/w500/s7tLWtxTI8owGJ5xWZC8iNZdu1d.jpg",
-          "https://image.tmdb.org/t/p/w500/axENiFIrSz5B7UuWkMT7PDe7CaO.jpg",
-          "https://image.tmdb.org/t/p/w500/98pz2MH2JT7Yw0sUJGrA5Oqtbo8.jpg"
-        ]
-      },
-      {
-        "id": "505710",
-        "actor": "Zendaya",
-        "character": "Chani",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3WdOloHpjtjL96uVOhFRRCcYSwq.jpg",
-          "https://image.tmdb.org/t/p/w500/cc5gOrkI2vO1sAWynTjCJ1S9qIn.jpg",
-          "https://image.tmdb.org/t/p/w500/1qup8tSt95HLbcy2c2xrx4iJNxv.jpg",
-          "https://image.tmdb.org/t/p/w500/6TE2AlOUqcrs7CyJiWYgodmee1r.jpg",
-          "https://image.tmdb.org/t/p/w500/3mBb2craX3adj73FJZpslqV61v7.jpg"
-        ]
-      },
-      {
-        "id": "117642",
-        "actor": "Jason Momoa",
-        "character": "Hayt / Duncan Idaho",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/rsdpJXHtKDq4oAlWQyF01N4neBV.jpg",
-          "https://image.tmdb.org/t/p/w500/3troAR6QbSb6nUFMDu61YCCWLKa.jpg",
-          "https://image.tmdb.org/t/p/w500/3q2iVSCX8EVQkuY2n3OWgXBnnNT.jpg",
-          "https://image.tmdb.org/t/p/w500/6dEFBpZH8C8OijsynkSajQT99Pb.jpg",
-          "https://image.tmdb.org/t/p/w500/jqIJ68emr9o3r5hxoH4QqqvkVl6.jpg"
-        ]
-      },
-      {
-        "id": "1373737",
-        "actor": "Florence Pugh",
-        "character": "Empress Irulan",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qqDsryavx9rwSMhDAxW6OC7oNQg.jpg",
-          "https://image.tmdb.org/t/p/w500/32bSZwIdTnq60JuJk8o9rbJewF5.jpg",
-          "https://image.tmdb.org/t/p/w500/6Sjz9teWjrMY9lF2o9FCo4XmoRh.jpg",
-          "https://image.tmdb.org/t/p/w500/xZtmmhOE3pq4lnm1vmn9KkaW7eT.jpg",
-          "https://image.tmdb.org/t/p/w500/f8e41Oon18FiEZr4zgyJDVUqOeh.jpg"
-        ]
-      },
-      {
-        "id": "1397778",
-        "actor": "Anya Taylor-Joy",
-        "character": "Alia Atreides",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qYNofOjlRke2MlJVihmJmEdQI4v.jpg",
-          "https://image.tmdb.org/t/p/w500/jxAbDJWvz4p1hoFpJYG5vY2dQmq.jpg",
-          "https://image.tmdb.org/t/p/w500/gOSoqWg4zyO40DOWf9hQjzl3cBl.jpg",
-          "https://image.tmdb.org/t/p/w500/yZpghhtKM2VZHDx6JGAZqAVU4PL.jpg",
-          "https://image.tmdb.org/t/p/w500/wA1ZT3GSWvRjcJP96VRRARs9zEe.jpg"
-        ]
-      },
-      {
-        "id": "11288",
-        "actor": "Robert Pattinson",
-        "character": "Scytale",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3qZ09UE7lN6AtorfXFRYpEtSY93.jpg",
-          "https://image.tmdb.org/t/p/w500/aQr7LOIBe15krp0SMbtKAEVUGrT.jpg",
-          "https://image.tmdb.org/t/p/w500/8A4PS5iG7GWEAVFftyqMZKl3qcr.jpg",
-          "https://image.tmdb.org/t/p/w500/6RVxNlNmc0DIfZzaJKCJM43If3M.jpg",
-          "https://image.tmdb.org/t/p/w500/cAyQSJFdVn7VdGXK9X7R5K8wMm5.jpg"
-        ]
-      },
-      {
-        "id": "1406066",
-        "actor": "Dave Whitehead",
-        "character": "Guild Navigator (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/gz9c12TKVvIyAxnDZXic6JGxoVg.jpg"
-        ]
+{
+  "updated_at": "2026-12-25",
+  "movies": [
+    {
+      "id": 453,
+      "title": "A Beautiful Mind",
+      "release_date": "2001-12-14",
+      "presented_by": "me",
+      "main_cast": "Russell Crowe, Jennifer Connelly, Ed Harris",
+      "genre": "Drama, Romance",
+      "runtime": "2h 16 min",
+      "vote_average": 7.854,
+      "ott_providers": "Amazon Prime Video, JioHotstar",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2001-12-21",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2002-02-13",
+          "certification": "12"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "https://image.tmdb.org/t/p/w1280/7deeii8Q8JRNhlrDiNMhDU4mHgs.jpg",
-      "https://image.tmdb.org/t/p/w1280/i5E9H7Ik0u61ylDDTbmUpTL3Yw.jpg",
-      "https://image.tmdb.org/t/p/w1280/g9NhPUTF0rq3M7Ulr9bJNij34kg.jpg",
-      "https://image.tmdb.org/t/p/w1280/fgISFNlz8ZBplHa5cNXDsPe6VYK.jpg",
-      "https://image.tmdb.org/t/p/w1280/jmFqk7FFgmB7BrNZFON3p2XN9PA.jpg",
-      "https://image.tmdb.org/t/p/w1280/w6DjFvXTXbSlG8pfGcqjBTjrSWc.jpg",
-      "https://image.tmdb.org/t/p/w1280/9z70zz43UCvP7QpCt7IfexKJwuv.jpg",
-      "https://image.tmdb.org/t/p/w1280/vpJamXTiH3KE5wMkTkHPYeNNq31.jpg",
-      "https://image.tmdb.org/t/p/w1280/h7DKstNedRrnJn1CVGQID7WEZKy.jpg"
-    ],
-    "runtime": 151,
-    "rating": 7.4,
-    "overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-    "trailer_url": "https://www.youtube.com/watch?v=uJqaGLmZpGo",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1170608_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1145110",
-    "title": "King",
-    "genres": [
-      "Action",
-      "Thriller"
-    ],
-    "release_date": "2026-12-24",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Siddharth Anand",
-    "cast": [
-      "Shah Rukh Khan",
-      "Suhana Khan",
-      "Deepika Padukone",
-      "Abhishek Bachchan",
-      "Rani Mukerji",
-      "Anil Kapoor",
-      "Jaideep Ahlawat"
-    ],
-    "characters": [
-      {
-        "id": "35742",
-        "actor": "Shah Rukh Khan",
-        "character": "King / Vijay",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tKeQhSyXyzlzxNtxFq24iIvzXrC.jpg",
-          "https://image.tmdb.org/t/p/w500/d8jQehnCiGuLhZbs1DyB2uDu5BA.jpg",
-          "https://image.tmdb.org/t/p/w500/tCEppfUu0g2Luu0rS5VKMoL4eSw.jpg",
-          "https://image.tmdb.org/t/p/w500/gc3Ul6EtVYKgjBuYAaD8U2qIcSl.jpg",
-          "https://image.tmdb.org/t/p/w500/eExmb0R3tkLSt7funLiWOrZVqAk.jpg"
-        ]
-      },
-      {
-        "id": "2543453",
-        "actor": "Suhana Khan",
-        "character": "Mahek",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/iOwA7DenXjNqF9CpUnPoKeAZrRm.jpg",
-          "https://image.tmdb.org/t/p/w500/13UtaaBHz1UeX7Rm5tEQL20yI0b.jpg",
-          "https://image.tmdb.org/t/p/w500/yErEO9xHDjSm4mhG9UvP1xD9Yn2.jpg",
-          "https://image.tmdb.org/t/p/w500/nLp8OT5PdWx3bWhEVTJPAS0qh74.jpg",
-          "https://image.tmdb.org/t/p/w500/zJsaDjJf3J0hsHaeFEbC77cFX68.jpg"
-        ]
-      },
-      {
-        "id": "53975",
-        "actor": "Deepika Padukone",
-        "character": "Ginny",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/rzvvBQ0r6oiqDdzcsdTRB7jN4Rx.jpg",
-          "https://image.tmdb.org/t/p/w500/sXgEh0z6NzyvmEeBeLPK1ON7NBY.jpg",
-          "https://image.tmdb.org/t/p/w500/kBGmOExBHwbVZDmGegGx3qZWw89.jpg",
-          "https://image.tmdb.org/t/p/w500/filYGcGaHwmBJrTwsJ2aTRhBNph.jpg",
-          "https://image.tmdb.org/t/p/w500/cR8vbNn4ussFFVbZv5Tx9FIddrW.jpg"
-        ]
-      },
-      {
-        "id": "35793",
-        "actor": "Abhishek Bachchan",
-        "character": "Samar",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/cALtfAvfUtS0Luf8MZaSiLfFRwd.jpg",
-          "https://image.tmdb.org/t/p/w500/o2hWC004VnRyGLOgg8OjiP1Ch5A.jpg",
-          "https://image.tmdb.org/t/p/w500/k7ZwVnMRwfSyzFmNayLz3jcD0e2.jpg"
-        ]
-      },
-      {
-        "id": "35776",
-        "actor": "Rani Mukerji",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/t82PAPb2ZGicWvHco72V2XEh0Lo.jpg",
-          "https://image.tmdb.org/t/p/w500/oh6beHB84Keas0H13laqEUO1YlC.jpg",
-          "https://image.tmdb.org/t/p/w500/6bm1lhrEgGFpOLBjvcOi3aoQmtg.jpg",
-          "https://image.tmdb.org/t/p/w500/46OC4aOQNhnjFETGY1t6ZgtVuo1.jpg",
-          "https://image.tmdb.org/t/p/w500/6wfvZQQN54I56WRWzjqRdYP9iOZ.jpg"
-        ]
-      },
-      {
-        "id": "72118",
-        "actor": "Anil Kapoor",
-        "character": "Vikram Raizada",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/dwvnpiwg9m2zj0VHzlgzEotFl0G.jpg",
-          "https://image.tmdb.org/t/p/w500/6RcrXGFzO50Tazqc8tbDlzYKvTd.jpg",
-          "https://image.tmdb.org/t/p/w500/9TUy7BO42uOQD31X7F1RNwL0NXH.jpg"
-        ]
-      },
-      {
-        "id": "973402",
-        "actor": "Jaideep Ahlawat",
-        "character": "Jayant",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/uILn4y8EWbMdeu71laMsh8zHY0M.jpg",
-          "https://image.tmdb.org/t/p/w500/enozGh9xcnJSQ8L4bIJ58kZDg6Z.jpg",
-          "https://image.tmdb.org/t/p/w500/w7P6oqHHqLmjQ9xAhxJ2jRaCWBf.jpg",
-          "https://image.tmdb.org/t/p/w500/mftjBU4fb6AEgqrbmU5BUTQ3YI5.jpg"
-        ]
+    },
+    {
+      "id": 1422,
+      "title": "The Departed",
+      "release_date": "2006-10-04",
+      "presented_by": "me",
+      "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
+      "genre": "Drama, Thriller",
+      "runtime": "2h 31 min",
+      "vote_average": 8.161,
+      "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2006-10-05",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2006-10-06",
+          "certification": "18"
+        },
+        "INDIA": {
+          "date": "2007-10-31",
+          "certification": "A"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
-      "https://image.tmdb.org/t/p/w1280/rgfZlNvLS3aDN5h30X6QqYggkDx.jpg",
-      "https://image.tmdb.org/t/p/w1280/7Jb2BipPiZ2wdfXlIfWYVVY4fRe.jpg",
-      "https://image.tmdb.org/t/p/w1280/yTyJQ9bSl9hq2QFd9vpOtzi5H7r.jpg",
-      "https://image.tmdb.org/t/p/w1280/8ryrJNAQhzlmT5zYn49FlZ5q8iD.jpg",
-      "https://image.tmdb.org/t/p/w1280/fpuW1P1myNIM4uRfyfgS8JEfLbi.jpg",
-      "https://image.tmdb.org/t/p/w1280/4XwP2LfaO8Nk00yXqhVeEZOixBP.jpg",
-      "https://image.tmdb.org/t/p/w1280/JiyZHUJ3svc7hz8JZYvHXfp5Yy.jpg",
-      "https://image.tmdb.org/t/p/w1280/legcPRSOLsbDDQjppNYy7akOazM.jpg",
-      "https://image.tmdb.org/t/p/w1280/dbyFp8tGiPzeNzJWJQ0gKastIY8.jpg"
-    ],
-    "runtime": 197,
-    "rating": 7.3,
-    "overview": "Mentor and disciple embark on a perilous journey, pushing their survival skills to the limit against overwhelming odds and unforgiving environments.",
-    "trailer_url": "https://www.youtube.com/watch?v=6AEju7_sZxg",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1145110_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tInyP783MTHruydmJMSo7mfag1U.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1504729",
-    "title": "Athimanoharam",
-    "genres": [
-      "Drama",
-      "Thriller",
-      "Comedy"
-    ],
-    "release_date": "2026-12-24",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Tharun Moorthy",
-    "cast": [
-      "Mohanlal",
-      "Meera Jasmine",
-      "Manoj K Jayan",
-      "Jagadish",
-      "Lalu Alex",
-      "Mukesh",
-      "Manju Pillai"
-    ],
-    "characters": [
-      {
-        "id": "82732",
-        "actor": "Mohanlal",
-        "character": "T.S. Lovelajan",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wvoBULQimwguAGPOHZ8TDoy7jBJ.jpg",
-          "https://image.tmdb.org/t/p/w500/qQLZgSwskFW7VxSVfyZMV933jUU.jpg",
-          "https://image.tmdb.org/t/p/w500/4oQtVIfXVpQESBgkjI9j9v7jMkQ.jpg",
-          "https://image.tmdb.org/t/p/w500/igAgAEbmHi1jB9mWxFslCHeXjcB.jpg",
-          "https://image.tmdb.org/t/p/w500/mGCXkMv8BcIcv944xxcZozIzfIi.jpg"
-        ]
-      },
-      {
-        "id": "237624",
-        "actor": "Meera Jasmine",
-        "character": "Naicy",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/8qCDXQY8GuYcy1bEjlUgl8lcap4.jpg",
-          "https://image.tmdb.org/t/p/w500/df5WMEEpEIsCIebDCfnLcP1UHuL.jpg",
-          "https://image.tmdb.org/t/p/w500/14MsYKoMLCtDw44FviYw6ooAtj3.jpg"
-        ]
-      },
-      {
-        "id": "587719",
-        "actor": "Manoj K Jayan",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/fMab8GC6imzyIzdNncaFRuYGxKj.jpg",
-          "https://image.tmdb.org/t/p/w500/jTKRE7c208lvZLNwrLtMleiV8DS.jpg"
-        ]
-      },
-      {
-        "id": "111669",
-        "actor": "Jagadish",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/ml3XX5bWPIdHUPvqhW2MYYZ8H7Y.jpg",
-          "https://image.tmdb.org/t/p/w500/jsYaW2Bs0wJCBmEU9KT2OtaUrqe.jpg"
-        ]
-      },
-      {
-        "id": "1037954",
-        "actor": "Lalu Alex",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vK4aDoB3W68Ln730mNY9TuYcaTP.jpg"
-        ]
-      },
-      {
-        "id": "82733",
-        "actor": "Mukesh",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/pr71Cnvv2ouNKGDRmfPoMnSgWlh.jpg",
-          "https://image.tmdb.org/t/p/w500/zFdvuL90ek2U32lJdGM9ePZA8jC.jpg",
-          "https://image.tmdb.org/t/p/w500/54hOamoZQZRK4E6xORg664l4Ajj.jpg"
-        ]
-      },
-      {
-        "id": "1292383",
-        "actor": "Manju Pillai",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/8f6ieQcvTM1Mi28SWG2HnXz2a4q.jpg",
-          "https://image.tmdb.org/t/p/w500/sYIELF2pFLckSem9GMiew9GEvdP.jpg"
-        ]
+    },
+    {
+      "id": 1581,
+      "title": "The Holiday",
+      "release_date": "2006-12-05",
+      "presented_by": "me",
+      "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
+      "genre": "Comedy, Romance",
+      "runtime": "2h 16 min",
+      "vote_average": 7.099,
+      "ott_providers": "Netflix, Amazon Prime Video",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2006-12-08",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2006-12-05",
+          "certification": "7"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
-      "https://image.tmdb.org/t/p/w1280/uSRsF1YsYaVSR2ZPSzFMIAdIAWS.jpg",
-      "https://image.tmdb.org/t/p/w1280/qMemU1jMm7Y3PVIyS11EtMWnS9Y.jpg",
-      "https://image.tmdb.org/t/p/w1280/votuOYHn6Z2acOH7UHoaAtzFaDY.jpg",
-      "https://image.tmdb.org/t/p/w1280/2UoaRajB99Rslo4f4aaKR6JagUL.jpg",
-      "https://image.tmdb.org/t/p/w1280/9wVCdBOLyBov7IJjInl8uWf1bvT.jpg",
-      "https://image.tmdb.org/t/p/w1280/AkC37a7OeYUyzzAWqz5wQCTKTxw.jpg",
-      "https://image.tmdb.org/t/p/w1280/dMUJWdrdXh5j7lk9zlNLKKwBjGN.jpg",
-      "https://image.tmdb.org/t/p/w1280/hHFmQ1M5tGJRjICZEXAB0KOB7eT.jpg",
-      "https://image.tmdb.org/t/p/w1280/ftOEth7Sl1zadIB9Fqt5FaKf4kM.jpg"
-    ],
-    "runtime": 180,
-    "rating": null,
-    "overview": "Sub-Inspector T. S. Lovelajan and his family navigate the grueling psychological toll of law enforcement as demanding professional duties directly clash with domestic life.",
-    "trailer_url": null,
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1504729_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/tGcLjQm3ZhScvdYIlUSygm3SoIb.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1675315",
-    "title": "Love Bite",
-    "genres": [
-      "Horror",
-      "Comedy"
-    ],
-    "release_date": "2026-12-18",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Selvin Raj Xavier",
-    "cast": [
-      "Santhanam",
-      "Aparna Das",
-      "Anandaraj",
-      "Rajendran",
-      "VTV Ganesh",
-      "Redin Kingsley",
-      "Adithya Kathir"
-    ],
-    "characters": [
-      {
-        "id": "141076",
-        "actor": "Santhanam",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/6OoqLm0jzC1Ko6jMGdIJrVWM9nk.jpg"
-        ]
-      },
-      {
-        "id": "2288336",
-        "actor": "Aparna Das",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/eLcg4bZfNVOW0h0T7AWonpSpu3g.jpg"
-        ]
-      },
-      {
-        "id": "581072",
-        "actor": "Anandaraj",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/gZxzckfurzV0oQOME8b1ATNoMHD.jpg",
-          "https://image.tmdb.org/t/p/w500/sTOQA0lxuwOFGfJfWTN5xUPMyKi.jpg"
-        ]
-      },
-      {
-        "id": "1064131",
-        "actor": "Rajendran",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jgIYDgHQVg1ZPbpK1P2r51W3G7M.jpg"
-        ]
-      },
-      {
-        "id": "565865",
-        "actor": "VTV Ganesh",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5JomvpPx6PrExYcZAbHM1MoHjoZ.jpg"
-        ]
-      },
-      {
-        "id": "2860067",
-        "actor": "Redin Kingsley",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/JX9ukTnXCNBlsbQeHGY85qf3du.jpg",
-          "https://image.tmdb.org/t/p/w500/jbwVmXRtCQuKTFbJAKiHESRj2Ub.jpg"
-        ]
-      },
-      {
-        "id": "3386074",
-        "actor": "Adithya Kathir",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/yLg6XTpKRra164XLYypPlnn0owR.jpg",
-          "https://image.tmdb.org/t/p/w500/7m1QWnN3UR1SazyEWMs4SNlGjdJ.jpg"
-        ]
+    },
+    {
+      "id": 5255,
+      "title": "The Polar Express",
+      "release_date": "2004-11-10",
+      "presented_by": "me",
+      "main_cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen",
+      "genre": "Adventure, Animation",
+      "runtime": "1h 40 min",
+      "vote_average": 6.73,
+      "ott_providers": "Netflix, JioHotstar",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2004-11-10",
+          "certification": "G"
+        },
+        "EUROPE": {
+          "date": "2004-11-25",
+          "certification": "6"
+        },
+        "INDIA": {
+          "date": "2004-12-24",
+          "certification": "N/A"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
-      "https://image.tmdb.org/t/p/w1280/puuO2yj9JtAJAPFVeO9xG8ev0HN.jpg",
-      "https://image.tmdb.org/t/p/w1280/tfz5mnUppGy1GilgCJk9AOzNAgC.jpg",
-      "https://image.tmdb.org/t/p/w1280/8gn5Cj0px347aGiF60Uwlc9v4b0.jpg",
-      "https://image.tmdb.org/t/p/w1280/ySMtbahHLO2qell9ZzDGJxyM2hR.jpg",
-      "https://image.tmdb.org/t/p/w1280/6bOQtPDzWdoj7ebQBNPxnUtIKnx.jpg",
-      "https://image.tmdb.org/t/p/w1280/wX9azSri11wHUp4ZCLwTiii8rRA.jpg"
-    ],
-    "runtime": 141,
-    "rating": null,
-    "overview": "An ancient virus sparks a zombie outbreak in the village of Kadiyur, pushing everyday locals including Kathir and Amirtha into chaotic survival.",
-    "trailer_url": null,
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1675315_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/rs5htsauP2Ht274fKOiaIqITJuu.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1306500",
-    "title": "Moon Walk",
-    "genres": [
-      "Comedy",
-      "Drama"
-    ],
-    "release_date": "2026-12-24",
-    "category": "Now in Cinema",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Manoj Nirmala Sreedharan",
-    "cast": [
-      "Prabhu Deva",
-      "Yogi Babu",
-      "A.R. Rahman",
-      "Aju Varghese",
-      "Arjun Ashokan",
-      "Sathish Kumar",
-      "Nishma Chengappa"
-    ],
-    "characters": [
-      {
-        "id": "89154",
-        "actor": "Prabhu Deva",
-        "character": "Babooty",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/lfVxoyweEPkIu6zFa44ajPuSJA1.jpg",
-          "https://image.tmdb.org/t/p/w500/d6swsmuzdeWiwOHMQJjCudiuL0e.jpg"
-        ]
-      },
-      {
-        "id": "1540764",
-        "actor": "Yogi Babu",
-        "character": "Doctor Muthuvel Pandian/Nolan Kumar/95 Ram/Beedalal/Shreyas Iyer/Dhodanna/Bavaji/Bureau Babu/Pappu/Dubai Mathew/Kamalam",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/4UMOPd8NqGfKp19VQHsnIzlSRUl.jpg",
-          "https://image.tmdb.org/t/p/w500/vjUkJ67Bkv47TVHYIcQfQdjDqJw.jpg",
-          "https://image.tmdb.org/t/p/w500/lTNb5POaftGHXzgN9aIegcehh89.jpg",
-          "https://image.tmdb.org/t/p/w500/dYRCNyYzCTrzTznqMd8EMcpU5TO.jpg"
-        ]
-      },
-      {
-        "id": "5288",
-        "actor": "A.R. Rahman",
-        "character": "A.R. Rahman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3po8IwdtONY72BuXr7ZhZZ0ugxQ.jpg",
-          "https://image.tmdb.org/t/p/w500/wOamROCjVADuatLulQI4aSswiGH.jpg",
-          "https://image.tmdb.org/t/p/w500/vRkSrUAI2qyMMtpAAggAcxBJjPC.jpg",
-          "https://image.tmdb.org/t/p/w500/4t20bjZrqpSRNH68svsNaMJ1QPS.jpg",
-          "https://image.tmdb.org/t/p/w500/lB7L8O8C7WWtDkzpeTsvziu1Opg.jpg"
-        ]
-      },
-      {
-        "id": "1130154",
-        "actor": "Aju Varghese",
-        "character": "Lord Djokovic",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1kP34TpAdUt174VZWCaxHua2sy1.jpg",
-          "https://image.tmdb.org/t/p/w500/pKoRksGJj2yRmRZ1pVwbu9uO07m.jpg",
-          "https://image.tmdb.org/t/p/w500/x0gYhSZQBka2B3l2sbPriGuIqXL.jpg",
-          "https://image.tmdb.org/t/p/w500/72qO5f9O0SKFj44oUaZESjnreiF.jpg",
-          "https://image.tmdb.org/t/p/w500/qkyes83s2pqpPfVh20IuZu2E5lV.jpg"
-        ]
-      },
-      {
-        "id": "1440952",
-        "actor": "Arjun Ashokan",
-        "character": "Luna",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3uynYipF0acOdIz1cthnfabOs1r.jpg",
-          "https://image.tmdb.org/t/p/w500/fA9V9ImvGlLGQ9HWB68j8d8eo0J.jpg"
-        ]
-      },
-      {
-        "id": "3919865",
-        "actor": "Nishma Chengappa",
-        "character": "Nagma",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tAoGB8HnY9EZCCZy1ZQhhLKRmbw.jpg"
-        ]
+    },
+    {
+      "id": 592831,
+      "title": "Megalopolis",
+      "release_date": "2024-09-25",
+      "presented_by": "me",
+      "main_cast": "Adam Driver, Giancarlo Esposito, Nathalie Emmanuel",
+      "genre": "Science Fiction, Drama",
+      "runtime": "2h 18 min",
+      "vote_average": 5.1,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2024-09-27",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2024-09-25",
+          "certification": "TP"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg"
-    ],
-    "runtime": 0,
-    "rating": null,
-    "overview": "",
-    "trailer_url": null,
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1306500_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/7htVHBuIFkxzQXfXJjp5JM0BKza.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1260649",
-    "title": "Jumanji: Open World",
-    "genres": [
-      "Adventure",
-      "Comedy",
-      "Fantasy"
-    ],
-    "release_date": "2026-12-31",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Jake Kasdan",
-    "cast": [
-      "Dwayne Johnson",
-      "Kevin Hart",
-      "Jack Black",
-      "Karen Gillan",
-      "Alex Wolff",
-      "Morgan Turner",
-      "Madison Iseman"
-    ],
-    "characters": [
-      {
-        "id": "18918",
-        "actor": "Dwayne Johnson",
-        "character": "Dr. Smolder Bravestone",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5QApZVV8FUFlVxQpIK3Ew6cqotq.jpg",
-          "https://image.tmdb.org/t/p/w500/fMz89qu1AigGVsX8WY4erX1tGzA.jpg",
-          "https://image.tmdb.org/t/p/w500/cgoy7t5Ve075naBPcewZrc08qGw.jpg",
-          "https://image.tmdb.org/t/p/w500/etP1wpw707rNT1kUbuvG0NhLFIa.jpg",
-          "https://image.tmdb.org/t/p/w500/xNHtNaVNnAOnG2xsFcxJsVIMUds.jpg"
-        ]
-      },
-      {
-        "id": "55638",
-        "actor": "Kevin Hart",
-        "character": "Franklin 'Mouse' Finbar",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/byiNydUlM6oP8diA7WMvYbNM7a1.jpg",
-          "https://image.tmdb.org/t/p/w500/7OwsFfoxNGIfWwSmdORyB7v8XNj.jpg",
-          "https://image.tmdb.org/t/p/w500/kJ1FxUMsG755WzimsGzG5SMVySd.jpg",
-          "https://image.tmdb.org/t/p/w500/tpYZZchhK0cEKwvPSkS1RtTGPf6.jpg",
-          "https://image.tmdb.org/t/p/w500/1mp95DQQrvfWttiJnvFnIF3VECR.jpg"
-        ]
-      },
-      {
-        "id": "70851",
-        "actor": "Jack Black",
-        "character": "Professor Sheldon 'Shelly' Oberon",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/rtCx0fiYxJVhzXXdwZE2XRTfIKE.jpg",
-          "https://image.tmdb.org/t/p/w500/59IhgCtiWI5yTfzPhsjzg7GjCjm.jpg",
-          "https://image.tmdb.org/t/p/w500/9QKdFKfc3Zi5XwnQHrFukFMpo5o.jpg",
-          "https://image.tmdb.org/t/p/w500/5gMj68FGKrmanmBrvJaDYdRKWdE.jpg",
-          "https://image.tmdb.org/t/p/w500/cor9NWtVn8i2BoE4SMBE6CW0FHd.jpg"
-        ]
-      },
-      {
-        "id": "543261",
-        "actor": "Karen Gillan",
-        "character": "Ruby Roundhouse",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qYx8CflXVq48nGKX1IJsDrAj0sT.jpg",
-          "https://image.tmdb.org/t/p/w500/6WgDVH5OiR0gZ6WlQZSWgv3Wl1U.jpg",
-          "https://image.tmdb.org/t/p/w500/rWx8u4F4aYIqmjJDeMK78ysPsu0.jpg",
-          "https://image.tmdb.org/t/p/w500/kFLXcFdok3ShDxylr3WNreQphQm.jpg",
-          "https://image.tmdb.org/t/p/w500/o3zZyCmyrFLqmgeB0D2Ks773CXZ.jpg"
-        ]
-      },
-      {
-        "id": "934281",
-        "actor": "Alex Wolff",
-        "character": "Spencer Gilpin",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/7PMu5zFOEH7PqFDzrKThgKD4Ndf.jpg",
-          "https://image.tmdb.org/t/p/w500/hMhGWS5nB7ZGA3B1aefY39pizgm.jpg",
-          "https://image.tmdb.org/t/p/w500/3Y9KIICrbTBgtvQFk3RVEJgrtXr.jpg",
-          "https://image.tmdb.org/t/p/w500/9Xrq360pqpw3unye4T6zn2xz4q2.jpg",
-          "https://image.tmdb.org/t/p/w500/sLubGi1jlx2VuBonZcce8xx2yhL.jpg"
-        ]
-      },
-      {
-        "id": "1188567",
-        "actor": "Morgan Turner",
-        "character": "Martha Kaply",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/oIpJr6lOOwixCGfpcTT42n7VKsO.jpg",
-          "https://image.tmdb.org/t/p/w500/xQ76S7GeUGF0u5Y3CFWrIZI2AZf.jpg",
-          "https://image.tmdb.org/t/p/w500/bqNBU7i3KVySRq5MB7ESyr1l5wO.jpg"
-        ]
-      },
-      {
-        "id": "1597855",
-        "actor": "Madison Iseman",
-        "character": "Bethany",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/AfFSYlXXbcXnRj6k8Mheffw7HiF.jpg",
-          "https://image.tmdb.org/t/p/w500/rVJgXWlo6QADaU6iNfPXCxXKPF.jpg",
-          "https://image.tmdb.org/t/p/w500/5JVhacnNhqLcWpGPH1fqL7Ovq7g.jpg",
-          "https://image.tmdb.org/t/p/w500/b3Jj2S2faoxKjo93csGIAUwW0YY.jpg",
-          "https://image.tmdb.org/t/p/w500/hjWZ63jDSSFzoDhhiwvfVh5BlmN.jpg"
-        ]
+    },
+    {
+      "id": 621304,
+      "title": "Children of Blood and Bone",
+      "release_date": "2027-01-13",
+      "presented_by": "me",
+      "main_cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+      "genre": "Fantasy, Action",
+      "runtime": "2h 26 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2027-01-14",
+          "certification": "N/A"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/AjyHIOGBwekbtmkvIsdXI1KWoMf.jpg",
-      "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-      "https://image.tmdb.org/t/p/w1280/v6WWebk9e4wu9Ft8y623eDVgiYw.jpg",
-      "https://image.tmdb.org/t/p/w1280/vaYfhMuwFwsMqyMnu9amtS9hUHE.jpg",
-      "https://image.tmdb.org/t/p/w1280/3u8KLfkVDBwim7XAqMan5zXtber.jpg",
-      "https://image.tmdb.org/t/p/w1280/y959Geigvoqahys9jBEs05aPLC0.jpg",
-      "https://image.tmdb.org/t/p/w1280/pYN5Zjc3l1hj2hMeBbzRYDYTC1E.jpg",
-      "https://image.tmdb.org/t/p/w1280/sI65LrPqw0w9VYHfWfa0KoO5c1J.jpg",
-      "https://image.tmdb.org/t/p/w1280/x1jlepmpLx1omhl7zZHMiA71mzw.jpg",
-      "https://image.tmdb.org/t/p/w1280/103Rtn9L9CnTJMzv1opxNWIZUKe.jpg"
-    ],
-    "runtime": 121,
-    "rating": 7.7,
-    "overview": "Our heroes have escaped the ever-changing jungles of Jumanji before, but this time, the game comes home—as Jumanji breaks free of its console, unleashing its chaos into our world.",
-    "trailer_url": "https://www.youtube.com/watch?v=SLiWA0DIMQw",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1260649_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/a8xudyesPoFALJ7l56MY27MJivu.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1300926",
-    "title": "The Angry Birds Movie 3",
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Comedy"
-    ],
-    "release_date": "2027-01-01",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "John Rice",
-    "cast": [
-      "Jason Sudeikis",
-      "Josh Gad",
-      "Rachel Bloom",
-      "Emma Myers",
-      "Walker Scobell",
-      "Danny McBride",
-      "Marcello Hernández"
-    ],
-    "characters": [
-      {
-        "id": "58224",
-        "actor": "Jason Sudeikis",
-        "character": "Red (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/uuacnP9DOHMsmj8FhBi0cWWDgrn.jpg",
-          "https://image.tmdb.org/t/p/w500/mtyHlptqMhIwnUhTGRQX55evvsz.jpg",
-          "https://image.tmdb.org/t/p/w500/smNK3CLjZYC6wAcgHeMqf90qU0O.jpg",
-          "https://image.tmdb.org/t/p/w500/uBsecClyrDAix9K2dxmrdGIT7F6.jpg",
-          "https://image.tmdb.org/t/p/w500/bvXW2GANA24R37WJR5R02qBlVMu.jpg"
-        ]
-      },
-      {
-        "id": "54415",
-        "actor": "Josh Gad",
-        "character": "Chuck (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/17iKlfWZBDTAucqjkhRKHr9xjIz.jpg",
-          "https://image.tmdb.org/t/p/w500/bXqxyvBukLBmwfPUt9SBzxcE5Ye.jpg",
-          "https://image.tmdb.org/t/p/w500/p9hWNRwrVEBpl8We2bxLMHkk5Mj.jpg",
-          "https://image.tmdb.org/t/p/w500/xZhNGA1mKMp0C37B4o34T21k413.jpg",
-          "https://image.tmdb.org/t/p/w500/bgRWcrD9hfaa2f7RUWJzxmJaWuD.jpg"
-        ]
-      },
-      {
-        "id": "1453801",
-        "actor": "Rachel Bloom",
-        "character": "Silver (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/hfnU70X7QOdiURFEd1hM7gQIe6J.jpg",
-          "https://image.tmdb.org/t/p/w500/2kLnI2HBc7hxp4wPJXSIGzR41el.jpg",
-          "https://image.tmdb.org/t/p/w500/1ibjwiIYwK3a0vhhNFrky9XZrtX.jpg",
-          "https://image.tmdb.org/t/p/w500/mMPsuS8ddVR9NxisbGeYjryipOV.jpg",
-          "https://image.tmdb.org/t/p/w500/r6r0JpsExDkLYiU3mQiW1PMXw6f.jpg"
-        ]
-      },
-      {
-        "id": "2604515",
-        "actor": "Emma Myers",
-        "character": "June (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/v1Y8RP39135ZOary9M4MbkrCAdn.jpg",
-          "https://image.tmdb.org/t/p/w500/xBJsFGAL3sOIxMUA0sMVEKKpAL4.jpg",
-          "https://image.tmdb.org/t/p/w500/6EuN7u7aZMWC0YOm61Cc2xHKu89.jpg",
-          "https://image.tmdb.org/t/p/w500/vlyUCXYtlEA1vgsLrowY19buQoL.jpg",
-          "https://image.tmdb.org/t/p/w500/57gUPTySzcbFStUD9OeJYNLiMO3.jpg"
-        ]
-      },
-      {
-        "id": "2867506",
-        "actor": "Walker Scobell",
-        "character": "Glider (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/gfIZFH6SpwpOU8zc04e5MkeJcj2.jpg",
-          "https://image.tmdb.org/t/p/w500/8hLsKlvCZxhSPgxOyLgg2Z0n5uK.jpg",
-          "https://image.tmdb.org/t/p/w500/3maddhWXs8QM8T6R3KTKIcTvAjE.jpg",
-          "https://image.tmdb.org/t/p/w500/zeLqzeqCfdJS9dNVkGzBcaBQsq8.jpg",
-          "https://image.tmdb.org/t/p/w500/9kPmGmrEl6rrrtIi4FJ3wmYOE52.jpg"
-        ]
-      },
-      {
-        "id": "62862",
-        "actor": "Danny McBride",
-        "character": "Bomb (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/sVFPzl2t5QlGudQKWAszIWZCXZv.jpg",
-          "https://image.tmdb.org/t/p/w500/6ytGpaZZnTScKiBFQ0XlNgmwtCc.jpg",
-          "https://image.tmdb.org/t/p/w500/A73L9Pqly5ckKXXZiIQcCiGn2mW.jpg",
-          "https://image.tmdb.org/t/p/w500/wQMTOuq98vw0E4CbPKA3APvUe4.jpg"
-        ]
-      },
-      {
-        "id": "3725495",
-        "actor": "Marcello Hernández",
-        "character": "Kurt (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1HwInMPGpJ9Ne2eHe1Zirk6IDSN.jpg",
-          "https://image.tmdb.org/t/p/w500/rpg3sB4eh7KPPjJc6rnc8nOOn78.jpg",
-          "https://image.tmdb.org/t/p/w500/ztCJg54oUhKFK2SUDqd9et09baH.jpg"
-        ]
+    },
+    {
+      "id": 687163,
+      "title": "Project Hail Mary",
+      "release_date": "2026-03-15",
+      "presented_by": "me",
+      "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
+      "genre": "Science Fiction, Adventure",
+      "runtime": "2h 37 min",
+      "vote_average": 8.6,
+      "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-03-20",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-03-15",
+          "certification": "TP"
+        },
+        "INDIA": {
+          "date": "2026-03-26",
+          "certification": "U/A 13+"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-      "https://image.tmdb.org/t/p/w1280/ibeTcLPCPCcTMPBAMmxSTUzoIfc.jpg",
-      "https://image.tmdb.org/t/p/w1280/8JD2HLGE70CQGDCQWKx4KmJiZBx.jpg",
-      "https://image.tmdb.org/t/p/w1280/51RYBYrrs93zmvEn3Rv0claH3VE.jpg",
-      "https://image.tmdb.org/t/p/w1280/78kGDqqVTbgvAUX3kj3V6J9ZW0r.jpg",
-      "https://image.tmdb.org/t/p/w1280/pRGIsgyRYWEdEmDRTU6uPgxLvep.jpg",
-      "https://image.tmdb.org/t/p/w1280/3KYmebjWGr1hEK2Hvc2fXgnbXCU.jpg",
-      "https://image.tmdb.org/t/p/w1280/2w7s3hoYLguVGNmjLLrdAyN3OFb.jpg",
-      "https://image.tmdb.org/t/p/w1280/4NF75qOdlKGWNPwTBaDpnipUtv8.jpg",
-      "https://image.tmdb.org/t/p/w1280/rUpDnynt5pLIxiDb6Hz8lHxaOvA.jpg"
-    ],
-    "runtime": 98,
-    "rating": 7.0,
-    "overview": "Red faces his greatest challenge yet—surviving fatherhood… while saving the world.",
-    "trailer_url": "https://www.youtube.com/watch?v=FjYzudbOzlY",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1300926_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/ieAytQ8YcWEZGQpbBy7vHVddwd.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1391239",
-    "title": "The Debut",
-    "genres": [
-      "Music",
-      "Comedy",
-      "Drama"
-    ],
-    "release_date": "2027-01-15",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Jesse Eisenberg",
-    "cast": [
-      "Julianne Moore",
-      "Paul Giamatti",
-      "Halle Bailey",
-      "Colton Ryan",
-      "Eldar Isgandarov",
-      "K. Todd Freeman",
-      "Susan Blommaert"
-    ],
-    "characters": [
-      {
-        "id": "1231",
-        "actor": "Julianne Moore",
-        "character": "Mona Friedman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/3YF19rWusxWfEI59ZM33dFhasRq.jpg",
-          "https://image.tmdb.org/t/p/w500/AlL6a3s7m8hVfPJzeRXPQU1wTZj.jpg",
-          "https://image.tmdb.org/t/p/w500/qQZ7L0nqtd4ihscXughRYsnhLYn.jpg",
-          "https://image.tmdb.org/t/p/w500/8Yp64Alqv2pJhfGfy39vXBZaENC.jpg",
-          "https://image.tmdb.org/t/p/w500/gMlzcLE3cww534aq3hWikqti6IG.jpg"
-        ]
-      },
-      {
-        "id": "13242",
-        "actor": "Paul Giamatti",
-        "character": "Jerry Blankenbuehler",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wbrVVJRr5TwhDZuvijBgOorzcAb.jpg",
-          "https://image.tmdb.org/t/p/w500/zjEoPF9hVW3NAdoMtryxPBPGtj4.jpg",
-          "https://image.tmdb.org/t/p/w500/ayEWNIXLVNYOrZQsNXrtlZTIZM8.jpg",
-          "https://image.tmdb.org/t/p/w500/kn7LAbFYP5RPC2r61tDx2CRUeuw.jpg",
-          "https://image.tmdb.org/t/p/w500/3XB79QJ1x7qyWS78xufdCwdbXSC.jpg"
-        ]
-      },
-      {
-        "id": "1735828",
-        "actor": "Halle Bailey",
-        "character": "Stef Mercer",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1Gjdlx81P7xTeVwHNIDgjgmzZq5.jpg",
-          "https://image.tmdb.org/t/p/w500/yaR9BvS4OkCtdJDucLYcQetlJ2V.jpg",
-          "https://image.tmdb.org/t/p/w500/epyCeULu4sFBMSXYGUskiSTpDKL.jpg",
-          "https://image.tmdb.org/t/p/w500/6Y1P18T8NtRbCKD4Q8UvHUeLLwi.jpg",
-          "https://image.tmdb.org/t/p/w500/8rXfDvRn5ZKTjMYmJG8XJJtYpo8.jpg"
-        ]
-      },
-      {
-        "id": "1948602",
-        "actor": "Colton Ryan",
-        "character": "Zachary Feldman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vy2NSD9O8n7K1HFK5Kct1SHPk5U.jpg"
-        ]
-      },
-      {
-        "id": "5857295",
-        "actor": "Eldar Isgandarov",
-        "character": "Piotr",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qQAM7wKrppcjbfWpjS3ETX3yDJA.jpg"
-        ]
-      },
-      {
-        "id": "143328",
-        "actor": "K. Todd Freeman",
-        "character": "Martin Reed",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/oH93DHGXt2NTzW1sqrqEYKGBrt2.jpg",
-          "https://image.tmdb.org/t/p/w500/4SrNyXqLy1Kd1II21exV4LsZx2o.jpg",
-          "https://image.tmdb.org/t/p/w500/2v7WacMtmuX6MrUx6X5bvy0gk8O.jpg"
-        ]
-      },
-      {
-        "id": "1913",
-        "actor": "Susan Blommaert",
-        "character": "Sybil Hart",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/pAzu79y0zHGaPfZNsT6t2ywTfzs.jpg"
-        ]
+    },
+    {
+      "id": 701244,
+      "title": "The Take",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Denzel Washington, Robert Pattinson, Daisy Edgar-Jones",
+      "genre": "Thriller, Crime",
+      "runtime": "1h 45 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "R"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-      "https://image.tmdb.org/t/p/w1280/s6YrfI6oLocLswcybC14aZAWmjJ.jpg",
-      "https://image.tmdb.org/t/p/w1280/7Isf0F9S7wilM37jOB51g5DHEjz.jpg",
-      "https://image.tmdb.org/t/p/w1280/nR3HoUX6zvO6PigYAFOBWjQoYUD.jpg",
-      "https://image.tmdb.org/t/p/w1280/tVrKJIFW1Ok56p5NrfGjrAFYM9s.jpg",
-      "https://image.tmdb.org/t/p/w1280/ebGTlQygbCgnjA8sECPMbMmjIpc.jpg",
-      "https://image.tmdb.org/t/p/w1280/8dWh1XO4CrDCG7d7X5A6v5ETKot.jpg",
-      "https://image.tmdb.org/t/p/w1280/qayqojQ8JF1ldCI4HOc3Ho9AY2S.jpg",
-      "https://image.tmdb.org/t/p/w1280/2bSnx3rqVH4Lb5slqtBG58OkKGV.jpg",
-      "https://image.tmdb.org/t/p/w1280/qLHmL3y2M82dhBoS1ZYHmT7nYxv.jpg"
-    ],
-    "runtime": 105,
-    "rating": 6.5,
-    "overview": "When Mona Friedman is cast in a bit part at a small community theater, she transforms from a shy, unassuming housewife into a zealous method actor willing to do anything to protect the artistic integrity of her marginal role—even if it means waging war against the show’s domineering director.",
-    "trailer_url": "https://www.youtube.com/watch?v=lF9n06SMDPU",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1391239_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/aHLsPqNXjWCj0gpva8PeBiojcN3.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1492198",
-    "title": "Artificial",
-    "genres": [
-      "Drama",
-      "Comedy"
-    ],
-    "release_date": "2027-01-08",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Luca Guadagnino",
-    "cast": [
-      "Andrew Garfield",
-      "Yura Borisov",
-      "Jason Schwartzman",
-      "Cooper Koch",
-      "Cooper Hoffman",
-      "Monica Barbaro",
-      "Billie Lourd"
-    ],
-    "characters": [
-      {
-        "id": "37625",
-        "actor": "Andrew Garfield",
-        "character": "Sam Altman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5ydZ6TluPtxlz5G8nlWMB7SGmow.jpg",
-          "https://image.tmdb.org/t/p/w500/beO5YvbTjrr5yy8hW26KVDMSr35.jpg",
-          "https://image.tmdb.org/t/p/w500/mUzapkiUn2kp17yedwoeAa2rK8C.jpg",
-          "https://image.tmdb.org/t/p/w500/amGkwrFGIuNsbbCE1O84MJJ2ZSa.jpg",
-          "https://image.tmdb.org/t/p/w500/ldXjvfrL8CGX9sgYMn6KSwMlFR8.jpg"
-        ]
-      },
-      {
-        "id": "1266686",
-        "actor": "Yura Borisov",
-        "character": "Ilya Sutskever",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/zLcD2UmXJG6m3qOQhNZs13SQRIp.jpg",
-          "https://image.tmdb.org/t/p/w500/glnTf0SIvVPnpy9COP0AZexX9UN.jpg",
-          "https://image.tmdb.org/t/p/w500/gQDqoGxrhHxtuFyg2VmDCPjiyL.jpg",
-          "https://image.tmdb.org/t/p/w500/rW7GuS7srqbjg303Jb2npgkQiCB.jpg",
-          "https://image.tmdb.org/t/p/w500/fMLwNKivNRlRWWi7jyg0RNhBuhL.jpg"
-        ]
-      },
-      {
-        "id": "17881",
-        "actor": "Jason Schwartzman",
-        "character": "Zeke",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/gCjMdmW1DiPAClHVl4zHEIffIsE.jpg",
-          "https://image.tmdb.org/t/p/w500/1Ll7e8j6eMD54cDBQqL3ZdYFIbH.jpg",
-          "https://image.tmdb.org/t/p/w500/A4uwhGqdLgTCNqy3ucmpquVnjzV.jpg",
-          "https://image.tmdb.org/t/p/w500/kba5LWYtUpGuaAMPVNyENdhCDOw.jpg",
-          "https://image.tmdb.org/t/p/w500/3WDQYEqcqZDp5mOhDN8XSo0NVUK.jpg"
-        ]
-      },
-      {
-        "id": "2402029",
-        "actor": "Cooper Koch",
-        "character": "Patrick",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vqSQfHQEUMad8ZkU4GtNXHdFip2.jpg",
-          "https://image.tmdb.org/t/p/w500/vcNDm1EBBmrGSi2yPA82pGEeGdG.jpg",
-          "https://image.tmdb.org/t/p/w500/1S4V8liRfBDMlw4WssrRhn0Xkmi.jpg",
-          "https://image.tmdb.org/t/p/w500/1qFX6vaQ7YC0T79fMcYd2nOtxvn.jpg",
-          "https://image.tmdb.org/t/p/w500/gDYd8OqdCMRBEnR0Mw3Rh389P6e.jpg"
-        ]
-      },
-      {
-        "id": "2764542",
-        "actor": "Cooper Hoffman",
-        "character": "Greg Brockman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/yvrh3ayw2BJa1tJb3R6RzPVHPX1.jpg",
-          "https://image.tmdb.org/t/p/w500/6VY3YOg5o2k8CTldr8lYLijGnsN.jpg",
-          "https://image.tmdb.org/t/p/w500/4L8EiqAgMk1HI3VTcKBUsdbOoRv.jpg",
-          "https://image.tmdb.org/t/p/w500/AfXwhsn6KH2RMM01HdtRgZVZdDP.jpg",
-          "https://image.tmdb.org/t/p/w500/ug14fb0BevDNCibocXrDC8wsJ9Q.jpg"
-        ]
-      },
-      {
-        "id": "1525043",
-        "actor": "Monica Barbaro",
-        "character": "Mira Murati",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5vwytS9o5t8EINBGOGx677iowQi.jpg",
-          "https://image.tmdb.org/t/p/w500/nxkFcvDIC4tC3st1K1BJXJm1F2h.jpg",
-          "https://image.tmdb.org/t/p/w500/hiOYXzSkkuKyCEcjLxBoAc4bLZS.jpg",
-          "https://image.tmdb.org/t/p/w500/wjBhSVEPhHjNxzEfLafIv4Vx2K2.jpg",
-          "https://image.tmdb.org/t/p/w500/ztNbzFrEG9BlQ1DYLt1TosnjHtu.jpg"
-        ]
-      },
-      {
-        "id": "1399531",
-        "actor": "Billie Lourd",
-        "character": "Helen Toner",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1u8bZL6ZXu5iDbPO3Z0Spetyt34.jpg",
-          "https://image.tmdb.org/t/p/w500/ZNvGBzuLyVYzqHlWDFmBjaCW2E.jpg",
-          "https://image.tmdb.org/t/p/w500/esss7m91GLXucqqmXnMEwtmOwEG.jpg",
-          "https://image.tmdb.org/t/p/w500/2QAg4b8tuEVfUIMR1qWASp5bcP2.jpg"
-        ]
+    },
+    {
+      "id": 940009,
+      "title": "Ray Gunn",
+      "release_date": "2026-12-02",
+      "presented_by": "me",
+      "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
+      "genre": "Animation, Science Fiction",
+      "runtime": "2h 00 min",
+      "vote_average": 7.866,
+      "ott_providers": "Netflix",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "PG"
+        },
+        "EUROPE": {
+          "date": "2026-12-02",
+          "certification": "N/A"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-      "https://image.tmdb.org/t/p/w1280/eDDLyGyMkYwcpINifQWbqOI5goN.jpg",
-      "https://image.tmdb.org/t/p/w1280/qT1m1WfdUpx56jiEtXqb2QKsOG1.jpg",
-      "https://image.tmdb.org/t/p/w1280/phWDsVnIRcO4SI8ZHqxcU6qfbbx.jpg",
-      "https://image.tmdb.org/t/p/w1280/qt79gpmITExaeb3Y74gxgkVSvaZ.jpg",
-      "https://image.tmdb.org/t/p/w1280/s2Emea7ZefKa7b1xcwOc4dCwZti.jpg",
-      "https://image.tmdb.org/t/p/w1280/AoVuAMlahtjXKCNpqIdRYGXmu6M.jpg",
-      "https://image.tmdb.org/t/p/w1280/sTKpFaObARrgKXU3099qbBjLLod.jpg",
-      "https://image.tmdb.org/t/p/w1280/qU3kOz3ml9LwnG1CRHG995b82g6.jpg",
-      "https://image.tmdb.org/t/p/w1280/sKN2dIxsKbS9ch2lmV7SgI4DfA5.jpg"
-    ],
-    "runtime": 141,
-    "rating": 6.3,
-    "overview": "In November 2023, amidst the height of a global AI boom, OpenAI co-founder Ilya Sutskever teamed with the company board to make one of the defining decisions that has drastically reshaped the company as we know it, the firing of current CEO Sam Altman. This controversial decision would lead to immense backlash, ultimately resulting in Altman's return five days later.",
-    "trailer_url": "https://www.youtube.com/watch?v=kHU6xA3l_Fw",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1492198_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/ovHvZm64SPWJyE3xbEFfDsFmaR8.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1147572",
-    "title": "Narnia: The Magician's Nephew",
-    "genres": [
-      "Action",
-      "Fantasy",
-      "Family"
-    ],
-    "release_date": "2027-02-12",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "Greta Gerwig",
-    "cast": [
-      "David McKenna",
-      "Beatrice Campbell",
-      "Daniel Craig",
-      "Carey Mulligan",
-      "Emma Mackey",
-      "Meryl Streep",
-      "Ciarán Hinds"
-    ],
-    "characters": [
-      {
-        "id": "4925207",
-        "actor": "David McKenna",
-        "character": "Digory Kirke",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/m3iSEe5F8oAQkE0kRN3LTqMTpG.jpg"
-        ]
-      },
-      {
-        "id": "5386629",
-        "actor": "Beatrice Campbell",
-        "character": "Polly Plummer",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/nzUTSc7KSPwnOo7tfRNDiFMWMgN.jpg"
-        ]
-      },
-      {
-        "id": "8784",
-        "actor": "Daniel Craig",
-        "character": "Andrew Ketterley",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/iFerDZUmC5Fu26i4qI8xnUVEHc7.jpg",
-          "https://image.tmdb.org/t/p/w500/6j9Hu3gZsMEl6vZHNTko9yqp0Y6.jpg",
-          "https://image.tmdb.org/t/p/w500/ehDxfhad9BRpjNeOEuWznASlnSG.jpg",
-          "https://image.tmdb.org/t/p/w500/uDoT0Dr0R8K9FtKff9kJDDRe90Y.jpg",
-          "https://image.tmdb.org/t/p/w500/8iHEBRVMv2wQAq55QdGgvSw6ONI.jpg"
-        ]
-      },
-      {
-        "id": "36662",
-        "actor": "Carey Mulligan",
-        "character": "Mabel Kirke",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/iwVHhqoz5b62FR0SDpZ7wfsuTBI.jpg",
-          "https://image.tmdb.org/t/p/w500/gmIwSz2XBwaadR9eksgYDLxEdCi.jpg",
-          "https://image.tmdb.org/t/p/w500/o1hkRvclsHLAy5p8LbxnPId5FlP.jpg",
-          "https://image.tmdb.org/t/p/w500/xcvj8VjRnSKf425ARWtXlgPiSHg.jpg",
-          "https://image.tmdb.org/t/p/w500/jLghhV6JmjDtQFL1GidDWfI53Ss.jpg"
-        ]
-      },
-      {
-        "id": "2201315",
-        "actor": "Emma Mackey",
-        "character": "Jadis / The White Witch",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/l4JOGnGOAeZr3BQvAerFyvakrU0.jpg",
-          "https://image.tmdb.org/t/p/w500/nVcW3khbrOdCZrsmx1VeTxQGQSv.jpg",
-          "https://image.tmdb.org/t/p/w500/9OZBcFSS3Yz0Oqr8mssbQa4suW8.jpg",
-          "https://image.tmdb.org/t/p/w500/y8nDoKXpyNViFL8Eam4Ey1PkgQ6.jpg",
-          "https://image.tmdb.org/t/p/w500/sL4hUzLSM5dsKFOgCsBLgNVl5Kq.jpg"
-        ]
-      },
-      {
-        "id": "5064",
-        "actor": "Meryl Streep",
-        "character": "Aslan (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/g5cVxQBAQ3AXt3LhdBXtbbN47Uc.jpg",
-          "https://image.tmdb.org/t/p/w500/emAAzyK1rJ6aiMi0wsWYp51EC3h.jpg",
-          "https://image.tmdb.org/t/p/w500/pSyM9cteYYWUBDalJzMPLH0SLgB.jpg",
-          "https://image.tmdb.org/t/p/w500/sE4O9ENBzCVzhDh2gboFk45ZwzB.jpg",
-          "https://image.tmdb.org/t/p/w500/vAzKggFbilf6eG1RY2lj6pdhrKl.jpg"
-        ]
-      },
-      {
-        "id": "8785",
-        "actor": "Ciarán Hinds",
-        "character": "",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/lyaKf0FipuiYWsVEQ5Nt0v5KwYx.jpg",
-          "https://image.tmdb.org/t/p/w500/d8wLIX9VYgwXRGSp1gmUdUxmApv.jpg",
-          "https://image.tmdb.org/t/p/w500/mwANnXCTexf4JrhVcxN5dwYHpYr.jpg",
-          "https://image.tmdb.org/t/p/w500/3uSbN968l7M8nFn58Jv9gR3HHxS.jpg",
-          "https://image.tmdb.org/t/p/w500/3d5kH16tOYeIAxaSoJzH13hus34.jpg"
-        ]
+    },
+    {
+      "id": 969681,
+      "title": "Spider-Man: Brand New Day",
+      "release_date": "2026-07-29",
+      "presented_by": "me",
+      "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
+      "genre": "Science Fiction, Action",
+      "runtime": "2h 25 min",
+      "vote_average": 8.402,
+      "ott_providers": "Netflix",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-07-31",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-07-29",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-07-30",
+          "certification": "U/A 13+"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/eD2VBt8m2O4I84kAPp9ChAzhCTN.jpg",
-      "https://image.tmdb.org/t/p/w1280/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
-      "https://image.tmdb.org/t/p/w1280/gQvnOr5S9isMrrV97RtxXZlresC.jpg",
-      "https://image.tmdb.org/t/p/w1280/iE8LbLDzJDOeoAcDRCNw07UbdjZ.jpg",
-      "https://image.tmdb.org/t/p/w1280/j0rGMOFBEqLgbESDinmYfzq4yl1.jpg",
-      "https://image.tmdb.org/t/p/w1280/ioGlZohe3jmaH2TSmSWJVRjHoMT.jpg",
-      "https://image.tmdb.org/t/p/w1280/gL2T1p1XUBM6PwLeJyqYvMKhjqr.jpg",
-      "https://image.tmdb.org/t/p/w1280/e6NgUQW7e2lEdkvC3rOsqkZALUu.jpg",
-      "https://image.tmdb.org/t/p/w1280/3jA1wHHFl3lUcVdGXq4ZsBscHCU.jpg",
-      "https://image.tmdb.org/t/p/w1280/yrsI7srveMyG3YlvWRRvcIMOMYi.jpg"
-    ],
-    "runtime": 0,
-    "rating": null,
-    "overview": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
-    "trailer_url": "https://www.youtube.com/watch?v=rUDxKRL2MPU",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1147572_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/9qAgzcnMfuqIun0CBumMlCSmMAx.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1384758",
-    "title": "Ice Age: Boiling Point",
-    "genres": [
-      "Adventure",
-      "Animation",
-      "Family"
-    ],
-    "release_date": "2027-02-05",
-    "category": "Upcoming",
-    "channel": "Cinema",
-    "ott_platform": null,
-    "director": "John Donkin",
-    "cast": [
-      "Ray Romano",
-      "John Leguizamo",
-      "Denis Leary",
-      "Simon Pegg",
-      "Dana Owens",
-      "Ashley Park",
-      "Josh Peck"
-    ],
-    "characters": [
-      {
-        "id": "15757",
-        "actor": "Ray Romano",
-        "character": "Manny (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/zWT03QvuVYySlrjmHCojKrNYjoC.jpg",
-          "https://image.tmdb.org/t/p/w500/nRWCjbImvg5cdziggfcxnDfdW3Y.jpg",
-          "https://image.tmdb.org/t/p/w500/x1c08NKCRiKwf4HhB38ZRKWXa9K.jpg",
-          "https://image.tmdb.org/t/p/w500/medp6I3RuT70gAxkVJN1YzsDRWz.jpg",
-          "https://image.tmdb.org/t/p/w500/vNUmTVTYhvHjjkZdHd2wgBSKTwH.jpg"
-        ]
-      },
-      {
-        "id": "5723",
-        "actor": "John Leguizamo",
-        "character": "Sid (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/kwYCdxTlDh9zauUCg4mp2XTCQTw.jpg",
-          "https://image.tmdb.org/t/p/w500/2P0LTIKMUZn7BG1q9S9e5FZFZkn.jpg",
-          "https://image.tmdb.org/t/p/w500/jWbbwGIcau7KItIHkhY4W5xfvto.jpg",
-          "https://image.tmdb.org/t/p/w500/yhy3n54EW3f1LeS6OnqNFihZAVL.jpg",
-          "https://image.tmdb.org/t/p/w500/v3GduzOL0nw7eHXl61Ngi7AeKmQ.jpg"
-        ]
-      },
-      {
-        "id": "5724",
-        "actor": "Denis Leary",
-        "character": "Diego (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/ph4hP11V1GpiOegnSklflqdo62G.jpg",
-          "https://image.tmdb.org/t/p/w500/tAOziVWQBnrW9eR442M6g9SQkmA.jpg",
-          "https://image.tmdb.org/t/p/w500/9pMR9QhURdJ3xxdHeNVOKF5M81b.jpg",
-          "https://image.tmdb.org/t/p/w500/1vYNcuEbkvEnS340vldUyUu4D7H.jpg",
-          "https://image.tmdb.org/t/p/w500/a3sKa8kWUXEaTBYZufH8xpWRkAi.jpg"
-        ]
-      },
-      {
-        "id": "11108",
-        "actor": "Simon Pegg",
-        "character": "Buck (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jw8bEEoTOithyNf0qxu4Zt1yaKp.jpg",
-          "https://image.tmdb.org/t/p/w500/6ftW0kUeYno1kYfuwSTBILOtxjj.jpg",
-          "https://image.tmdb.org/t/p/w500/7M0Bj8oncM3ICBgx565bWtlU65U.jpg",
-          "https://image.tmdb.org/t/p/w500/nOWKXxgADG98RjKyfQ7oSDfns6J.jpg",
-          "https://image.tmdb.org/t/p/w500/aKbshLCZ9e8MGfw8cPEnnooLADZ.jpg"
-        ]
-      },
-      {
-        "id": "15758",
-        "actor": "Dana Owens",
-        "character": "Ellie (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/AeNoPcSWTsl1mOxiyXAKjVnzrwl.jpg",
-          "https://image.tmdb.org/t/p/w500/zKJ0fZ7ne57fTWWd3WP1OVvoLS6.jpg",
-          "https://image.tmdb.org/t/p/w500/fnOghG8JjYDicgNrsy80mKdwj5B.jpg",
-          "https://image.tmdb.org/t/p/w500/o70WGDUkGQctNnGdePWaRwhdnXQ.jpg",
-          "https://image.tmdb.org/t/p/w500/6W5RxDdeHEM0D1FrS0phrdCYsL9.jpg"
-        ]
-      },
-      {
-        "id": "1285023",
-        "actor": "Ashley Park",
-        "character": "Zee (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/4svlSinyW4IAapax4uk9oEdvPZR.jpg",
-          "https://image.tmdb.org/t/p/w500/vfTM1VUdVEuB81WR9LEWYjPxDzo.jpg",
-          "https://image.tmdb.org/t/p/w500/aFw4TmHuaAIpz9nCvtadtO1AYGZ.jpg",
-          "https://image.tmdb.org/t/p/w500/23P8FWPAKVveDD7xBq8Hz0ptZCF.jpg",
-          "https://image.tmdb.org/t/p/w500/rbIMiXpdwMno3OmOX77zHUpNsXU.jpg"
-        ]
-      },
-      {
-        "id": "15760",
-        "actor": "Josh Peck",
-        "character": "Eddie (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qoapD8slSdb550o1JEoepv1SvT0.jpg",
-          "https://image.tmdb.org/t/p/w500/aQFBGYHk755d9vg1MUXtFDgU6Vp.jpg",
-          "https://image.tmdb.org/t/p/w500/j2rQcmcpnSZzjluYer2dDZWpLUL.jpg"
-        ]
+    },
+    {
+      "id": 1003596,
+      "title": "Avengers: Doomsday",
+      "release_date": "2026-12-16",
+      "presented_by": "me",
+      "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
+      "genre": "Science Fiction, Action",
+      "runtime": "2h 32 min",
+      "vote_average": 6.6,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-18",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-12-16",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-12-17",
+          "certification": "U/A 13+"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-      "https://image.tmdb.org/t/p/w1280/vm1KNDJXeFc15HxHgoOD0idvwoA.jpg",
-      "https://image.tmdb.org/t/p/w1280/1Ky8ZGo6AQTNahyDg24grfhEUPu.jpg",
-      "https://image.tmdb.org/t/p/w1280/pJfMliqzzVzTU634zpYDMfYNX6c.jpg",
-      "https://image.tmdb.org/t/p/w1280/1QUe4ShpyvOLGzqXRvU86WRBpuy.jpg",
-      "https://image.tmdb.org/t/p/w1280/hCWnrLwmws76h6DvZfaBr897hrj.jpg",
-      "https://image.tmdb.org/t/p/w1280/5Jmw6B6QHdbRKgi4MYYCZgQTx44.jpg",
-      "https://image.tmdb.org/t/p/w1280/fW984zehKTtQQJnIsTO7ABWjfwK.jpg",
-      "https://image.tmdb.org/t/p/w1280/iFzOo0HbakGWDo84nxco6B2jVFb.jpg",
-      "https://image.tmdb.org/t/p/w1280/nFZsOqAU87JPObjz5iQPsVuHB60.jpg"
-    ],
-    "runtime": 88,
-    "rating": null,
-    "overview": "A dinosaur-and-lava-filled madcap adventure takes Manny, Sid, Diego, Ellie, Buck, acorn-obsessed Scrat – this time joined by Baby Scrat and the enormous Jurassic Scrat – and the rest of the herd to visit never before-seen corners of the treacherous Lost World.",
-    "trailer_url": "https://www.youtube.com/watch?v=uYtay82EPfk",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384758_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/nTPXdweuKyYcNyFpyumEY1pCWvX.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "940009",
-    "title": "Ray Gunn",
-    "genres": [
-      "Animation",
-      "Sci-Fi",
-      "Crime"
-    ],
-    "release_date": "2026-12-18",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": "Netflix",
-    "director": "Brad Bird",
-    "cast": [
-      "Sam Rockwell",
-      "Scarlett Johansson",
-      "Tom Waits",
-      "Bobby Cannavale",
-      "Alan Tudyk",
-      "Matt Berry",
-      "Michelle Rodriguez"
-    ],
-    "characters": [
-      {
-        "id": "6807",
-        "actor": "Sam Rockwell",
-        "character": "Ray Gunn (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/afYhNpLwpa65Yy0Q0g00FNFhzx5.jpg",
-          "https://image.tmdb.org/t/p/w500/ssbobHJCUGDG0FqNOrCr8abhOhu.jpg",
-          "https://image.tmdb.org/t/p/w500/425IJKVWvVbZ0cM5yN2gxVpk1aZ.jpg",
-          "https://image.tmdb.org/t/p/w500/vYpWxV0bnUgKo7SdasfGP9HttUq.jpg",
-          "https://image.tmdb.org/t/p/w500/v6FOxVHwfn7JxI5DWIIS7BnUFiF.jpg"
-        ]
-      },
-      {
-        "id": "1245",
-        "actor": "Scarlett Johansson",
-        "character": "Venus Nova (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/mjReG6rR7NPMEIWb1T4YWtV11ty.jpg",
-          "https://image.tmdb.org/t/p/w500/TiJIJGNWk0r1Y4bYuB50clneUd.jpg",
-          "https://image.tmdb.org/t/p/w500/2I2xAQmL87k5YswCnc4vHjpXxE0.jpg",
-          "https://image.tmdb.org/t/p/w500/xCr7ahGmwxQEjYNDXR09QfXWgEz.jpg",
-          "https://image.tmdb.org/t/p/w500/sRjg0DbiA5DElSr3g3SSR4EArL8.jpg"
-        ]
-      },
-      {
-        "id": "2887",
-        "actor": "Tom Waits",
-        "character": "Eye-Ra Kadok (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/uxDkURjzHnaglIH2YRWUMJjoDx.jpg",
-          "https://image.tmdb.org/t/p/w500/vyVyn8dTDY9RAF6eOVbEcWguET7.jpg",
-          "https://image.tmdb.org/t/p/w500/jxR3nb8asLs0ISQ3wXZJO9Earui.jpg",
-          "https://image.tmdb.org/t/p/w500/wFmQIVmF0lzAVnUaaKE7XPB4c6Y.jpg",
-          "https://image.tmdb.org/t/p/w500/8nscuj2zTK0Smu4lCHqCE5q5eVg.jpg"
-        ]
-      },
-      {
-        "id": "21127",
-        "actor": "Bobby Cannavale",
-        "character": "Arnold Dom (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wlp20ggyNI7x0xGUtTjC2Xl2XmD.jpg",
-          "https://image.tmdb.org/t/p/w500/ict5zjYkwVhG22Ync5z9Y80mHFu.jpg",
-          "https://image.tmdb.org/t/p/w500/gYQwTbEj5IBPYKLGKgrsNGrWAMl.jpg",
-          "https://image.tmdb.org/t/p/w500/cRFl6UwshRgEzx04aOqETL5eVrh.jpg",
-          "https://image.tmdb.org/t/p/w500/p3EPcRzZy8m46hxoZrWKgUFxnPr.jpg"
-        ]
-      },
-      {
-        "id": "21088",
-        "actor": "Alan Tudyk",
-        "character": "Barry Vogel (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jUuUbPuMGonFT5E2pcs4alfqaCN.jpg",
-          "https://image.tmdb.org/t/p/w500/91LuROVPKcEJvT0FwSOZZj62bZ8.jpg",
-          "https://image.tmdb.org/t/p/w500/a9ZMieYNVy5vCPldEJfkY2puEmK.jpg",
-          "https://image.tmdb.org/t/p/w500/vXScSwAyTYCSQVPQemsivWrcLtR.jpg",
-          "https://image.tmdb.org/t/p/w500/way9s7fDVlPx2RjBPQJZKnJfEON.jpg"
-        ]
-      },
-      {
-        "id": "1488236",
-        "actor": "Matt Berry",
-        "character": "Francis Xavier (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/1UCAuXgzQfeANlLnZFVSuq0OFhR.jpg",
-          "https://image.tmdb.org/t/p/w500/pTe0ty9oATUfGm5etAPZbVrx4q6.jpg",
-          "https://image.tmdb.org/t/p/w500/7a1sWg1W7ZmNF8bLSnyAlJgQQGD.jpg",
-          "https://image.tmdb.org/t/p/w500/m1Mg7Ey0j3UVIFPGwLI1ryfhRm6.jpg",
-          "https://image.tmdb.org/t/p/w500/rBgi7iQrclRx42zw76ozEimMj0K.jpg"
-        ]
-      },
-      {
-        "id": "17647",
-        "actor": "Michelle Rodriguez",
-        "character": "Roz Dexler (voice)",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wVcbrae4eRqGMFZz8Eh52Dl1biP.jpg",
-          "https://image.tmdb.org/t/p/w500/xSvkVrLz6xas1mCeOR9i4QtmhnQ.jpg",
-          "https://image.tmdb.org/t/p/w500/hulQAiXNFLq4VDYVxBPgK009njf.jpg",
-          "https://image.tmdb.org/t/p/w500/jxSSvm0MwG7JVpKwRFL1a4mYiic.jpg",
-          "https://image.tmdb.org/t/p/w500/76sSLbMKLH80jlmMeqsHIIvlQgG.jpg"
-        ]
+    },
+    {
+      "id": 1029639,
+      "title": "Billy Knight",
+      "release_date": "2027-01-08",
+      "presented_by": "me",
+      "main_cast": "Al Pacino, Charlie Heaton, Diana Silvers",
+      "genre": "Drama",
+      "runtime": "1h 30 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-08",
+          "certification": "N/A"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-      "https://image.tmdb.org/t/p/w1280/fIasmgdkIAJVMrDsPtjVQJR8DsT.jpg",
-      "https://image.tmdb.org/t/p/w1280/ueQMi6C6NQjWiG9wXC1NvBKWOVi.jpg",
-      "https://image.tmdb.org/t/p/w1280/yDUiFEMdDlnCPR0nA5m965wnET1.jpg",
-      "https://image.tmdb.org/t/p/w1280/gffUh2PKbBepST6eh7ZAOKpVOhC.jpg",
-      "https://image.tmdb.org/t/p/w1280/xcqo5MSWLk7YP9lJRIfe8NMRzBw.jpg",
-      "https://image.tmdb.org/t/p/w1280/16Ofd22lSAlOxnKPffIuJiUrBm.jpg",
-      "https://image.tmdb.org/t/p/w1280/u74NowVZ1OrMbinLf8J4GyBUTLk.jpg",
-      "https://image.tmdb.org/t/p/w1280/eKZ4XMdi8iRx9xNtOXoMN4DnBqE.jpg",
-      "https://image.tmdb.org/t/p/w1280/11kJHW3JdoZi6hIH9R0rArRp9Wt.jpg"
-    ],
-    "runtime": 120,
-    "rating": 7.8,
-    "overview": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
-    "trailer_url": "https://www.youtube.com/watch?v=oAmCTknTA6I",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/940009_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/un5fEbM3dDqe4V5i0z7VjKX6kmA.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1457866",
-    "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-    "genres": [
-      "Thriller",
-      "Comedy",
-      "Drama"
-    ],
-    "release_date": "2026-12-23",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": "Netflix",
-    "director": "David Fincher",
-    "cast": [
-      "Brad Pitt",
-      "Elizabeth Debicki",
-      "Scott Caan",
-      "Yahya Abdul-Mateen II",
-      "Carla Gugino",
-      "Peter Weller",
-      "Matt Groove"
-    ],
-    "characters": [
-      {
-        "id": "287",
-        "actor": "Brad Pitt",
-        "character": "Cliff Booth",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/ajNaPmXVVMJFg9GWmu6MJzTaXdV.jpg",
-          "https://image.tmdb.org/t/p/w500/cckcYc2v0yh1tc9QjRelptcOBko.jpg",
-          "https://image.tmdb.org/t/p/w500/kU3B75TyRiCgE270EyZnHjfivoq.jpg",
-          "https://image.tmdb.org/t/p/w500/1k9MVNS9M3Y4KejBHusNdbGJwRw.jpg",
-          "https://image.tmdb.org/t/p/w500/tJiSUYst4ddIaz1zge2LqCtu9tw.jpg"
-        ]
-      },
-      {
-        "id": "1133349",
-        "actor": "Elizabeth Debicki",
-        "character": "Karen Crosby",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/sJxj44aKdY0pjSIgnxBgMWLrQmw.jpg",
-          "https://image.tmdb.org/t/p/w500/etzJKGHJPEB28CVMnW55JqucjNI.jpg",
-          "https://image.tmdb.org/t/p/w500/b7KNiEv0GNZuKbfWDtk5V0M6rp0.jpg",
-          "https://image.tmdb.org/t/p/w500/uszKiJ85lXmbNpUZ4n8dQg9OtPn.jpg",
-          "https://image.tmdb.org/t/p/w500/yUB5Q0pE7e81tYCWNkaOTdhVkWZ.jpg"
-        ]
-      },
-      {
-        "id": "1894",
-        "actor": "Scott Caan",
-        "character": "Charlie Peters",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/hX5X4K7BfzOOGcxiNQ24EpPZrfC.jpg",
-          "https://image.tmdb.org/t/p/w500/67V8YrMglGzvuTOZGpqygDhNK1z.jpg",
-          "https://image.tmdb.org/t/p/w500/5FTSlCoVeGIygE6Ikq5ExjHA3ZU.jpg",
-          "https://image.tmdb.org/t/p/w500/g3moPykPVZtJNk4uMfX8TMl9WzM.jpg"
-        ]
-      },
-      {
-        "id": "1639847",
-        "actor": "Yahya Abdul-Mateen II",
-        "character": "Hot Rod Harrison",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/38D1WYFVUlcuaVvMbyFvctrDlDR.jpg",
-          "https://image.tmdb.org/t/p/w500/WrijXrf1g1e7zGBrihqf7jJ6Ht.jpg",
-          "https://image.tmdb.org/t/p/w500/aBDebGZs2pAucyaK4EhHVJGm0Xu.jpg",
-          "https://image.tmdb.org/t/p/w500/iyciE4Wgc07gQDvipd3gbZD01a1.jpg",
-          "https://image.tmdb.org/t/p/w500/zuYgESOACcrtWZpIx3cw0Vem08E.jpg"
-        ]
-      },
-      {
-        "id": "17832",
-        "actor": "Carla Gugino",
-        "character": "Toni Becka",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/xKPwDM7wIxi9RghhTJRDWgbkz25.jpg",
-          "https://image.tmdb.org/t/p/w500/dAqGOsHSzlP6RhaUURX2NrwITaq.jpg",
-          "https://image.tmdb.org/t/p/w500/7lSH5LOexOHwvt9lOTsLTbXdU1G.jpg",
-          "https://image.tmdb.org/t/p/w500/38bzuVpNbkLX3hofJnPSRWJ6iJ1.jpg",
-          "https://image.tmdb.org/t/p/w500/cw34x8EO7vjRGgOiFZ20ytmHEvs.jpg"
-        ]
-      },
-      {
-        "id": "27811",
-        "actor": "Peter Weller",
-        "character": "Gus Booth",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/mVRJX38zabRadVPJe0XOTObVzhp.jpg",
-          "https://image.tmdb.org/t/p/w500/ok3XJSPL1VFS2bYY2Y34V3qPbP6.jpg",
-          "https://image.tmdb.org/t/p/w500/3xevrmofgDhXBqV0UzSLOgR3jkk.jpg",
-          "https://image.tmdb.org/t/p/w500/kNNTo1qS56LIhN3vQAx542Ao64b.jpg",
-          "https://image.tmdb.org/t/p/w500/qr4JgKPMjgWbdTMSsu64hfIzHcN.jpg"
-        ]
-      },
-      {
-        "id": "4946987",
-        "actor": "Matt Groove",
-        "character": "Eddie Verdusco",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/hXRrRlaGVJoTZJhc91EgqaejO7X.jpg",
-          "https://image.tmdb.org/t/p/w500/mi5j53C24Pfc338xwzZnzfQ6MQF.jpg"
-        ]
+    },
+    {
+      "id": 1062722,
+      "title": "Frankenstein",
+      "release_date": "2025-10-17",
+      "presented_by": "me",
+      "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
+      "genre": "Drama, Fantasy",
+      "runtime": "2h 30 min",
+      "vote_average": 7.582,
+      "ott_providers": "Netflix",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2025-10-17",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2025-10-17",
+          "certification": "15"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-      "https://image.tmdb.org/t/p/w1280/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "https://image.tmdb.org/t/p/w1280/qqPspJFy0XrEoVTKZdp0Em7kej6.jpg",
-      "https://image.tmdb.org/t/p/w1280/aRO4TuqF8dkRCb5tPlsSlpJbmQD.jpg",
-      "https://image.tmdb.org/t/p/w1280/9pqKz05V2l2ALgyk6JFa3tbfbCX.jpg",
-      "https://image.tmdb.org/t/p/w1280/id1SDdjQADpVrfg2rlK0Zjyzdkg.jpg",
-      "https://image.tmdb.org/t/p/w1280/ioQN22tPEqyZLYNULo0eCpnCjBG.jpg",
-      "https://image.tmdb.org/t/p/w1280/iBUJCLN4UqdhchG4N2NQDegwYoF.jpg",
-      "https://image.tmdb.org/t/p/w1280/brgVazfXiyKvcgjpAbscZqoIFQj.jpg",
-      "https://image.tmdb.org/t/p/w1280/ucenozHdONo8WmaxlW6DQT1fDKY.jpg"
-    ],
-    "runtime": 143,
-    "rating": 7.4,
-    "overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-    "trailer_url": "https://www.youtube.com/watch?v=fJH-wfSXnWg",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1457866_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/mvq0BxiAkkoYo1lLJ5rS6rssqll.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1384528",
-    "title": "O.M: Operation Mole",
-    "genres": [
-      "Crime",
-      "Action",
-      "Thriller"
-    ],
-    "release_date": "2026-12-18",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": "Netflix",
-    "director": "Rajkumar Periasamy",
-    "cast": [
-      "Dhanush",
-      "Mammootty",
-      "Sai Pallavi",
-      "Sreeleela",
-      "Indrans",
-      "Naseeruddin Shah",
-      "Renu Desai"
-    ],
-    "characters": [
-      {
-        "id": "550165",
-        "actor": "Dhanush",
-        "character": "S. Pazhanivel 'Pazhani' / Thirukumaran 'Thiru'",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/xnGKntkTDURY5mJ0sOVRI3VIDsY.jpg",
-          "https://image.tmdb.org/t/p/w500/1bD2FS1tSdiOLZfK2tvqyZlzqMw.jpg",
-          "https://image.tmdb.org/t/p/w500/7bI9oy1BXIk58hsOK8WfN5g0i1P.jpg",
-          "https://image.tmdb.org/t/p/w500/34gv8DThQCh74oZQZe5zoDnaZrw.jpg",
-          "https://image.tmdb.org/t/p/w500/50PgyuT9B1ksjjzoLO7asJuREOr.jpg"
-        ]
-      },
-      {
-        "id": "124111",
-        "actor": "Mammootty",
-        "character": "Burma 'Siya' Karthikeyan",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/c5ewp9XtDIOwK5QWhwA7TD0GzqO.jpg",
-          "https://image.tmdb.org/t/p/w500/72ZaGOCFleKSa1QcHDImN2dOWSy.jpg",
-          "https://image.tmdb.org/t/p/w500/nBuirwu4WlDfTURe0rS3EpuLXyd.jpg",
-          "https://image.tmdb.org/t/p/w500/3WQzOjkGI02nNPjCoLH1K3bznfp.jpg",
-          "https://image.tmdb.org/t/p/w500/ndevPBYdTpq1kR0lYRQUEgi183q.jpg"
-        ]
-      },
-      {
-        "id": "1473119",
-        "actor": "Sai Pallavi",
-        "character": "ASP Nithya Reddy IPS",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qAPdGKUIUEzLibdgVCey7oKvvME.jpg",
-          "https://image.tmdb.org/t/p/w500/vn28J0CYDNrsXSiA7XiCTNTV1m.jpg"
-        ]
-      },
-      {
-        "id": "2476557",
-        "actor": "Sreeleela",
-        "character": "Roja",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/edirftCURVBanocFfef6K7hb8xR.jpg",
-          "https://image.tmdb.org/t/p/w500/lzmLrhKpLlAtDhgdScRHlDykOJu.jpg",
-          "https://image.tmdb.org/t/p/w500/8LtSJ9FmFzqBwad5s7iM6K7kov1.jpg",
-          "https://image.tmdb.org/t/p/w500/3yQoHsPNjLAbfHvQXQmMIR2EUdi.jpg",
-          "https://image.tmdb.org/t/p/w500/7K3R5ZFNNuHmkz9r0Wclp8PIikY.jpg"
-        ]
-      },
-      {
-        "id": "1061913",
-        "actor": "Indrans",
-        "character": "M. Shanmugam",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/vs5Acy2hJ4dWoM3xRGdnFKdVXzw.jpg",
-          "https://image.tmdb.org/t/p/w500/kcsKKooG6SPxqbcbqRPl6oS2AW8.jpg",
-          "https://image.tmdb.org/t/p/w500/ujkyTQSnz9rh2twjREkn9ynSJZk.jpg"
-        ]
-      },
-      {
-        "id": "6497",
-        "actor": "Naseeruddin Shah",
-        "character": "Abdul Hameed",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/lFvGfKypi5NNyUjrsT8Y7ebWc7G.jpg",
-          "https://image.tmdb.org/t/p/w500/iaRC8eqliA5clpsQ50sITYoNQGG.jpg",
-          "https://image.tmdb.org/t/p/w500/aVCigTGfijAnnm7I7TZbceXzPMl.jpg",
-          "https://image.tmdb.org/t/p/w500/qgkbFx0LXjLjGvlI37E38uRtsVo.jpg"
-        ]
-      },
-      {
-        "id": "1339560",
-        "actor": "Renu Desai",
-        "character": "Amala",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jP99Q1Mc6QbdlAiiIy9781XRkvG.jpg",
-          "https://image.tmdb.org/t/p/w500/LCSZOTy1XtFlPSH5kROnJN3QlI.jpg",
-          "https://image.tmdb.org/t/p/w500/aFdiVUa8RYCvlvOfEUeuZgP7Gfh.jpg",
-          "https://image.tmdb.org/t/p/w500/4vlzJf4HOeF3uoqCh4LzWuOPRlx.jpg"
-        ]
+    },
+    {
+      "id": 1078446,
+      "title": "Violent Night 2",
+      "release_date": "2026-12-02",
+      "presented_by": "me",
+      "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
+      "genre": "Action, Comedy",
+      "runtime": "1h 50 min",
+      "vote_average": 7.124,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-12-02",
+          "certification": "12"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-      "https://image.tmdb.org/t/p/w1280/xMZwOd6yZB5xyT2bEuZAXbkqab7.jpg",
-      "https://image.tmdb.org/t/p/w1280/9M93SUJaDBAJkXN5GfdoFSjzhSE.jpg",
-      "https://image.tmdb.org/t/p/w1280/r0CliRoVddOLJ5zVT2Zd8ldbLuu.jpg",
-      "https://image.tmdb.org/t/p/w1280/wG2KOxljS6wG5J1s6PGkIPhRLSV.jpg",
-      "https://image.tmdb.org/t/p/w1280/gJqVeWZF537IUfjHlA7apBAJBBR.jpg",
-      "https://image.tmdb.org/t/p/w1280/zUTF0zPCYFoiEAhCOcROmNurluq.jpg",
-      "https://image.tmdb.org/t/p/w1280/m2lNFqYgGcaS70qfw45qqLE9xjA.jpg",
-      "https://image.tmdb.org/t/p/w1280/oTknVcUnfny9ZOLnIscpgCzs9dp.jpg",
-      "https://image.tmdb.org/t/p/w1280/tr1uH7wQJhWk6M96gubR77kptw3.jpg"
-    ],
-    "runtime": 178,
-    "rating": 7.6,
-    "overview": "Set across the temple corridors of Tirupati and Tiruvannamalai, an elite undercover operative infiltrates a sprawling transnational red sanders syndicate. As criminal politics escalate, a covert task force launches Operation Mole to dismantle the cartel from within.",
-    "trailer_url": null,
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1384528_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/j5jCctDZAN1uV0NJGnikQ9O38kr.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1375156",
-    "title": "Udta Teer",
-    "genres": [
-      "Comedy",
-      "Action"
-    ],
-    "release_date": "2026-12-18",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": "Netflix",
-    "director": "Aakash Kaushik",
-    "cast": [
-      "Ayushmann Khurrana",
-      "Sara Ali Khan",
-      "Rahul Bose",
-      "Supriya Pilgaonkar",
-      "Brijendra Kala",
-      "Ram Kapoor",
-      "Mukul Dev"
-    ],
-    "characters": [
-      {
-        "id": "1033157",
-        "actor": "Ayushmann Khurrana",
-        "character": "Vikrant Thapar / Bilal Ahmad",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/qbdclvnDkJxPX7OQqmMY7w9ekBP.jpg"
-        ]
-      },
-      {
-        "id": "1848952",
-        "actor": "Sara Ali Khan",
-        "character": "Yamini",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/nRtF9kNgIt9q52jy89cyZBimUPs.jpg",
-          "https://image.tmdb.org/t/p/w500/kowEx1EQHNPISHeYdDoLm5OC72N.jpg",
-          "https://image.tmdb.org/t/p/w500/epdgfvl35oFGHJNk0qQE8Ykwzwu.jpg"
-        ]
-      },
-      {
-        "id": "86212",
-        "actor": "Rahul Bose",
-        "character": "M D Burman",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/6T0xhsganOB8SI48HCGd99XKj9l.jpg"
-        ]
-      },
-      {
-        "id": "1245856",
-        "actor": "Supriya Pilgaonkar",
-        "character": "Maa",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/zCAqu5hpjvjpC9J1Y9Xs7Di0hUC.jpg"
-        ]
-      },
-      {
-        "id": "230440",
-        "actor": "Brijendra Kala",
-        "character": "K K Srivastav",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wogG1hX0EHzAhnfnGpN3tY3Ch6n.jpg"
-        ]
-      },
-      {
-        "id": "112953",
-        "actor": "Ram Kapoor",
-        "character": "Niyazi",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/9oZ2btv1Sk6XAzosGzrqujutVoK.jpg",
-          "https://image.tmdb.org/t/p/w500/tCyitgkFx8R1AuG9vQu6SbKSHy0.jpg"
-        ]
-      },
-      {
-        "id": "227326",
-        "actor": "Mukul Dev",
-        "character": "Azhar Maqsood",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/lCi90n8qUz0TsHVtfZkX4DRLDA5.jpg"
-        ]
+    },
+    {
+      "id": 1091227,
+      "title": "Hurricanna",
+      "release_date": "2027-01-08",
+      "presented_by": "me",
+      "main_cast": "Sylvia Hoeks, Holly Hunter, Mark Duplass",
+      "genre": "Drama",
+      "runtime": "1h 36 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-08",
+          "certification": "R"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-      "https://image.tmdb.org/t/p/w1280/ncVecUcDZe1EOWtHaU2f8BFvbx4.jpg",
-      "https://image.tmdb.org/t/p/w1280/40p7DlH7VARV2NrW3dJAPa8gYmu.jpg",
-      "https://image.tmdb.org/t/p/w1280/gKXglEalCq75kWjlASXhUeRJocP.jpg",
-      "https://image.tmdb.org/t/p/w1280/anbi8KRsAe3FD5l7WwcnHiX6Ez8.jpg",
-      "https://image.tmdb.org/t/p/w1280/6jCGEsQICi9pUBrUJX1dTxwwTR.jpg",
-      "https://image.tmdb.org/t/p/w1280/ejiGuiCVapmPZtQpVApuuGQx2Yl.jpg",
-      "https://image.tmdb.org/t/p/w1280/67m3h67VYlOdScQT96IuHFRMTDw.jpg",
-      "https://image.tmdb.org/t/p/w1280/yLGb1DpxNn6W9k07sKZOxdEU999.jpg",
-      "https://image.tmdb.org/t/p/w1280/zWHXcaT60aIbt6G5PHaUWntHif2.jpg"
-    ],
-    "runtime": 137,
-    "rating": 5.7,
-    "overview": "An amnesiac Pakistani spy wakes up believing he is a patriotic Indian counter-terrorism officer.",
-    "trailer_url": "https://www.youtube.com/watch?v=_OoRiGvO02s",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1375156_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/kh8Fh3Dj77L3O0LHZeBrisH8jKv.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
-    }
-  },
-  {
-    "id": "1437696",
-    "title": "Fatherland",
-    "genres": [
-      "Drama",
-      "History"
-    ],
-    "release_date": "2026-12-25",
-    "category": "OTT Release",
-    "channel": "OTT",
-    "ott_platform": null,
-    "director": "Paweł Pawlikowski",
-    "cast": [
-      "Sandra Hüller",
-      "Hanns Zischler",
-      "August Diehl",
-      "Anna Madeley",
-      "Devid Striesow",
-      "David Menkin",
-      "Joachim Meyerhoff"
-    ],
-    "characters": [
-      {
-        "id": "7152",
-        "actor": "Sandra Hüller",
-        "character": "Erika Mann",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/jQfKXVCPTH9KEnzHHU4QemCnlMe.jpg",
-          "https://image.tmdb.org/t/p/w500/eytKTAVD9fP8kklbW4dMilbceig.jpg",
-          "https://image.tmdb.org/t/p/w500/gDiFGzVbpjFU44QJGKsEVk8WuVw.jpg",
-          "https://image.tmdb.org/t/p/w500/t7wGqC2dRwTEnt9Fk5pxQ0uXTqs.jpg",
-          "https://image.tmdb.org/t/p/w500/sMiseg2XoPTVpMyMTspEHXaC7lN.jpg"
-        ]
-      },
-      {
-        "id": "169",
-        "actor": "Hanns Zischler",
-        "character": "Thomas Mann",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/5O4Dum1OuKI4RMB24xjACkL22iA.jpg",
-          "https://image.tmdb.org/t/p/w500/7A0smz1O5McRVmddt2oprvMNlxj.jpg"
-        ]
-      },
-      {
-        "id": "6091",
-        "actor": "August Diehl",
-        "character": "Klaus Mann",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/tZfdH3EXLr5OmXBtxV1zT8eYbpT.jpg",
-          "https://image.tmdb.org/t/p/w500/eJyovCbPaDMptkdDYNM3RGnooEp.jpg",
-          "https://image.tmdb.org/t/p/w500/ihfZxWkxFH1FZG98aM9g9icf1gJ.jpg",
-          "https://image.tmdb.org/t/p/w500/nvyVOWA41WsTJR3lXLc0NzF6kES.jpg",
-          "https://image.tmdb.org/t/p/w500/yXqPlfTMiESwWrssDuJTTfoFvNS.jpg"
-        ]
-      },
-      {
-        "id": "72857",
-        "actor": "Anna Madeley",
-        "character": "Betty Knox",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/AeJzif36VlCz1QqpMhKWnlCugXf.jpg",
-          "https://image.tmdb.org/t/p/w500/jtFt53GcMYfkWW65q4Js2XGW3Rc.jpg"
-        ]
-      },
-      {
-        "id": "6086",
-        "actor": "Devid Striesow",
-        "character": "Johannes R. Becher",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/dV5Sdfa7ED8gkbof8pWuBfPR7lo.jpg",
-          "https://image.tmdb.org/t/p/w500/bg7OQzIJuh5kZIqWYflP8SpToFJ.jpg",
-          "https://image.tmdb.org/t/p/w500/qp6kyEzczKQgnHVIjms8G8LKuz5.jpg"
-        ]
-      },
-      {
-        "id": "1242987",
-        "actor": "David Menkin",
-        "character": "Arthur Quint",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/wRMjAjsSwFk1HDOFNvH2r2nL9mO.jpg",
-          "https://image.tmdb.org/t/p/w500/rdLzSTbXYGiqRAZM0LHggWUArNi.jpg"
-        ]
-      },
-      {
-        "id": "1335455",
-        "actor": "Joachim Meyerhoff",
-        "character": "Gustaf Gründgens",
-        "images": [
-          "https://image.tmdb.org/t/p/w500/b5ViVvTgKtJXd2z5zPRPRTfYrOF.jpg"
-        ]
+    },
+    {
+      "id": 1170608,
+      "title": "Dune: Part Three",
+      "release_date": "2026-12-15",
+      "presented_by": "me",
+      "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
+      "genre": "Science Fiction, Drama",
+      "runtime": "2h 31 min",
+      "vote_average": 7.442,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-18",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-12-16",
+          "certification": "TP"
+        },
+        "INDIA": {
+          "date": "2026-12-18",
+          "certification": "U/A 16+"
+        }
       }
-    ],
-    "backgrounds": [
-      "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-      "https://image.tmdb.org/t/p/w1280/sSyeRXg3posPAF8XNTHtDurR7sB.jpg",
-      "https://image.tmdb.org/t/p/w1280/jOw1bxrB3TjYF6KAG7CVRxxJW2S.jpg",
-      "https://image.tmdb.org/t/p/w1280/z4e11QijBpkEresCnzWK9CcD1d7.jpg",
-      "https://image.tmdb.org/t/p/w1280/gaH5vjWYFtaEFPVbcuXz9KQxRxG.jpg",
-      "https://image.tmdb.org/t/p/w1280/f7plF7QuPfucWQU5DxqkgLp9gFN.jpg",
-      "https://image.tmdb.org/t/p/w1280/5NM2cwtoxQDVhITAbfxZCG8DXNG.jpg",
-      "https://image.tmdb.org/t/p/w1280/g0qlY0fWimpRap1B3l83624xJVx.jpg",
-      "https://image.tmdb.org/t/p/w1280/3GhA5vGZyLhJDMTjZAobdGxRknB.jpg",
-      "https://image.tmdb.org/t/p/w1280/jJPm9A8FZU6jxUrHf1Dk9ACRQoU.jpg"
-    ],
-    "runtime": 82,
-    "rating": 7.0,
-    "overview": "In 1949, German writer Thomas Mann and his daughter Erika embark on a road trip across a Germany in ruins, from US-dominated Frankfurt to Soviet-controlled Weimar.",
-    "trailer_url": "https://www.youtube.com/watch?v=52zHLYf25M0",
-    "poster_url": "https://raw.githubusercontent.com/97vkverma/Movies/main/posters/1437696_poster.jpg",
-    "backdrop_url": "https://image.tmdb.org/t/p/w1280/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
-    "poster_source": "backdrop_edit",
-    "reel_path": null,
-    "status": {
-      "reel_created": false,
-      "posted_github": false,
-      "posted_facebook": false,
-      "posted_at": null
+    },
+    {
+      "id": 1213643,
+      "title": "Killing Castro",
+      "release_date": "2026-12-11",
+      "presented_by": "me",
+      "main_cast": "Diego Boneta, Xolo Maridueña, KiKi Layne",
+      "genre": "Drama, History",
+      "runtime": "1h 42 min",
+      "vote_average": 5.667,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-11",
+          "certification": "R"
+        }
+      }
+    },
+    {
+      "id": 1260649,
+      "title": "Jumanji: Open World",
+      "release_date": "2026-12-23",
+      "presented_by": "me",
+      "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
+      "genre": "Adventure, Comedy",
+      "runtime": "2h 01 min",
+      "vote_average": 7.768,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-25",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-12-23",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-12-31",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1286030,
+      "title": "Apophis 2029",
+      "release_date": "2026-12-30",
+      "presented_by": "me",
+      "main_cast": "Nick Dent, Geno Romo, Bob Olin",
+      "genre": "Science Fiction, Comedy",
+      "runtime": "1h 36 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-30",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1286656,
+      "title": "I Play Rocky",
+      "release_date": "2026-11-06",
+      "presented_by": "me",
+      "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
+      "genre": "Drama, History",
+      "runtime": "2h 08 min",
+      "vote_average": 8.078,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-06",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-11-06",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-11-13",
+          "certification": "A"
+        }
+      }
+    },
+    {
+      "id": 1287365,
+      "title": "The Liberation",
+      "release_date": "2026-11-06",
+      "presented_by": "me",
+      "main_cast": "Carrie Coon, Lily James, Bella Ramsey",
+      "genre": "Drama, Thriller",
+      "runtime": "2h 04 min",
+      "vote_average": 6.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-06",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2027-03-24",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1288248,
+      "title": "Trüebadour",
+      "release_date": "2027-01-07",
+      "presented_by": "me",
+      "main_cast": "Ryan Bergara, Kevin Kreider, Matt Gottlieb",
+      "genre": "Science Fiction",
+      "runtime": "1h 34 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-07",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1300926,
+      "title": "The Angry Birds Movie 3",
+      "release_date": "2026-12-23",
+      "presented_by": "me",
+      "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
+      "genre": "Adventure, Animation",
+      "runtime": "1h 38 min",
+      "vote_average": 7.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-23",
+          "certification": "PG"
+        },
+        "EUROPE": {
+          "date": "2026-12-23",
+          "certification": "U"
+        },
+        "INDIA": {
+          "date": "2027-01-01",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1300968,
+      "title": "The Hunger Games: Sunrise on the Reaping",
+      "release_date": "2026-11-18",
+      "presented_by": "me",
+      "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
+      "genre": "Science Fiction, Action",
+      "runtime": "2h 39 min",
+      "vote_average": 7.58,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-20",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-11-18",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-11-20",
+          "certification": "U/A 16+"
+        }
+      }
+    },
+    {
+      "id": 1316999,
+      "title": "Tangles",
+      "release_date": "2026-11-27",
+      "presented_by": "me",
+      "main_cast": "Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston",
+      "genre": "Animation, Drama",
+      "runtime": "1h 42 min",
+      "vote_average": 7.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-27",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2027-01-20",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1372443,
+      "title": "Mr. Irrelevant",
+      "release_date": "2026-12-25",
+      "presented_by": "me",
+      "main_cast": "David Corenswet, Isabel May, Michael Shannon",
+      "genre": "Drama",
+      "runtime": "2h 05 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-25",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2027-02-11",
+          "certification": "12"
+        }
+      }
+    },
+    {
+      "id": 1379537,
+      "title": "The Gallerist",
+      "release_date": "2026-12-04",
+      "presented_by": "me",
+      "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
+      "genre": "Comedy, Drama",
+      "runtime": "1h 29 min",
+      "vote_average": 6.07,
+      "ott_providers": "Netflix",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "R"
+        }
+      }
+    },
+    {
+      "id": 1380163,
+      "title": "Pendulum",
+      "release_date": "2026-12-31",
+      "presented_by": "me",
+      "main_cast": "Joseph Gordon-Levitt, Phoebe Dynevor, Jena Malone",
+      "genre": "Horror, Mystery",
+      "runtime": "1h 49 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-01",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-01",
+          "certification": "15"
+        }
+      }
+    },
+    {
+      "id": 1381273,
+      "title": "Paper Tiger",
+      "release_date": "2026-11-13",
+      "presented_by": "me",
+      "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
+      "genre": "Crime, Drama",
+      "runtime": "1h 55 min",
+      "vote_average": 7.062,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-13",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-11-25",
+          "certification": "N/A"
+        },
+        "INDIA": {
+          "date": "2026-11-27",
+          "certification": "A"
+        }
+      }
+    },
+    {
+      "id": 1391239,
+      "title": "The Debut",
+      "release_date": "2026-12-10",
+      "presented_by": "me",
+      "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
+      "genre": "Music, Comedy",
+      "runtime": "1h 45 min",
+      "vote_average": 6.7,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-11",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-12-29",
+          "certification": "N/A"
+        },
+        "INDIA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1400336,
+      "title": "Focker In-Law",
+      "release_date": "2026-11-21",
+      "presented_by": "me",
+      "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
+      "genre": "Comedy, Romance",
+      "runtime": "1h 45 min",
+      "vote_average": 7.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-25",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-11-25",
+          "certification": "12A"
+        },
+        "INDIA": {
+          "date": "2026-11-27",
+          "certification": "A"
+        }
+      }
+    },
+    {
+      "id": 1408207,
+      "title": "Zero A.D.: The Birth of Christ",
+      "release_date": "2026-12-03",
+      "presented_by": "me",
+      "main_cast": "Deva Cassel, Jamie Ward, Jim Caviezel",
+      "genre": "Drama, Thriller",
+      "runtime": "1h 55 min",
+      "vote_average": 7.8,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-11",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2026-12-25",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1421903,
+      "title": "Werwulf",
+      "release_date": "2026-12-24",
+      "presented_by": "me",
+      "main_cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+      "genre": "Horror",
+      "runtime": "2h 01 min",
+      "vote_average": 7.364,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-25",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-01",
+          "certification": "15"
+        }
+      }
+    },
+    {
+      "id": 1440769,
+      "title": "The Beekeeper 2",
+      "release_date": "2027-01-13",
+      "presented_by": "me",
+      "main_cast": "Jason Statham, Jeremy Irons, Yara Shahidi",
+      "genre": "Action, Crime",
+      "runtime": "1h 56 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-14",
+          "certification": "16"
+        }
+      }
+    },
+    {
+      "id": 1450980,
+      "title": "FING!",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Iona Bell, Taika Waititi, Mia Wasikowska",
+      "genre": "Adventure, Family",
+      "runtime": "1h 37 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1452168,
+      "title": "Behemoth!",
+      "release_date": "2026-12-02",
+      "presented_by": "me",
+      "main_cast": "Pedro Pascal, Olivia Wilde, Eva Victor",
+      "genre": "Music, Drama",
+      "runtime": "2h 07 min",
+      "vote_average": 7.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-12-02",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1457866,
+      "title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "release_date": "2026-11-24",
+      "presented_by": "me",
+      "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
+      "genre": "Comedy, Drama",
+      "runtime": "2h 23 min",
+      "vote_average": 7.407,
+      "ott_providers": "Netflix",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-11-25",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-11-25",
+          "certification": "15"
+        },
+        "INDIA": {
+          "date": "2026-11-25",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1461490,
+      "title": "Hershey",
+      "release_date": "2026-11-25",
+      "presented_by": "me",
+      "main_cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck",
+      "genre": "Drama, History",
+      "runtime": "1h 48 min",
+      "vote_average": 8.197,
+      "ott_providers": "Angel Studios",
+      "ott_region": "US",
+      "regions": {
+        "USA": {
+          "date": "2026-11-25",
+          "certification": "PG"
+        }
+      }
+    },
+    {
+      "id": 1473784,
+      "title": "Bunker",
+      "release_date": "2026-12-11",
+      "presented_by": "me",
+      "main_cast": "Javier Bardem, Penélope Cruz, Stephen Graham",
+      "genre": "Drama, Thriller",
+      "runtime": "1h 58 min",
+      "vote_average": 7.5,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-11",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-21",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1492198,
+      "title": "Artificial",
+      "release_date": "2026-12-25",
+      "presented_by": "me",
+      "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
+      "genre": "Drama, Comedy",
+      "runtime": "2h 21 min",
+      "vote_average": 6.3,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-25",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2027-01-18",
+          "certification": "10+"
+        },
+        "INDIA": {
+          "date": "2027-01-08",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1500774,
+      "title": "Ugly Cry",
+      "release_date": "2027-01-08",
+      "presented_by": "me",
+      "main_cast": "Emily Robinson, Ryan Simpkins, Aaron Dominguez",
+      "genre": "Horror, Comedy",
+      "runtime": "1h 34 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-08",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1505506,
+      "title": "Rocky Wake",
+      "release_date": "2027-01-01",
+      "presented_by": "me",
+      "main_cast": "Evender Hodges Sanders, Suzanne Jennings, Ian Scott",
+      "genre": "Family, Horror",
+      "runtime": "2h 06 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-01",
+          "certification": "NR"
+        }
+      }
+    },
+    {
+      "id": 1520592,
+      "title": "River",
+      "release_date": "2027-01-14",
+      "presented_by": "me",
+      "main_cast": "Jane Levy, Jessica Rothe, Max Mattern",
+      "genre": "Horror, Thriller",
+      "runtime": "1h 33 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-20",
+          "certification": "16"
+        }
+      }
+    },
+    {
+      "id": 1532610,
+      "title": "INK",
+      "release_date": "2026-12-10",
+      "presented_by": "me",
+      "main_cast": "Jack O'Connell, Guy Pearce, Claire Foy",
+      "genre": "History, Drama",
+      "runtime": "1h 56 min",
+      "vote_average": 6.1,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-11",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-01",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1538497,
+      "title": "Hexed",
+      "release_date": "2026-11-25",
+      "presented_by": "me",
+      "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
+      "genre": "Animation, Adventure",
+      "runtime": "1h 43 min",
+      "vote_average": 6.5,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-25",
+          "certification": "PG"
+        },
+        "EUROPE": {
+          "date": "2026-11-25",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1544948,
+      "title": "Holy Father",
+      "release_date": "2027-01-16",
+      "presented_by": "me",
+      "main_cast": "Eric Roberts, Mario Lirette, Robert Gunton",
+      "genre": "Horror",
+      "runtime": "N/A",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-16",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1595124,
+      "title": "Steps",
+      "release_date": "2026-11-20",
+      "presented_by": "me",
+      "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
+      "genre": "Animation, Family",
+      "runtime": "1h 47 min",
+      "vote_average": 7.5,
+      "ott_providers": "Netflix, Netflix Kids",
+      "ott_region": "IN",
+      "regions": {
+        "USA": {
+          "date": "2026-11-20",
+          "certification": "PG"
+        },
+        "EUROPE": {
+          "date": "2026-11-20",
+          "certification": "PG"
+        }
+      }
+    },
+    {
+      "id": 1597242,
+      "title": "Cameron Winter at Carnegie Hall",
+      "release_date": "2026-11-20",
+      "presented_by": "me",
+      "main_cast": "Cameron Winter",
+      "genre": "Documentary, Music",
+      "runtime": "1h 15 min",
+      "vote_average": 10.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-20",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2027-02-05",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1599230,
+      "title": "Elsinore",
+      "release_date": "2026-11-20",
+      "presented_by": "me",
+      "main_cast": "Andrew Scott, Olivia Colman, Billie Piper",
+      "genre": "Drama",
+      "runtime": "1h 51 min",
+      "vote_average": 8.1,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-20",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-28",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1645468,
+      "title": "Catching Pinecones",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Herb Conn, Jan Conn, Mike Wiles",
+      "genre": "Documentary, Adventure",
+      "runtime": "1h 12 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1692422,
+      "title": "Rain Catcher",
+      "release_date": "2026-12-18",
+      "presented_by": "me",
+      "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
+      "genre": "Drama, Thriller",
+      "runtime": "1h 47 min",
+      "vote_average": 6.556,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-18",
+          "certification": "NR"
+        }
+      }
+    },
+    {
+      "id": 1732420,
+      "title": "Power Trip",
+      "release_date": "2026-09-24",
+      "presented_by": "me",
+      "main_cast": "Amir Arison, Julia Knitel",
+      "genre": "Thriller",
+      "runtime": "0h 26 min",
+      "vote_average": 7.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-09-24",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-11-14",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1804909,
+      "title": "Alone on the Torre",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Colin Haley",
+      "genre": "Documentary, Adventure",
+      "runtime": "N/A",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1804914,
+      "title": "Sending Spree",
+      "release_date": "2026-11-19",
+      "presented_by": "me",
+      "main_cast": "Michaela Kiersch",
+      "genre": "Documentary",
+      "runtime": "0h 20 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2026-11-19",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1805774,
+      "title": "Hold On, Pain Ends",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Ben Mayforth",
+      "genre": "Documentary",
+      "runtime": "N/A",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1806775,
+      "title": "Janja Garnbret vs Bibliographie",
+      "release_date": "2026-11-19",
+      "presented_by": "me",
+      "main_cast": "Janja Garnbret",
+      "genre": "Documentary",
+      "runtime": "0h 25 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2026-11-19",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1809664,
+      "title": "Grade A Bullsh*t",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Maureen Beck",
+      "genre": "Documentary",
+      "runtime": "0h 13 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1874718,
+      "title": "What Remains",
+      "release_date": "2027-01-16",
+      "presented_by": "me",
+      "main_cast": "you",
+      "genre": "Documentary",
+      "runtime": "0h 14 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-16",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1884240,
+      "title": "Doomsday Avengers",
+      "release_date": "2026-12-04",
+      "presented_by": "me",
+      "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
+      "genre": "Action, Fantasy",
+      "runtime": "1h 23 min",
+      "vote_average": 3.833,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "N/A"
+        }
+      }
     }
-  }
-]
+  ]
+}
