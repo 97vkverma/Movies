@@ -4,6 +4,23 @@ on:
   schedule:
     - cron: "15 */6 * * *"
   workflow_dispatch:
+    inputs:
+      movie_id:
+        description: "Optional movie ID"
+        required: false
+        default: ""
+      reel_path:
+        description: "Optional reel path"
+        required: false
+        default: ""
+      caption:
+        description: "Optional caption"
+        required: false
+        default: ""
+      is_ai_generated:
+        description: "Whether content is AI-generated"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
