@@ -1,0 +1,13 @@
+{
+  "job_id": "1316999_USA_THEATER_WEEKLY-5",
+  "movie_id": 1316999,
+  "movie_name": "Tangles",
+  "region": "USA",
+  "window_type": "THEATER",
+  "milestone": "WEEKLY-5",
+  "image_path": "out\/queue\/1316999_USA_THEATER_WEEKLY-5.png",
+  "caption": "Tangles\nAvailable in Theaters \/ Cinema\n\nMain Cast: Julia Louis-Dreyfus, Abbi Jacobson, Bryan Cranston\nGenre: Animation, Drama\nRuntime: 1h 42 min\nIMDb: 7.0 (TMDb)\n\n#USA #THEATER #WEEKLY5 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "bbe4deb4016e",
+  "created_at": "2026-12-25T16:12:38Z"
+}
