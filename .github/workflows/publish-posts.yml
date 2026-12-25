@@ -10,7 +10,7 @@ on:
         required: false
         default: ""
       reel_path:
-        description: "Optional reel path"
+        description: "Optional reel .mp4 path inside repo (e.g. out/reels/453.mp4)"
         required: false
         default: ""
       caption:
@@ -37,7 +37,19 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Publish approved items from out/queue
+      - name: Publish Reel (when reel_path is provided)
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.reel_path != '' }}
+        env:
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
+          FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          REEL_PATH: ${{ inputs.reel_path }}
+          REEL_CAPTION: ${{ inputs.caption }}
+          MOVIE_ID: ${{ inputs.movie_id }}
+          IS_AI_GENERATED: ${{ inputs.is_ai_generated }}
+        run: python scripts/publish_facebook_reel.py
+
+      - name: Publish approved photo items from out/queue
+        if: ${{ github.event_name != 'workflow_dispatch' || inputs.reel_path == '' }}
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
@@ -47,7 +59,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A data/state_ledger.json
+          [ -f data/state_ledger.json ] && git add -A data/state_ledger.json || true
           [ -d out/posted ] && git add -A out/posted || true
           [ -d out/queue ] && git add -A out/queue || true
           if ! git diff --staged --quiet; then
