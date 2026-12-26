@@ -79,7 +79,7 @@
       "main_cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen",
       "genre": "Adventure, Animation",
       "runtime": "1h 40 min",
-      "vote_average": 6.731,
+      "vote_average": 6.7,
       "ott_providers": "Netflix, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.895,
+      "vote_average": 7.882,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.591,
+      "vote_average": 6.58,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.4,
+      "vote_average": 7.44,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 7.638,
+      "vote_average": 7.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.107,
+      "vote_average": 8.105,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -597,7 +597,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.07,
+      "vote_average": 6.082,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -637,7 +637,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.067,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -689,7 +689,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 6.97,
+      "vote_average": 7.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -737,7 +737,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.611,
+      "vote_average": 7.8,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -774,24 +774,6 @@
       }
     },
     {
-      "id": 1450980,
-      "title": "FING!",
-      "release_date": "2027-01-15",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Iona Bell, Taika Waititi, Mia Wasikowska",
-      "genre": "Adventure, Family",
-      "runtime": "1h 37 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-15",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
       "id": 1452168,
       "title": "Behemoth!",
       "release_date": "2026-12-02",
@@ -821,7 +803,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Drama",
       "runtime": "2h 23 min",
-      "vote_average": 7.4,
+      "vote_average": 7.422,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -1015,7 +997,7 @@
       "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
       "genre": "Animation, Family",
       "runtime": "1h 47 min",
-      "vote_average": 7.45,
+      "vote_average": 7.5,
       "ott_providers": "Netflix, Netflix Kids",
       "ott_region": "IN",
       "regions": {
@@ -1052,24 +1034,6 @@
       }
     },
     {
-      "id": 1616344,
-      "title": "American Dollhouse",
-      "release_date": "2027-01-15",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Hailley Lauren, Kelsey Pribilski, Tinus Seaux",
-      "genre": "Horror, Thriller",
-      "runtime": "1h 27 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-15",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
       "id": 1645468,
       "title": "Catching Pinecones",
       "release_date": "2027-01-15",
@@ -1095,7 +1059,7 @@
       "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
       "genre": "Drama, Thriller",
       "runtime": "1h 47 min",
-      "vote_average": 6.6,
+      "vote_average": 6.556,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
