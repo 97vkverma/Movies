@@ -62,10 +62,12 @@ def main():
         sys.exit(1)
 
     if not os.path.exists(REEL_PATH):
-        print(f"ERROR: Reel file not found at '{REEL_PATH}'. Make sure ReelPulse committed the .mp4 to GitHub first.", file=sys.stderr)
+        print(
+            f"ERROR: Reel file not found at '{REEL_PATH}'. Make sure ReelPulse committed the video to GitHub first.",
+            file=sys.stderr,
+        )
         sys.exit(1)
 
-    # Step 1: Initialize Reel upload session
     start_url = f"https://graph.facebook.com/{GRAPH_VERSION}/{PAGE_ID}/video_reels"
     print(f"Initializing Reel upload for '{REEL_PATH}'...")
     start_resp = http_post_form(
@@ -77,17 +79,18 @@ def main():
     )
 
     video_id = start_resp.get("video_id")
-    upload_url = start_resp.get("upload_url") or f"https://rupload.facebook.com/video-upload/{GRAPH_VERSION}/{video_id}"
+    upload_url = (
+        start_resp.get("upload_url")
+        or f"https://rupload.facebook.com/video-upload/{GRAPH_VERSION}/{video_id}"
+    )
     if not video_id:
         print(f"ERROR: No video_id returned from start phase: {start_resp}", file=sys.stderr)
         sys.exit(1)
 
-    # Step 2: Upload MP4 bytes
     print(f"Uploading binary for video_id={video_id}...")
     upload_resp = upload_binary(upload_url, REEL_PATH)
     print(f"Upload response: {upload_resp}")
 
-    # Step 3: Publish the Reel
     description = CAPTION or (f"Movie ID: {MOVIE_ID}" if MOVIE_ID else "")
     if IS_AI_GENERATED and "ai" not in description.lower():
         description = f"{description}\n\nAI-assisted video/voiceover.".strip()
