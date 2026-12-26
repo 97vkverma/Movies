@@ -1,0 +1,13 @@
+{
+  "job_id": "1421903_USA_THEATER_WEEKLY-1",
+  "movie_id": 1421903,
+  "movie_name": "Werwulf",
+  "region": "USA",
+  "window_type": "THEATER",
+  "milestone": "WEEKLY-1",
+  "image_path": "out\/queue\/1421903_USA_THEATER_WEEKLY-1.png",
+  "caption": "Werwulf\nAvailable in Theaters \/ Cinema\n\nPresented by: me\nMain Cast: Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp\nGenre: Horror\nRuntime: 2h 01 min\nRating: R\nTMDb Rating: 7.4\n\n#USA #THEATER #WEEKLY1 #CinemaUpdates",
+  "approved": true,
+  "dedupe_hash": "af37460752ad",
+  "created_at": "2026-12-26T01:11:34Z"
+}
