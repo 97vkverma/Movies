@@ -1,16 +1,22 @@
+import datetime
 import glob
 import json
 import os
 import shutil
 import sys
+import urllib.error
 import urllib.parse
 import urllib.request
 
-FB_PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
-FB_PAGE_ACCESS_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
+GRAPH_VERSION = os.environ.get("FB_GRAPH_VERSION", "v21.0")
+PAGE_ID = os.environ.get("FB_PAGE_ID", "").strip()
+ACCESS_TOKEN = os.environ.get("FB_PAGE_ACCESS_TOKEN", "").strip()
+MAX_POSTS_ENV = os.environ.get("MAX_POSTS", "").strip()
+
 QUEUE_DIR = "out/queue"
 POSTED_DIR = "out/posted"
 LEDGER_PATH = "data/state_ledger.json"
+RULES_PATH = "config/page_rules.json"
 
 
 def load_json(path, default):
@@ -26,89 +32,137 @@ def save_json(path, data):
         json.dump(data, f, indent=2, ensure_ascii=False)
 
 
-def encode_multipart(fields, files):
+def resolve_batch_limit(rules):
+    if MAX_POSTS_ENV:
+        try:
+            val = int(MAX_POSTS_ENV)
+            return val if val > 0 else None
+        except ValueError:
+            print(f"WARN: Invalid MAX_POSTS='{MAX_POSTS_ENV}', ignoring.", file=sys.stderr)
+
+    raw_limit = rules.get("publish_batch_size")
+    if raw_limit is None or raw_limit == "" or raw_limit == "all":
+        return None
+    try:
+        val = int(raw_limit)
+        return val if val > 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
+def upload_photo_to_facebook(image_path, caption):
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{PAGE_ID}/photos"
     boundary = "----ReelPulseBoundary7MA4YWxkTrZu0gW"
+    filename = os.path.basename(image_path)
+
+    with open(image_path, "rb") as f:
+        image_bytes = f.read()
+
     body = bytearray()
 
-    for name, value in fields.items():
+    def add_field(name, value):
         body.extend(f"--{boundary}\r\n".encode("utf-8"))
         body.extend(f'Content-Disposition: form-data; name="{name}"\r\n\r\n'.encode("utf-8"))
         body.extend(str(value).encode("utf-8"))
         body.extend(b"\r\n")
 
-    for name, (filename, content_bytes, content_type) in files.items():
-        body.extend(f"--{boundary}\r\n".encode("utf-8"))
-        body.extend(
-            f'Content-Disposition: form-data; name="{name}"; filename="{filename}"\r\n'.encode("utf-8")
-        )
-        body.extend(f"Content-Type: {content_type}\r\n\r\n".encode("utf-8"))
-        body.extend(content_bytes)
-        body.extend(b"\r\n")
+    add_field("caption", caption)
+    add_field("access_token", ACCESS_TOKEN)
 
-    body.extend(f"--{boundary}--\r\n".encode("utf-8"))
-    return bytes(body), f"multipart/form-data; boundary={boundary}"
-
-
-def publish_photo(image_path, message):
-    url = f"https://graph.facebook.com/v21.0/{urllib.parse.quote(FB_PAGE_ID)}/photos"
-    with open(image_path, "rb") as f:
-        img_bytes = f.read()
-
-    payload, content_type = encode_multipart(
-        fields={
-            "message": message,
-            "access_token": FB_PAGE_ACCESS_TOKEN,
-            "published": "true",
-        },
-        files={
-            "source": (os.path.basename(image_path), img_bytes, "image/png"),
-        },
+    body.extend(f"--{boundary}\r\n".encode("utf-8"))
+    body.extend(
+        f'Content-Disposition: form-data; name="source"; filename="{filename}"\r\n'.encode("utf-8")
     )
-    req = urllib.request.Request(url, data=payload, method="POST")
-    req.add_header("Content-Type", content_type)
-    with urllib.request.urlopen(req, timeout=30) as resp:
-        return json.loads(resp.read().decode("utf-8"))
+    body.extend(b"Content-Type: image/png\r\n\r\n")
+    body.extend(image_bytes)
+    body.extend(f"\r\n--{boundary}--\r\n".encode("utf-8"))
+
+    req = urllib.request.Request(
+        url,
+        data=bytes(body),
+        method="POST",
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}"},
+    )
+
+    try:
+        with urllib.request.urlopen(req, timeout=90) as resp:
+            return json.loads(resp.read().decode("utf-8"))
+    except urllib.error.HTTPError as exc:
+        err_body = exc.read().decode("utf-8", errors="replace")
+        raise RuntimeError(f"Facebook HTTP {exc.code}: {err_body}") from exc
 
 
 def main():
-    if not FB_PAGE_ID or not FB_PAGE_ACCESS_TOKEN:
-        print("ERROR: FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN missing.", file=sys.stderr)
+    if not PAGE_ID or not ACCESS_TOKEN:
+        print("ERROR: FB_PAGE_ID or FB_PAGE_ACCESS_TOKEN is missing.", file=sys.stderr)
         sys.exit(1)
 
-    os.makedirs(POSTED_DIR, exist_ok=True)
+    if not os.path.isdir(QUEUE_DIR):
+        print("No out/queue directory found; nothing to publish.")
+        return
+
+    rules = load_json(RULES_PATH, {})
     ledger = load_json(LEDGER_PATH, {"entries": {}, "posted_files": {}})
     posted_files = ledger.setdefault("posted_files", {})
 
-    meta_paths = sorted(glob.glob(os.path.join(QUEUE_DIR, "*.json")))
-    published_count = 0
+    batch_limit = resolve_batch_limit(rules)
+    json_files = sorted(glob.glob(os.path.join(QUEUE_DIR, "*.json")))
 
-    for meta_path in meta_paths:
+    candidates = []
+    for meta_path in json_files:
         meta = load_json(meta_path, {})
-        if not meta.get("approved", False):
-            continue
-
         job_id = meta.get("job_id") or os.path.splitext(os.path.basename(meta_path))[0]
+        if meta.get("approved") is False:
+            continue
         if job_id in posted_files:
             continue
 
-        image_path = meta.get("image_path") or os.path.join(QUEUE_DIR, f"{job_id}.png")
-        if not os.path.exists(image_path):
-            print(f"SKIP: Missing image for {job_id} at {image_path}")
+        img_path = meta.get("target_image_path") or os.path.splitext(meta_path)[0] + ".png"
+        if not os.path.exists(img_path):
+            print(f"WARN: Missing PNG for {job_id} at {img_path}, skipping.", file=sys.stderr)
             continue
 
-        caption = meta.get("caption", "")
-        result = publish_photo(image_path, caption)
-        fb_post_id = result.get("post_id") or result.get("id")
-        print(f"PUBLISHED {job_id} -> FB ID {fb_post_id}")
+        caption = (meta.get("caption") or "").strip()
+        if not caption:
+            fields = meta.get("fields", {})
+            caption = f"Movie Name: {fields.get('movie_name', job_id)}"
 
-        posted_files[job_id] = {"fb_post_id": fb_post_id, "image_path": image_path}
+        candidates.append((job_id, meta_path, img_path, caption))
 
-        shutil.move(image_path, os.path.join(POSTED_DIR, os.path.basename(image_path)))
+    if not candidates:
+        print("No unposted approved items in out/queue.")
+        return
+
+    to_publish = candidates[:batch_limit] if batch_limit else candidates
+    print(
+        f"Found {len(candidates)} ready items; publishing {len(to_publish)}"
+        + (f" (batch limit: {batch_limit})." if batch_limit else " (no limit).")
+    )
+
+    os.makedirs(POSTED_DIR, exist_ok=True)
+    published_count = 0
+
+    for job_id, meta_path, img_path, caption in to_publish:
+        try:
+            res = upload_photo_to_facebook(img_path, caption)
+        except Exception as exc:
+            print(f"ERROR publishing {job_id}: {exc}", file=sys.stderr)
+            continue
+
+        post_id = res.get("post_id") or res.get("id")
+        posted_files[job_id] = {
+            "post_id": post_id,
+            "posted_at": datetime.datetime.now(datetime.timezone.utc).isoformat(),
+            "source_meta": os.path.basename(meta_path),
+        }
+
+        shutil.move(img_path, os.path.join(POSTED_DIR, os.path.basename(img_path)))
         shutil.move(meta_path, os.path.join(POSTED_DIR, os.path.basename(meta_path)))
         published_count += 1
+        print(f"Published {job_id} -> post_id={post_id}")
 
     save_json(LEDGER_PATH, ledger)
-    print(f"Published {published_count} queued Facebook posts.")
+    print(f"Done. Published {published_count}/{len(to_publish)} items.")
 
 
 if __name__ == "__main__":
