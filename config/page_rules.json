@@ -1,7 +1,9 @@
 {
-  "presented_by": "me",
-  "default_cast_placeholder": "you",
-  "imdb_source_note": "N\/A (TMDb vote used if no override)",
+  "page_name": "Movies in Demand",
+  "presented_by": "Movies in Demand",
+  "default_cast_placeholder": "Cast TBA",
+  "imdb_source_note": "TMDb rating used until OMDb API key is configured",
+  "publish_batch_size": 2,
   "europe_countries": [
     "GB",
     "FR",
