@@ -41,6 +41,19 @@ jobs:
         with:
           python-version: "3.11"
 
+      - name: Normalize Reel MP4 for Facebook
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.reel_path != '' }}
+        run: |
+          sudo apt-get update && sudo apt-get install -y ffmpeg
+          mkdir -p out/reels
+          ffmpeg -y -i "${{ inputs.reel_path }}" \
+            -vf "scale=1080:1920:force_original_aspect_ratio=decrease,pad=1080:1920:(ow-iw)/2:(oh-ih)/2,fps=30,format=yuv420p" \
+            -c:v libx264 -preset fast -crf 23 \
+            -c:a aac -b:a 128k -ar 48000 -ac 2 \
+            -movflags +faststart \
+            "out/reels/normalized.mp4"
+          mv "out/reels/normalized.mp4" "${{ inputs.reel_path }}"
+
       - name: Publish Reel (when reel_path is provided)
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.reel_path != '' }}
         env:
