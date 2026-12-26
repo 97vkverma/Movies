@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "movies": [
     {
       "id": 453,
@@ -57,7 +57,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.099,
+      "vote_average": 7.098,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -79,7 +79,7 @@
       "main_cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen",
       "genre": "Adventure, Animation",
       "runtime": "1h 40 min",
-      "vote_average": 6.73,
+      "vote_average": 6.731,
       "ott_providers": "Netflix, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.597,
+      "vote_average": 8.596,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.867,
+      "vote_average": 7.878,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -215,7 +215,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.401,
+      "vote_average": 8.402,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.6,
+      "vote_average": 6.608,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -285,7 +285,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.6,
+      "vote_average": 7.581,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.439,
+      "vote_average": 7.442,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.1,
+      "vote_average": 8.099,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -501,7 +501,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 7.429,
+      "vote_average": 7.4,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -527,7 +527,7 @@
       "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
       "genre": "Science Fiction, Action",
       "runtime": "2h 39 min",
-      "vote_average": 7.6,
+      "vote_average": 7.583,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -663,7 +663,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 6.7,
+      "vote_average": 6.667,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -734,10 +734,10 @@
       "title": "Werwulf",
       "release_date": "2026-12-24",
       "presented_by": "me",
-      "main_cast": "Aaron Taylor-Johnson, Lily-Rose Depp, Willem Dafoe",
+      "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.364,
+      "vote_average": 7.417,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -821,7 +821,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Drama",
       "runtime": "2h 23 min",
-      "vote_average": 7.385,
+      "vote_average": 7.363,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -900,24 +900,6 @@
           "certification": "10+"
         },
         "INDIA": {
-          "date": "2027-01-08",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1500774,
-      "title": "Ugly Cry",
-      "release_date": "2027-01-08",
-      "presented_by": "me",
-      "main_cast": "Emily Robinson, Ryan Simpkins, Aaron Dominguez",
-      "genre": "Horror, Comedy",
-      "runtime": "1h 34 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
           "date": "2027-01-08",
           "certification": "N/A"
         }
@@ -1070,6 +1052,24 @@
       }
     },
     {
+      "id": 1616344,
+      "title": "American Dollhouse",
+      "release_date": "2027-01-15",
+      "presented_by": "me",
+      "main_cast": "Hailley Lauren, Kelsey Pribilski, Tinus Seaux",
+      "genre": "Horror, Thriller",
+      "runtime": "1h 27 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1645468,
       "title": "Catching Pinecones",
       "release_date": "2027-01-15",
@@ -1095,7 +1095,7 @@
       "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
       "genre": "Drama, Thriller",
       "runtime": "1h 47 min",
-      "vote_average": 6.556,
+      "vote_average": 6.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {

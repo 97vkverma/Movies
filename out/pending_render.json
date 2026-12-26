@@ -1,4 +1,125 @@
 {
-  "updated_at": "2026-12-25",
-  "jobs": []
+  "updated_at": "2026-12-26",
+  "jobs": [
+    {
+      "job_id": "1260649_USA_THEATER_WEEKLY-1",
+      "dedupe_hash": "60cbd17ef135",
+      "movie_id": 1260649,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-1",
+      "days_left": -1,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1260649_USA_THEATER_WEEKLY-1.png",
+      "target_meta_path": "out/queue/1260649_USA_THEATER_WEEKLY-1.json",
+      "fields": {
+        "movie_name": "Jumanji: Open World",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "me",
+        "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
+        "genre": "Adventure, Comedy",
+        "runtime": "2h 01 min",
+        "rating": "PG-13",
+        "imdb_rating": "7.8 (TMDb)"
+      },
+      "caption": "Movie Name: Jumanji: Open World\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: me\nMain Cast: Dwayne Johnson, Kevin Hart, Jack Black\nGenre: Adventure, Comedy\nRuntime: 2h 01 min\nRating: PG-13\nIMDb Rating: 7.8 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1372443_USA_THEATER_WEEKLY-1",
+      "dedupe_hash": "310a60f4f370",
+      "movie_id": 1372443,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-1",
+      "days_left": -1,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1372443_USA_THEATER_WEEKLY-1.png",
+      "target_meta_path": "out/queue/1372443_USA_THEATER_WEEKLY-1.json",
+      "fields": {
+        "movie_name": "Mr. Irrelevant",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "me",
+        "main_cast": "David Corenswet, Isabel May, Michael Shannon",
+        "genre": "Drama",
+        "runtime": "2h 05 min",
+        "rating": "PG-13",
+        "imdb_rating": "N/A"
+      },
+      "caption": "Movie Name: Mr. Irrelevant\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: me\nMain Cast: David Corenswet, Isabel May, Michael Shannon\nGenre: Drama\nRuntime: 2h 05 min\nRating: PG-13\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1408207_EUROPE_THEATER_WEEKLY-1",
+      "dedupe_hash": "28f92d6ebfda",
+      "movie_id": 1408207,
+      "region": "EUROPE",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-1",
+      "days_left": -1,
+      "is_released": true,
+      "template_id": "ceramic_slabs",
+      "target_image_path": "out/queue/1408207_EUROPE_THEATER_WEEKLY-1.png",
+      "target_meta_path": "out/queue/1408207_EUROPE_THEATER_WEEKLY-1.json",
+      "fields": {
+        "movie_name": "Zero A.D.: The Birth of Christ",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "me",
+        "main_cast": "Deva Cassel, Jamie Ward, Jim Caviezel",
+        "genre": "Drama, Thriller",
+        "runtime": "1h 55 min",
+        "rating": "N/A",
+        "imdb_rating": "7.8 (TMDb)"
+      },
+      "caption": "Movie Name: Zero A.D.: The Birth of Christ\nStatus: Available in Theaters / Cinema\nRegion: EUROPE (THEATER)\nPresented by: me\nMain Cast: Deva Cassel, Jamie Ward, Jim Caviezel\nGenre: Drama, Thriller\nRuntime: 1h 55 min\nRating: N/A\nIMDb Rating: 7.8 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1421903_USA_THEATER_WEEKLY-1",
+      "dedupe_hash": "af37460752ad",
+      "movie_id": 1421903,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-1",
+      "days_left": -1,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1421903_USA_THEATER_WEEKLY-1.png",
+      "target_meta_path": "out/queue/1421903_USA_THEATER_WEEKLY-1.json",
+      "fields": {
+        "movie_name": "Werwulf",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "me",
+        "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
+        "genre": "Horror",
+        "runtime": "2h 01 min",
+        "rating": "R",
+        "imdb_rating": "7.4 (TMDb)"
+      },
+      "caption": "Movie Name: Werwulf\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: me\nMain Cast: Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp\nGenre: Horror\nRuntime: 2h 01 min\nRating: R\nIMDb Rating: 7.4 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1492198_USA_THEATER_WEEKLY-1",
+      "dedupe_hash": "a3e4e8656e4e",
+      "movie_id": 1492198,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-1",
+      "days_left": -1,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1492198_USA_THEATER_WEEKLY-1.png",
+      "target_meta_path": "out/queue/1492198_USA_THEATER_WEEKLY-1.json",
+      "fields": {
+        "movie_name": "Artificial",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "me",
+        "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
+        "genre": "Drama, Comedy",
+        "runtime": "2h 21 min",
+        "rating": "PG-13",
+        "imdb_rating": "6.3 (TMDb)"
+      },
+      "caption": "Movie Name: Artificial\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: me\nMain Cast: Andrew Garfield, Yura Borisov, Jason Schwartzman\nGenre: Drama, Comedy\nRuntime: 2h 21 min\nRating: PG-13\nIMDb Rating: 6.3 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    }
+  ]
 }
