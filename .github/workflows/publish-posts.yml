@@ -10,7 +10,7 @@ on:
         required: false
         default: ""
       reel_path:
-        description: "Optional reel .mp4 path inside repo (e.g. out/reels/453.mp4)"
+        description: "Optional reel video path inside repo (e.g. out/reels/1422.mp4)"
         required: false
         default: ""
       caption:
@@ -21,6 +21,10 @@ on:
         description: "Whether content is AI-generated"
         required: false
         default: "false"
+      max_posts:
+        description: "Optional max photo posts to publish in this run (empty = use page_rules.json or all)"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -53,6 +57,7 @@ jobs:
         env:
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
+          MAX_POSTS: ${{ github.event.inputs.max_posts || '' }}
         run: python scripts/publish_facebook_post.py
 
       - name: Archive posted items & ledger
@@ -62,6 +67,7 @@ jobs:
           [ -f data/state_ledger.json ] && git add -A data/state_ledger.json || true
           [ -d out/posted ] && git add -A out/posted || true
           [ -d out/queue ] && git add -A out/queue || true
+          [ -d out/reels ] && git add -A out/reels || true
           if ! git diff --staged --quiet; then
             git commit -m "chore: archive published Facebook posts"
             git pull --rebase origin main
