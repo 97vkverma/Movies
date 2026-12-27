@@ -654,6 +654,18 @@
     "1616344:USA:THEATER": {
       "sent_milestones": [],
       "last_weekly_date": null
+    },
+    "1287520:USA:THEATER": {
+      "sent_milestones": [
+        "WEEKLY-4"
+      ],
+      "last_weekly_date": "2026-12-27"
+    },
+    "1287520:EUROPE:THEATER": {
+      "sent_milestones": [
+        "WEEKLY-4"
+      ],
+      "last_weekly_date": "2026-12-27"
     }
   },
   "posted_files": {

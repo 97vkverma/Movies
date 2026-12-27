@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "movies": [
     {
       "id": 453,
@@ -9,7 +9,7 @@
       "main_cast": "Russell Crowe, Jennifer Connelly, Ed Harris",
       "genre": "Drama, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.854,
+      "vote_average": 7.853,
       "ott_providers": "Amazon Prime Video, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -31,7 +31,7 @@
       "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
       "genre": "Drama, Thriller",
       "runtime": "2h 31 min",
-      "vote_average": 8.161,
+      "vote_average": 8.2,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -57,7 +57,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.098,
+      "vote_average": 7.1,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.596,
+      "vote_average": 8.595,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.882,
+      "vote_average": 7.861,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.58,
+      "vote_average": 6.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -285,7 +285,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.58,
+      "vote_average": 7.6,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -307,7 +307,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 7.124,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.44,
+      "vote_average": 7.437,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 7.6,
+      "vote_average": 7.35,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -476,6 +476,28 @@
       }
     },
     {
+      "id": 1287520,
+      "title": "November 1963",
+      "release_date": "2026-11-20",
+      "presented_by": "Movies in Demand",
+      "main_cast": "John Travolta, Dermot Mulroney, Mandy Patinkin",
+      "genre": "Crime, Thriller",
+      "runtime": "1h 47 min",
+      "vote_average": 6.6,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2026-12-03",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1288248,
       "title": "Trüebadour",
       "release_date": "2027-01-07",
@@ -501,7 +523,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 7.5,
+      "vote_average": 7.4,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -663,7 +685,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 6.7,
+      "vote_average": 6.85,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -689,7 +711,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 7.0,
+      "vote_average": 6.965,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -737,7 +759,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.8,
+      "vote_average": 7.818,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -774,6 +796,24 @@
       }
     },
     {
+      "id": 1450980,
+      "title": "FING!",
+      "release_date": "2027-01-15",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Iona Bell, Taika Waititi, Mia Wasikowska",
+      "genre": "Adventure, Family",
+      "runtime": "1h 37 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1452168,
       "title": "Behemoth!",
       "release_date": "2026-12-02",
@@ -781,7 +821,7 @@
       "main_cast": "Pedro Pascal, Olivia Wilde, Eva Victor",
       "genre": "Music, Drama",
       "runtime": "2h 07 min",
-      "vote_average": 7.0,
+      "vote_average": 7.009,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -801,9 +841,9 @@
       "release_date": "2026-11-24",
       "presented_by": "Movies in Demand",
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
-      "genre": "Comedy, Drama",
+      "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.422,
+      "vote_average": 7.389,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -997,7 +1037,7 @@
       "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
       "genre": "Animation, Family",
       "runtime": "1h 47 min",
-      "vote_average": 7.5,
+      "vote_average": 7.465,
       "ott_providers": "Netflix, Netflix Kids",
       "ott_region": "IN",
       "regions": {
@@ -1053,13 +1093,13 @@
     },
     {
       "id": 1692422,
-      "title": "Rain Catcher",
+      "title": "The Watcher",
       "release_date": "2026-12-18",
       "presented_by": "Movies in Demand",
       "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
       "genre": "Drama, Thriller",
       "runtime": "1h 47 min",
-      "vote_average": 6.556,
+      "vote_average": 6.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -1215,7 +1255,7 @@
       "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
       "genre": "Action, Fantasy",
       "runtime": "1h 23 min",
-      "vote_average": 4.8,
+      "vote_average": 4.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {

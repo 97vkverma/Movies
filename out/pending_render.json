@@ -1,4 +1,53 @@
 {
-  "updated_at": "2026-12-26",
-  "jobs": []
+  "updated_at": "2026-12-27",
+  "jobs": [
+    {
+      "job_id": "1287520_USA_THEATER_WEEKLY-4",
+      "dedupe_hash": "f07d42585dc3",
+      "movie_id": 1287520,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-4",
+      "days_left": -23,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1287520_USA_THEATER_WEEKLY-4.png",
+      "target_meta_path": "out/queue/1287520_USA_THEATER_WEEKLY-4.json",
+      "fields": {
+        "movie_name": "November 1963",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "Movies in Demand",
+        "main_cast": "John Travolta, Dermot Mulroney, Mandy Patinkin",
+        "genre": "Crime, Thriller",
+        "runtime": "1h 47 min",
+        "rating": "N/A",
+        "imdb_rating": "6.6 (TMDb)"
+      },
+      "caption": "Movie Name: November 1963\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: Movies in Demand\nMain Cast: John Travolta, Dermot Mulroney, Mandy Patinkin\nGenre: Crime, Thriller\nRuntime: 1h 47 min\nRating: N/A\nIMDb Rating: 6.6 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1287520_EUROPE_THEATER_WEEKLY-4",
+      "dedupe_hash": "87494f688a75",
+      "movie_id": 1287520,
+      "region": "EUROPE",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-4",
+      "days_left": -24,
+      "is_released": true,
+      "template_id": "ceramic_slabs",
+      "target_image_path": "out/queue/1287520_EUROPE_THEATER_WEEKLY-4.png",
+      "target_meta_path": "out/queue/1287520_EUROPE_THEATER_WEEKLY-4.json",
+      "fields": {
+        "movie_name": "November 1963",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "Movies in Demand",
+        "main_cast": "John Travolta, Dermot Mulroney, Mandy Patinkin",
+        "genre": "Crime, Thriller",
+        "runtime": "1h 47 min",
+        "rating": "N/A",
+        "imdb_rating": "6.6 (TMDb)"
+      },
+      "caption": "Movie Name: November 1963\nStatus: Available in Theaters / Cinema\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: John Travolta, Dermot Mulroney, Mandy Patinkin\nGenre: Crime, Thriller\nRuntime: 1h 47 min\nRating: N/A\nIMDb Rating: 6.6 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    }
+  ]
 }
