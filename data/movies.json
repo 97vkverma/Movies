@@ -9,7 +9,7 @@
       "main_cast": "Russell Crowe, Jennifer Connelly, Ed Harris",
       "genre": "Drama, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.854,
+      "vote_average": 7.853,
       "ott_providers": "Amazon Prime Video, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -57,7 +57,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.1,
+      "vote_average": 7.098,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.595,
+      "vote_average": 8.6,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.877,
+      "vote_average": 7.871,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -215,7 +215,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.397,
+      "vote_average": 8.396,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.555,
+      "vote_average": 6.552,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -285,7 +285,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.581,
+      "vote_average": 7.579,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.424,
+      "vote_average": 7.428,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.126,
+      "vote_average": 8.134,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -549,7 +549,7 @@
       "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
       "genre": "Science Fiction, Action",
       "runtime": "2h 39 min",
-      "vote_average": 7.601,
+      "vote_average": 7.604,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -597,7 +597,7 @@
       "main_cast": "David Corenswet, Isabel May, Michael Shannon",
       "genre": "Drama",
       "runtime": "2h 05 min",
-      "vote_average": 7.25,
+      "vote_average": 7.2,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -619,7 +619,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.037,
+      "vote_average": 6.03,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -635,7 +635,7 @@
       "release_date": "2026-12-31",
       "presented_by": "Movies in Demand",
       "main_cast": "Joseph Gordon-Levitt, Phoebe Dynevor, Jena Malone",
-      "genre": "Horror, Mystery",
+      "genre": "Mystery, Horror",
       "runtime": "1h 49 min",
       "vote_average": 10.0,
       "ott_providers": null,
@@ -659,7 +659,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.072,
+      "vote_average": 7.062,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -685,7 +685,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.077,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -843,7 +843,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.367,
+      "vote_average": 7.4,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -979,7 +979,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.482,
+      "vote_average": 6.472,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -1225,24 +1225,6 @@
       "regions": {
         "USA": {
           "date": "2027-01-16",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1884240,
-      "title": "Doomsday Avengers",
-      "release_date": "2026-12-04",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
-      "genre": "Action, Fantasy",
-      "runtime": "1h 23 min",
-      "vote_average": 4.6,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-04",
           "certification": "N/A"
         }
       }
