@@ -1,4 +1,77 @@
 {
-  "updated_at": "2026-12-28",
-  "jobs": []
+  "updated_at": "2026-12-29",
+  "jobs": [
+    {
+      "job_id": "621304_EUROPE_THEATER_T-15",
+      "dedupe_hash": "6a49aa143eaa",
+      "movie_id": 621304,
+      "region": "EUROPE",
+      "window_type": "THEATER",
+      "milestone": "T-15",
+      "days_left": 16,
+      "is_released": false,
+      "template_id": "ceramic_slabs",
+      "target_image_path": "out/queue/621304_EUROPE_THEATER_T-15.png",
+      "target_meta_path": "out/queue/621304_EUROPE_THEATER_T-15.json",
+      "fields": {
+        "movie_name": "Children of Blood and Bone",
+        "releasing_on": "Releasing on 14 January 2027",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Thuso Mbedu, Damson Idris, Amandla Stenberg",
+        "genre": "Fantasy, Action",
+        "runtime": "2h 26 min",
+        "rating": "N/A",
+        "imdb_rating": "N/A"
+      },
+      "caption": "Movie Name: Children of Blood and Bone\nReleasing on: Releasing on 14 January 2027\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: Thuso Mbedu, Damson Idris, Amandla Stenberg\nGenre: Fantasy, Action\nRuntime: 2h 26 min\nRating: N/A\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1391239_EUROPE_THEATER_LAUNCH",
+      "dedupe_hash": "ff17684d6060",
+      "movie_id": 1391239,
+      "region": "EUROPE",
+      "window_type": "THEATER",
+      "milestone": "LAUNCH",
+      "days_left": 0,
+      "is_released": true,
+      "template_id": "ceramic_slabs",
+      "target_image_path": "out/queue/1391239_EUROPE_THEATER_LAUNCH.png",
+      "target_meta_path": "out/queue/1391239_EUROPE_THEATER_LAUNCH.json",
+      "fields": {
+        "movie_name": "The Debut",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
+        "genre": "Music, Comedy",
+        "runtime": "1h 45 min",
+        "rating": "N/A",
+        "imdb_rating": "7.1 (TMDb)"
+      },
+      "caption": "Movie Name: The Debut\nStatus: Available in Theaters / Cinema\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: Julianne Moore, Paul Giamatti, Halle Bailey\nGenre: Music, Comedy\nRuntime: 1h 45 min\nRating: N/A\nIMDb Rating: 7.1 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1440769_EUROPE_THEATER_T-15",
+      "dedupe_hash": "c71125958289",
+      "movie_id": 1440769,
+      "region": "EUROPE",
+      "window_type": "THEATER",
+      "milestone": "T-15",
+      "days_left": 16,
+      "is_released": false,
+      "template_id": "ceramic_slabs",
+      "target_image_path": "out/queue/1440769_EUROPE_THEATER_T-15.png",
+      "target_meta_path": "out/queue/1440769_EUROPE_THEATER_T-15.json",
+      "fields": {
+        "movie_name": "The Beekeeper 2",
+        "releasing_on": "Releasing on 14 January 2027",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Jason Statham, Jeremy Irons, Yara Shahidi",
+        "genre": "Action, Crime",
+        "runtime": "1h 56 min",
+        "rating": "16",
+        "imdb_rating": "N/A"
+      },
+      "caption": "Movie Name: The Beekeeper 2\nReleasing on: Releasing on 14 January 2027\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: Jason Statham, Jeremy Irons, Yara Shahidi\nGenre: Action, Crime\nRuntime: 1h 56 min\nRating: 16\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    }
+  ]
 }

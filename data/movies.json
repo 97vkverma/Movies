@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "movies": [
     {
       "id": 453,
@@ -31,7 +31,7 @@
       "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
       "genre": "Drama, Thriller",
       "runtime": "2h 31 min",
-      "vote_average": 8.161,
+      "vote_average": 8.2,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.6,
+      "vote_average": 8.594,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.552,
+      "vote_average": 6.545,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -307,7 +307,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 7.1,
+      "vote_average": 7.079,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.428,
+      "vote_average": 7.417,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.796,
+      "vote_average": 6.77,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.134,
+      "vote_average": 8.13,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -523,7 +523,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 6.9,
+      "vote_average": 6.769,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -549,7 +549,7 @@
       "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
       "genre": "Science Fiction, Action",
       "runtime": "2h 39 min",
-      "vote_average": 7.604,
+      "vote_average": 7.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -619,7 +619,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.03,
+      "vote_average": 6.018,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -659,7 +659,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.062,
+      "vote_average": 7.07,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -759,7 +759,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.6,
+      "vote_average": 7.56,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -843,7 +843,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.4,
+      "vote_average": 7.356,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -1019,7 +1019,7 @@
       "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
       "genre": "Animation, Family",
       "runtime": "1h 47 min",
-      "vote_average": 7.468,
+      "vote_average": 7.466,
       "ott_providers": "Netflix, Netflix Kids",
       "ott_region": "IN",
       "regions": {
@@ -1030,28 +1030,6 @@
         "EUROPE": {
           "date": "2026-11-20",
           "certification": "PG"
-        }
-      }
-    },
-    {
-      "id": 1597242,
-      "title": "Cameron Winter at Carnegie Hall",
-      "release_date": "2026-11-20",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Cameron Winter",
-      "genre": "Documentary, Music",
-      "runtime": "1h 15 min",
-      "vote_average": 10.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-11-20",
-          "certification": "N/A"
-        },
-        "EUROPE": {
-          "date": "2027-02-05",
-          "certification": "N/A"
         }
       }
     },
@@ -1225,6 +1203,24 @@
       "regions": {
         "USA": {
           "date": "2027-01-16",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1890369,
+      "title": "Gay Guy Straight Guy Situation",
+      "release_date": "2027-01-09",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Brian Jordan Alvarez, Peter Vack, Lila Jung",
+      "genre": "Comedy",
+      "runtime": "2h 05 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-09",
           "certification": "N/A"
         }
       }
