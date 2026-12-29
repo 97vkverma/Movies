@@ -99,15 +99,46 @@ def group_regions(region_dates):
     return [(reg, dt, cert) for reg, (dt, cert) in region_dates.items()]
 
 
-def evaluate_milestone(release_date, today, window_type, entry_state, max_active_days):
+def is_hindi_region(region):
+    return str(region or "").strip().upper() in ("INDIA", "IN")
+
+
+HI_GENRE_MAP = {
+    "action": "एक्शन",
+    "adventure": "एडवेंचर",
+    "animation": "एनीमेशन",
+    "comedy": "कॉमेडी",
+    "crime": "क्राइम",
+    "documentary": "डॉक्यूमेंट्री",
+    "drama": "ड्रामा",
+    "family": "फैमिली",
+    "fantasy": "फैंटेसी",
+    "history": "इतिहास",
+    "horror": "हॉरर",
+    "music": "म्यूज़िक",
+    "mystery": "मिस्ट्री",
+    "romance": "रोमांस",
+    "science fiction": "साइंस फिक्शन",
+    "sci-fi": "साइंस फिक्शन",
+    "thriller": "थ्रिलर",
+    "war": "युद्ध",
+    "biography": "जीवनी",
+}
+
+
+def translate_genres_hi(genre_str):
+    parts = [g.strip() for g in str(genre_str or "").split(",") if g.strip()]
+    return ", ".join(HI_GENRE_MAP.get(g.lower(), g) for g in parts) or "ड्रामा"
+
+
+def evaluate_milestone(release_date, today, window_type, entry_state, max_active_days, region="WORLDWIDE", ott_providers=None):
     """
-    Rules:
-      - 1 month (T-30): days in [28, 32]
-      - 15 days (T-15): days in [14, 16]
-      - 1 week (T-7): days == 7
-      - Suppress countdown when 1 <= days < 7
-      - Launch: days == 0
-      - Active (days < 0): once every 7 days up to max_active_days
+    Updated Rules:
+      - Pre-release (1 month before release): weekly posts PRE-W4 (26-32d), PRE-W3 (19-25d),
+        PRE-W2 (11-18d), PRE-W1 (4-10d). Respects legacy T-30/T-15/T-7 already posted.
+      - Launch: days == 0 (LAUNCH)
+      - In cinema (days < 0): once every 7 days up to max_active_days (WEEKLY-1..N)
+      - Hindi status lines automatically generated for INDIA/IN.
     """
     if not release_date:
         return None
@@ -117,13 +148,15 @@ def evaluate_milestone(release_date, today, window_type, entry_state, max_active
     last_weekly_date = parse_date(entry_state.get("last_weekly_date"))
 
     milestone = None
-    if 28 <= days_left <= 32 and "T-30" not in sent:
-        milestone = "T-30"
-    elif 14 <= days_left <= 16 and "T-15" not in sent:
-        milestone = "T-15"
-    elif days_left == 7 and "T-7" not in sent:
-        milestone = "T-7"
-    elif 1 <= days_left < 7:
+    if 26 <= days_left <= 32 and "PRE-W4" not in sent and "T-30" not in sent:
+        milestone = "PRE-W4"
+    elif 19 <= days_left <= 25 and "PRE-W3" not in sent:
+        milestone = "PRE-W3"
+    elif 11 <= days_left <= 18 and "PRE-W2" not in sent and "T-15" not in sent:
+        milestone = "PRE-W2"
+    elif 4 <= days_left <= 10 and "PRE-W1" not in sent and "T-7" not in sent:
+        milestone = "PRE-W1"
+    elif 1 <= days_left < 4:
         return None
     elif days_left == 0 and "LAUNCH" not in sent:
         milestone = "LAUNCH"
@@ -138,20 +171,46 @@ def evaluate_milestone(release_date, today, window_type, entry_state, max_active
     if not milestone:
         return None
 
-    status_label = (
-        f"Releasing on {release_date.strftime('%d %B %Y')}"
-        if days_left > 0
-        else ("Available in Theaters / Cinema" if window_type == "THEATER" else "Available on OTT")
-    )
+    hi = is_hindi_region(region)
+    if days_left > 0:
+        status_label = (
+            f"रिलीज़ तिथि: {release_date.strftime('%d %B %Y')}"
+            if hi
+            else f"Releasing on {release_date.strftime('%d %B %Y')}"
+        )
+    elif ott_providers:
+        status_label = f"{ott_providers} पर उपलब्ध" if hi else f"Available on {ott_providers}"
+    elif window_type == "OTT":
+        status_label = "ओटीटी पर उपलब्ध" if hi else "Available on OTT"
+    else:
+        status_label = "अब सिनेमाघरों में उपलब्ध" if hi else "Available in Cinemas Now"
+
     return {
         "milestone": milestone,
         "days_left": days_left,
         "is_released": days_left <= 0,
         "status_line": status_label,
+        "language": "hi" if hi else "en",
     }
 
 
 def build_caption(movie, region, window_type, status_line, template_id):
+    if is_hindi_region(region):
+        lines = [
+            f"फ़िल्म का नाम: {movie['title']}",
+            f"स्थिति: {status_line}",
+            f"क्षेत्र: भारत ({'ओटीटी' if window_type == 'OTT' else 'सिनेमा'})",
+            f"प्रस्तुतकर्ता: {movie['presented_by']}",
+            f"मुख्य कलाकार: {movie['main_cast']}",
+            f"शैली: {translate_genres_hi(movie['genre'])}",
+            f"अवधि: {movie['runtime']}",
+            f"प्रमाणपत्र: {movie['rating']}",
+            f"रेटिंग: {movie['imdb_rating']}",
+            "",
+            "AI-सहायता प्राप्त सूचनात्मक ग्राफ़िक। #MoviesInDemand #HollywoodInHindi #CinemaUpdates",
+        ]
+        return "\n".join(lines)
+
     lines = [
         f"Movie Name: {movie['title']}",
         f"Releasing on: {status_line}" if not status_line.startswith("Available") else f"Status: {status_line}",
@@ -256,7 +315,7 @@ def main():
         for region, rel_dt, cert in grouped:
             key = f"{movie_id}:{region}:THEATER"
             st = entries.setdefault(key, {"sent_milestones": [], "last_weekly_date": None})
-            ev = evaluate_milestone(rel_dt, today, "THEATER", st, max_theater_days)
+            ev = evaluate_milestone(rel_dt, today, "THEATER", st, max_theater_days, region=region, ott_providers=ott_providers)
             if not ev:
                 continue
 
@@ -277,6 +336,8 @@ def main():
                 "overview": movie_record["overview"],
                 "poster_url": poster_url,
                 "backdrop_url": backdrop_url,
+                "ott_providers": ott_providers or "",
+                "language": ev["language"],
             }
 
             pending_jobs.append({
@@ -314,7 +375,8 @@ def main():
                 template_id = region_templates.get(ott_cc, global_template)
                 job_id = f"{movie_id}_{ott_cc}_OTT_LIVE"
                 job_hash = hashlib.sha256(job_id.encode()).hexdigest()[:12]
-                status_line = f"Available on {ott_providers}"
+                ott_lang = "hi" if is_hindi_region(ott_cc) else "en"
+                status_line = f"{ott_providers} पर उपलब्ध" if ott_lang == "hi" else f"Available on {ott_providers}"
                 pending_jobs.append({
                     "job_id": job_id,
                     "dedupe_hash": job_hash,
@@ -341,6 +403,8 @@ def main():
                         "overview": movie_record["overview"],
                         "poster_url": poster_url,
                         "backdrop_url": backdrop_url,
+                        "ott_providers": ott_providers,
+                        "language": ott_lang,
                     },
                     "caption": build_caption(
                         {**movie_record, "rating": "N/A", "imdb_rating": imdb_rating_str},
