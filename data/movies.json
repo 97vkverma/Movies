@@ -9,7 +9,7 @@
       "main_cast": "Russell Crowe, Jennifer Connelly, Ed Harris",
       "genre": "Drama, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.853,
+      "vote_average": 7.854,
       "ott_providers": "Amazon Prime Video, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -57,7 +57,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.099,
+      "vote_average": 7.098,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.87,
+      "vote_average": 7.857,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -215,7 +215,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.395,
+      "vote_average": 8.394,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.526,
+      "vote_average": 6.524,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.813,
+      "vote_average": 6.852,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.143,
+      "vote_average": 8.2,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -483,7 +483,7 @@
       "main_cast": "John Travolta, Dermot Mulroney, Mandy Patinkin",
       "genre": "Crime, Thriller",
       "runtime": "1h 47 min",
-      "vote_average": 6.844,
+      "vote_average": 6.8,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -503,7 +503,7 @@
       "release_date": "2027-01-07",
       "presented_by": "Movies in Demand",
       "main_cast": "Ryan Bergara, Kevin Kreider, Matt Gottlieb",
-      "genre": "Science Fiction",
+      "genre": "Science Fiction, Thriller",
       "runtime": "1h 34 min",
       "vote_average": 0.0,
       "ott_providers": null,
@@ -523,7 +523,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 7.0,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -549,7 +549,7 @@
       "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
       "genre": "Science Fiction, Action",
       "runtime": "2h 39 min",
-      "vote_average": 7.611,
+      "vote_average": 7.603,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -586,28 +586,6 @@
         "EUROPE": {
           "date": "2027-01-20",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1372443,
-      "title": "Mr. Irrelevant",
-      "release_date": "2026-12-25",
-      "presented_by": "Movies in Demand",
-      "main_cast": "David Corenswet, Isabel May, Michael Shannon",
-      "genre": "Drama",
-      "runtime": "2h 05 min",
-      "vote_average": 7.333,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-25",
-          "certification": "PG-13"
-        },
-        "EUROPE": {
-          "date": "2027-02-11",
-          "certification": "12"
         }
       }
     },
@@ -685,7 +663,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.226,
+      "vote_average": 7.2,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -710,8 +688,8 @@
       "presented_by": "Movies in Demand",
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
-      "runtime": "1h 45 min",
-      "vote_average": 6.863,
+      "runtime": "1h 46 min",
+      "vote_average": 6.9,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -759,7 +737,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.633,
+      "vote_average": 7.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -944,8 +922,8 @@
           "certification": "R"
         },
         "EUROPE": {
-          "date": "2027-01-20",
-          "certification": "16"
+          "date": "2027-01-15",
+          "certification": "N/A"
         }
       }
     },
@@ -1034,6 +1012,24 @@
       }
     },
     {
+      "id": 1616344,
+      "title": "American Dollhouse",
+      "release_date": "2027-01-15",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Hailley Lauren, Kelsey Pribilski, Tinus Seaux",
+      "genre": "Horror, Thriller",
+      "runtime": "1h 27 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-15",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1645468,
       "title": "Catching Pinecones",
       "release_date": "2027-01-15",
@@ -1048,24 +1044,6 @@
         "USA": {
           "date": "2027-01-15",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1692422,
-      "title": "The Watcher",
-      "release_date": "2026-12-18",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
-      "genre": "Drama, Thriller",
-      "runtime": "1h 47 min",
-      "vote_average": 6.9,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-18",
-          "certification": "NR"
         }
       }
     },
@@ -1203,24 +1181,6 @@
       "regions": {
         "USA": {
           "date": "2027-01-16",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1890369,
-      "title": "Gay Guy Straight Guy Situation",
-      "release_date": "2027-01-09",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Brian Jordan Alvarez, Peter Vack, Lila Jung",
-      "genre": "Comedy",
-      "runtime": "2h 05 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-09",
           "certification": "N/A"
         }
       }
