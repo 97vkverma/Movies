@@ -181,8 +181,8 @@ def main():
     europe_countries = rules.get("europe_countries", ["GB", "FR", "DE", "IT", "ES"])
     region_templates = rules.get("region_templates", {})
     global_template = region_templates.get("default", "bauhaus_tiles")
-    presented_by = rules.get("presented_by", "me")
-    cast_placeholder = rules.get("default_cast_placeholder", "you")
+    presented_by = rules.get("presented_by", "Movies in Demand")
+    cast_placeholder = rules.get("default_cast_placeholder", "Cast TBA")
     max_theater_days = int(rules.get("max_active_theater_days", 56))
     max_ott_days = int(rules.get("max_active_ott_days", 90))
 
@@ -209,13 +209,22 @@ def main():
             continue
 
         grouped = group_regions(region_dates)
-        cast_names = [c.get("name") for c in credits.get("cast", [])[:3] if c.get("name")]
+        cast_details = [
+            {"name": c.get("name", ""), "character": c.get("character", "")}
+            for c in credits.get("cast", [])[:5]
+            if c.get("name")
+        ]
+        cast_names = [c["name"] for c in cast_details[:3]]
         main_cast = ", ".join(cast_names) if cast_names else cast_placeholder
         genres = ", ".join(g.get("name") for g in details.get("genres", [])[:2] if g.get("name")) or "N/A"
         runtime_min = details.get("runtime")
         runtime_str = f"{runtime_min // 60}h {runtime_min % 60:02d} min" if runtime_min else "N/A"
         vote = details.get("vote_average")
         imdb_rating_str = f"{vote:.1f} (TMDb)" if isinstance(vote, (int, float)) and vote > 0 else "N/A"
+        poster_path = details.get("poster_path") or ""
+        backdrop_path = details.get("backdrop_path") or ""
+        poster_url = f"https://image.tmdb.org/t/p/w780{poster_path}" if poster_path else ""
+        backdrop_url = f"https://image.tmdb.org/t/p/w1280{backdrop_path}" if backdrop_path else ""
 
         ott_providers, ott_cc = extract_ott_info(providers)
 
@@ -225,9 +234,16 @@ def main():
             "release_date": details.get("release_date", ""),
             "presented_by": presented_by,
             "main_cast": main_cast,
+            "cast": cast_details,
             "genre": genres,
             "runtime": runtime_str,
             "vote_average": vote,
+            "overview": (details.get("overview") or "").strip(),
+            "tagline": (details.get("tagline") or "").strip(),
+            "poster_path": poster_path,
+            "poster_url": poster_url,
+            "backdrop_path": backdrop_path,
+            "backdrop_url": backdrop_url,
             "ott_providers": ott_providers,
             "ott_region": ott_cc,
             "regions": {
@@ -253,10 +269,14 @@ def main():
                 "releasing_on": ev["status_line"],
                 "presented_by": presented_by,
                 "main_cast": main_cast,
+                "cast": cast_details,
                 "genre": genres,
                 "runtime": runtime_str,
                 "rating": cert or "N/A",
                 "imdb_rating": imdb_rating_str,
+                "overview": movie_record["overview"],
+                "poster_url": poster_url,
+                "backdrop_url": backdrop_url,
             }
 
             pending_jobs.append({
@@ -270,6 +290,7 @@ def main():
                 "is_released": ev["is_released"],
                 "template_id": template_id,
                 "target_image_path": f"out/queue/{job_id}.png",
+                "target_story_path": f"out/queue/{job_id}_story.png",
                 "target_meta_path": f"out/queue/{job_id}.json",
                 "fields": movie_payload,
                 "caption": build_caption(
@@ -305,16 +326,21 @@ def main():
                     "is_released": True,
                     "template_id": template_id,
                     "target_image_path": f"out/queue/{job_id}.png",
+                    "target_story_path": f"out/queue/{job_id}_story.png",
                     "target_meta_path": f"out/queue/{job_id}.json",
                     "fields": {
                         "movie_name": movie_record["title"],
                         "releasing_on": status_line,
                         "presented_by": presented_by,
                         "main_cast": main_cast,
+                        "cast": cast_details,
                         "genre": genres,
                         "runtime": runtime_str,
                         "rating": "N/A",
                         "imdb_rating": imdb_rating_str,
+                        "overview": movie_record["overview"],
+                        "poster_url": poster_url,
+                        "backdrop_url": backdrop_url,
                     },
                     "caption": build_caption(
                         {**movie_record, "rating": "N/A", "imdb_rating": imdb_rating_str},

@@ -4,6 +4,18 @@
   "default_cast_placeholder": "Cast TBA",
   "imdb_source_note": "TMDb rating used until OMDb API key is configured",
   "publish_batch_size": 2,
+  "max_posts_per_day": 6,
+  "posting_times_ist": [
+    "09:00",
+    "13:00",
+    "17:00",
+    "21:00"
+  ],
+  "auto_publish_stories": true,
+  "reel_duration_seconds": 25,
+  "reel_duration_min": 20,
+  "reel_duration_max": 30,
+  "ai_poster_variants": 10,
   "europe_countries": [
     "GB",
     "FR",
