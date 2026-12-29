@@ -31,7 +31,7 @@
       "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
       "genre": "Drama, Thriller",
       "runtime": "2h 31 min",
-      "vote_average": 8.2,
+      "vote_average": 8.161,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -57,7 +57,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.098,
+      "vote_average": 7.099,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -193,7 +193,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.871,
+      "vote_average": 7.869,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -215,7 +215,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.396,
+      "vote_average": 8.4,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.545,
+      "vote_average": 6.529,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -307,7 +307,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 7.079,
+      "vote_average": 7.023,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -347,7 +347,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.417,
+      "vote_average": 7.4,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -391,7 +391,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.77,
+      "vote_average": 6.804,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +435,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.13,
+      "vote_average": 8.134,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -523,7 +523,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 6.769,
+      "vote_average": 7.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -659,7 +659,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.07,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -711,7 +711,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 6.873,
+      "vote_average": 6.9,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -843,7 +843,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.356,
+      "vote_average": 7.339,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -1019,7 +1019,7 @@
       "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
       "genre": "Animation, Family",
       "runtime": "1h 47 min",
-      "vote_average": 7.466,
+      "vote_average": 7.464,
       "ott_providers": "Netflix, Netflix Kids",
       "ott_region": "IN",
       "regions": {
