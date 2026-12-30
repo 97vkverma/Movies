@@ -35,7 +35,7 @@
       "main_cast": "Cameron Diaz, Kate Winslet, Jude Law",
       "genre": "Comedy, Romance",
       "runtime": "2h 16 min",
-      "vote_average": 7.098,
+      "vote_average": 7.1,
       "ott_providers": "Netflix, Amazon Prime Video",
       "ott_region": "IN",
       "regions": {
@@ -105,7 +105,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.594,
+      "vote_average": 8.6,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.9,
+      "vote_average": 7.86,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -171,7 +171,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.394,
+      "vote_average": 8.4,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.578,
+      "vote_average": 7.6,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -263,7 +263,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 7.014,
+      "vote_average": 7.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -344,6 +344,24 @@
       }
     },
     {
+      "id": 1206628,
+      "title": "The Third Parent",
+      "release_date": "2027-01-22",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Rob Lowe, Crispin Glover, Roselyn Sánchez",
+      "genre": "Horror, Thriller",
+      "runtime": "1h 38 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-22",
+          "certification": "R"
+        }
+      }
+    },
+    {
       "id": 1213643,
       "title": "Killing Castro",
       "release_date": "2026-12-11",
@@ -369,7 +387,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.866,
+      "vote_average": 6.908,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -383,24 +401,6 @@
         },
         "INDIA": {
           "date": "2026-12-31",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1286030,
-      "title": "Apophis 2029",
-      "release_date": "2026-12-30",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Nick Dent, Geno Romo, Bob Olin",
-      "genre": "Science Fiction, Comedy",
-      "runtime": "1h 36 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-30",
           "certification": "N/A"
         }
       }
@@ -497,7 +497,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 6.906,
+      "vote_average": 6.853,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -567,7 +567,7 @@
       "main_cast": "David Corenswet, Isabel May, Michael Shannon",
       "genre": "Drama",
       "runtime": "2h 05 min",
-      "vote_average": 7.3,
+      "vote_average": 7.625,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -589,7 +589,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.018,
+      "vote_average": 6.0,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -633,7 +633,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.2,
+      "vote_average": 7.3,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -659,7 +659,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 46 min",
-      "vote_average": 6.9,
+      "vote_average": 6.838,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -707,7 +707,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.615,
+      "vote_average": 7.7,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -809,7 +809,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.298,
+      "vote_average": 7.3,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -875,7 +875,7 @@
       "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
       "genre": "Drama, Comedy",
       "runtime": "2h 21 min",
-      "vote_average": 7.2,
+      "vote_average": 7.25,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -894,20 +894,20 @@
       }
     },
     {
-      "id": 1505506,
-      "title": "Rocky Wake",
-      "release_date": "2027-01-01",
+      "id": 1518403,
+      "title": "Air Bud Returns",
+      "release_date": "2027-01-20",
       "presented_by": "Movies in Demand",
-      "main_cast": "Evender Hodges Sanders, Suzanne Jennings, Ian Scott",
-      "genre": "Family, Horror",
-      "runtime": "2h 06 min",
+      "main_cast": "Roscoe, Aydin Artis, Tracy Ifeachor",
+      "genre": "Family, Drama",
+      "runtime": "N/A",
       "vote_average": 0.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
         "USA": {
-          "date": "2027-01-01",
-          "certification": "NR"
+          "date": "2027-01-22",
+          "certification": "PG"
         }
       }
     },
@@ -956,6 +956,28 @@
       }
     },
     {
+      "id": 1534221,
+      "title": "A Long Winter",
+      "release_date": "2026-12-04",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Fred Hechinger, Ebon Moss-Bachrach, Caitríona Balfe",
+      "genre": "Drama",
+      "runtime": "1h 59 min",
+      "vote_average": 9.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-15",
+          "certification": "15"
+        }
+      }
+    },
+    {
       "id": 1538497,
       "title": "Hexed",
       "release_date": "2026-11-25",
@@ -996,20 +1018,20 @@
       }
     },
     {
-      "id": 1616344,
-      "title": "American Dollhouse",
-      "release_date": "2027-01-15",
+      "id": 1625783,
+      "title": "Relentless",
+      "release_date": "2027-01-04",
       "presented_by": "Movies in Demand",
-      "main_cast": "Hailley Lauren, Kelsey Pribilski, Tinus Seaux",
-      "genre": "Horror, Thriller",
-      "runtime": "1h 27 min",
+      "main_cast": "Bren Foster, Amanda Righetti, Matt Passmore",
+      "genre": "Action, Drama",
+      "runtime": "1h 59 min",
       "vote_average": 0.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
         "USA": {
-          "date": "2027-01-15",
-          "certification": "N/A"
+          "date": "2027-01-22",
+          "certification": "NR"
         }
       }
     },

@@ -2,52 +2,52 @@
   "updated_at": "2026-12-30",
   "jobs": [
     {
-      "job_id": "1124006_EUROPE_THEATER_T-15",
-      "dedupe_hash": "ea899caf6bcc",
-      "movie_id": 1124006,
+      "job_id": "1534221_USA_THEATER_WEEKLY-4",
+      "dedupe_hash": "3b8c46a48ae5",
+      "movie_id": 1534221,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "WEEKLY-4",
+      "days_left": -26,
+      "is_released": true,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1534221_USA_THEATER_WEEKLY-4.png",
+      "target_meta_path": "out/queue/1534221_USA_THEATER_WEEKLY-4.json",
+      "fields": {
+        "movie_name": "A Long Winter",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Fred Hechinger, Ebon Moss-Bachrach, Caitríona Balfe",
+        "genre": "Drama",
+        "runtime": "1h 59 min",
+        "rating": "R",
+        "imdb_rating": "9.0 (TMDb)"
+      },
+      "caption": "Movie Name: A Long Winter\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: Movies in Demand\nMain Cast: Fred Hechinger, Ebon Moss-Bachrach, Caitríona Balfe\nGenre: Drama\nRuntime: 1h 59 min\nRating: R\nIMDb Rating: 9.0 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1534221_EUROPE_THEATER_T-15",
+      "dedupe_hash": "e3c880413bb0",
+      "movie_id": 1534221,
       "region": "EUROPE",
       "window_type": "THEATER",
       "milestone": "T-15",
-      "days_left": 14,
+      "days_left": 16,
       "is_released": false,
       "template_id": "ceramic_slabs",
-      "target_image_path": "out/queue/1124006_EUROPE_THEATER_T-15.png",
-      "target_meta_path": "out/queue/1124006_EUROPE_THEATER_T-15.json",
+      "target_image_path": "out/queue/1534221_EUROPE_THEATER_T-15.png",
+      "target_meta_path": "out/queue/1534221_EUROPE_THEATER_T-15.json",
       "fields": {
-        "movie_name": "Lords of War",
-        "releasing_on": "Releasing on 13 January 2027",
+        "movie_name": "A Long Winter",
+        "releasing_on": "Releasing on 15 January 2027",
         "presented_by": "Movies in Demand",
-        "main_cast": "Nicolas Cage, Bill Skarsgård, Laura Harrier",
-        "genre": "Crime, Thriller",
-        "runtime": "1h 46 min",
-        "rating": "N/A",
-        "imdb_rating": "N/A"
-      },
-      "caption": "Movie Name: Lords of War\nReleasing on: Releasing on 13 January 2027\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: Nicolas Cage, Bill Skarsgård, Laura Harrier\nGenre: Crime, Thriller\nRuntime: 1h 46 min\nRating: N/A\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
-    },
-    {
-      "job_id": "1630464_USA_THEATER_WEEKLY-2",
-      "dedupe_hash": "a2f150ffd87c",
-      "movie_id": 1630464,
-      "region": "USA",
-      "window_type": "THEATER",
-      "milestone": "WEEKLY-2",
-      "days_left": -12,
-      "is_released": true,
-      "template_id": "swiss_navy",
-      "target_image_path": "out/queue/1630464_USA_THEATER_WEEKLY-2.png",
-      "target_meta_path": "out/queue/1630464_USA_THEATER_WEEKLY-2.json",
-      "fields": {
-        "movie_name": "Clarissa",
-        "releasing_on": "Available in Theaters / Cinema",
-        "presented_by": "Movies in Demand",
-        "main_cast": "Sophie Okonedo, David Oyelowo, India Amarteifio",
+        "main_cast": "Fred Hechinger, Ebon Moss-Bachrach, Caitríona Balfe",
         "genre": "Drama",
-        "runtime": "2h 15 min",
-        "rating": "R",
-        "imdb_rating": "8.0 (TMDb)"
+        "runtime": "1h 59 min",
+        "rating": "15",
+        "imdb_rating": "9.0 (TMDb)"
       },
-      "caption": "Movie Name: Clarissa\nStatus: Available in Theaters / Cinema\nRegion: USA (THEATER)\nPresented by: Movies in Demand\nMain Cast: Sophie Okonedo, David Oyelowo, India Amarteifio\nGenre: Drama\nRuntime: 2h 15 min\nRating: R\nIMDb Rating: 8.0 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+      "caption": "Movie Name: A Long Winter\nReleasing on: Releasing on 15 January 2027\nRegion: EUROPE (THEATER)\nPresented by: Movies in Demand\nMain Cast: Fred Hechinger, Ebon Moss-Bachrach, Caitríona Balfe\nGenre: Drama\nRuntime: 1h 59 min\nRating: 15\nIMDb Rating: 9.0 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
     }
   ]
 }
