@@ -719,6 +719,34 @@
         "WEEKLY-6"
       ],
       "last_weekly_date": "2026-12-30"
+    },
+    "1124006:USA:THEATER": {
+      "sent_milestones": [],
+      "last_weekly_date": null
+    },
+    "1124006:EUROPE:THEATER": {
+      "sent_milestones": [
+        "T-15"
+      ],
+      "last_weekly_date": null
+    },
+    "1365598:USA:THEATER": {
+      "sent_milestones": [],
+      "last_weekly_date": null
+    },
+    "1365598:EUROPE:THEATER": {
+      "sent_milestones": [],
+      "last_weekly_date": null
+    },
+    "1439881:USA:THEATER": {
+      "sent_milestones": [],
+      "last_weekly_date": null
+    },
+    "1630464:USA:THEATER": {
+      "sent_milestones": [
+        "WEEKLY-2"
+      ],
+      "last_weekly_date": "2026-12-30"
     }
   },
   "posted_files": {

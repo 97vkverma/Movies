@@ -57,7 +57,7 @@
       "main_cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen",
       "genre": "Adventure, Animation",
       "runtime": "1h 40 min",
-      "vote_average": 6.734,
+      "vote_average": 6.733,
       "ott_providers": "Netflix, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -72,28 +72,6 @@
         "INDIA": {
           "date": "2004-12-24",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 592831,
-      "title": "Megalopolis",
-      "release_date": "2024-09-25",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Adam Driver, Giancarlo Esposito, Nathalie Emmanuel",
-      "genre": "Science Fiction, Drama",
-      "runtime": "2h 18 min",
-      "vote_average": 5.11,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2024-09-27",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2024-09-25",
-          "certification": "TP"
         }
       }
     },
@@ -171,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.857,
+      "vote_average": 7.9,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -219,7 +197,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.528,
+      "vote_average": 6.5,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -263,7 +241,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.579,
+      "vote_average": 7.578,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -274,6 +252,28 @@
         "EUROPE": {
           "date": "2025-10-17",
           "certification": "15"
+        }
+      }
+    },
+    {
+      "id": 1078446,
+      "title": "Violent Night 2",
+      "release_date": "2026-12-02",
+      "presented_by": "Movies in Demand",
+      "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
+      "genre": "Action, Comedy",
+      "runtime": "1h 50 min",
+      "vote_average": 7.014,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-12-02",
+          "certification": "12"
         }
       }
     },
@@ -296,6 +296,28 @@
       }
     },
     {
+      "id": 1124006,
+      "title": "Lords of War",
+      "release_date": "2027-01-13",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Nicolas Cage, Bill Skarsgård, Laura Harrier",
+      "genre": "Crime, Thriller",
+      "runtime": "1h 46 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-22",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2027-01-13",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1170608,
       "title": "Dune: Part Three",
       "release_date": "2026-12-15",
@@ -303,7 +325,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.423,
+      "vote_average": 7.406,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -347,7 +369,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.852,
+      "vote_average": 6.866,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -380,32 +402,6 @@
         "USA": {
           "date": "2026-12-30",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1286656,
-      "title": "I Play Rocky",
-      "release_date": "2026-11-06",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
-      "genre": "Drama, History",
-      "runtime": "2h 08 min",
-      "vote_average": 8.186,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-11-06",
-          "certification": "PG-13"
-        },
-        "EUROPE": {
-          "date": "2026-11-06",
-          "certification": "12A"
-        },
-        "INDIA": {
-          "date": "2026-11-13",
-          "certification": "A"
         }
       }
     },
@@ -479,7 +475,7 @@
       "main_cast": "Mason Reeves, Channing Tatum, Gemma Chan",
       "genre": "Drama, Crime",
       "runtime": "2h 01 min",
-      "vote_average": 8.595,
+      "vote_average": 8.6,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -520,32 +516,6 @@
       }
     },
     {
-      "id": 1300968,
-      "title": "The Hunger Games: Sunrise on the Reaping",
-      "release_date": "2026-11-18",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Joseph Zada, Jesse Plemons, Mckenna Grace",
-      "genre": "Science Fiction, Action",
-      "runtime": "2h 39 min",
-      "vote_average": 7.603,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-11-20",
-          "certification": "PG-13"
-        },
-        "EUROPE": {
-          "date": "2026-11-18",
-          "certification": "12A"
-        },
-        "INDIA": {
-          "date": "2026-11-20",
-          "certification": "U/A 16+"
-        }
-      }
-    },
-    {
       "id": 1316999,
       "title": "Tangles",
       "release_date": "2026-11-27",
@@ -564,6 +534,28 @@
         "EUROPE": {
           "date": "2027-01-20",
           "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1365598,
+      "title": "Arnie & Barney",
+      "release_date": "2026-04-16",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Shane Dundas, David Collins, Somerset Arnold",
+      "genre": "Animation, Family",
+      "runtime": "1h 17 min",
+      "vote_average": 7.5,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-22",
+          "certification": "N/A"
+        },
+        "EUROPE": {
+          "date": "2026-09-03",
+          "certification": "0"
         }
       }
     },
@@ -608,28 +600,6 @@
       }
     },
     {
-      "id": 1380163,
-      "title": "Pendulum",
-      "release_date": "2026-12-31",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Joseph Gordon-Levitt, Phoebe Dynevor, Jena Malone",
-      "genre": "Mystery, Horror",
-      "runtime": "1h 49 min",
-      "vote_average": 10.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-01",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2027-01-01",
-          "certification": "15"
-        }
-      }
-    },
-    {
       "id": 1381273,
       "title": "Paper Tiger",
       "release_date": "2026-11-13",
@@ -637,7 +607,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.051,
+      "vote_average": 7.064,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -663,7 +633,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.212,
+      "vote_average": 7.2,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -689,7 +659,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 46 min",
-      "vote_average": 6.86,
+      "vote_average": 6.9,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -752,6 +722,24 @@
       }
     },
     {
+      "id": 1439881,
+      "title": "Imposters",
+      "release_date": "2027-01-22",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Jessica Rothe, Charlie Barnett, Yul Vazquez",
+      "genre": "Drama, Horror",
+      "runtime": "1h 42 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-22",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
       "id": 1440769,
       "title": "The Beekeeper 2",
       "release_date": "2027-01-13",
@@ -799,7 +787,7 @@
       "main_cast": "Pedro Pascal, Olivia Wilde, Eva Victor",
       "genre": "Music, Drama",
       "runtime": "2h 07 min",
-      "vote_average": 7.009,
+      "vote_average": 7.025,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -821,7 +809,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.314,
+      "vote_average": 7.298,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -847,7 +835,7 @@
       "main_cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck",
       "genre": "Drama, History",
       "runtime": "1h 48 min",
-      "vote_average": 8.122,
+      "vote_average": 8.2,
       "ott_providers": "Angel Studios",
       "ott_region": "US",
       "regions": {
@@ -887,7 +875,7 @@
       "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
       "genre": "Drama, Comedy",
       "runtime": "2h 21 min",
-      "vote_average": 7.25,
+      "vote_average": 7.2,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -975,7 +963,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.472,
+      "vote_average": 6.466,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -1022,6 +1010,24 @@
         "USA": {
           "date": "2027-01-15",
           "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1630464,
+      "title": "Clarissa",
+      "release_date": "2026-12-18",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Sophie Okonedo, David Oyelowo, India Amarteifio",
+      "genre": "Drama",
+      "runtime": "2h 15 min",
+      "vote_average": 8.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-18",
+          "certification": "R"
         }
       }
     },
