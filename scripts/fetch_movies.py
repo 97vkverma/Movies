@@ -7,6 +7,7 @@ import urllib.parse
 import urllib.request
 
 TMDB_API_KEY = os.environ.get("TMDB_API_KEY", "").strip()
+OMDB_API_KEY = os.environ.get("OMDB_API_KEY", "").strip()
 RULES_PATH = "config/page_rules.json"
 MOVIES_PATH = "data/movies.json"
 LEDGER_PATH = "data/state_ledger.json"
@@ -33,6 +34,48 @@ def tmdb_get(endpoint, params=None):
     req = urllib.request.Request(url, headers={"Accept": "application/json"})
     with urllib.request.urlopen(req, timeout=25) as resp:
         return json.loads(resp.read().decode("utf-8"))
+
+
+def clean_rating_value(val):
+    s = str(val or "").strip()
+    if not s or s.upper() in ("N/A", "NA", "NONE", "NULL", "TBA", "TBD", "-"):
+        return ""
+    return s
+
+
+def fetch_omdb_ratings(title, release_date="", imdb_id=""):
+    """Fetch real IMDb and Rotten Tomatoes ratings from OMDb when OMDB_API_KEY is configured."""
+    if not OMDB_API_KEY:
+        return {"imdb_rating": "", "rotten_tomatoes": "", "imdb_id": imdb_id or ""}
+    params = {"apikey": OMDB_API_KEY}
+    if imdb_id:
+        params["i"] = imdb_id
+    else:
+        params["t"] = title
+        if release_date and len(str(release_date)) >= 4:
+            params["y"] = str(release_date)[:4]
+    url = f"https://www.omdbapi.com/?{urllib.parse.urlencode(params)}"
+    try:
+        req = urllib.request.Request(url, headers={"Accept": "application/json"})
+        with urllib.request.urlopen(req, timeout=15) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+        if str(data.get("Response", "")).lower() != "true":
+            return {"imdb_rating": "", "rotten_tomatoes": "", "imdb_id": imdb_id or ""}
+        raw_imdb = clean_rating_value(data.get("imdbRating"))
+        imdb_rating = f"{raw_imdb}/10" if raw_imdb else ""
+        rotten_tomatoes = ""
+        for item in data.get("Ratings") or []:
+            if "rotten tomatoes" in str(item.get("Source", "")).lower():
+                rotten_tomatoes = clean_rating_value(item.get("Value"))
+                break
+        return {
+            "imdb_rating": imdb_rating,
+            "rotten_tomatoes": rotten_tomatoes,
+            "imdb_id": clean_rating_value(data.get("imdbID")) or imdb_id or "",
+        }
+    except Exception as exc:
+        print(f"WARN: OMDb lookup skipped for '{title}': {exc}", file=sys.stderr)
+        return {"imdb_rating": "", "rotten_tomatoes": "", "imdb_id": imdb_id or ""}
 
 
 def parse_date(date_str):
@@ -195,20 +238,38 @@ def evaluate_milestone(release_date, today, window_type, entry_state, max_active
 
 
 def build_caption(movie, region, window_type, status_line, template_id):
+    cast_val = str(movie.get("main_cast") or "").strip()
+    has_cast = bool(cast_val and not any(tok in cast_val.lower() for tok in ("cast tba", "tba", "n/a")))
+    genre_val = clean_rating_value(movie.get("genre"))
+    runtime_val = clean_rating_value(movie.get("runtime"))
+    cert_val = clean_rating_value(movie.get("rating"))
+    imdb_val = clean_rating_value(movie.get("imdb_rating"))
+    rt_val = clean_rating_value(movie.get("rotten_tomatoes"))
+
     if is_hindi_region(region):
         lines = [
             f"फ़िल्म का नाम: {movie['title']}",
             f"स्थिति: {status_line}",
             f"क्षेत्र: भारत ({'ओटीटी' if window_type == 'OTT' else 'सिनेमा'})",
             f"प्रस्तुतकर्ता: {movie['presented_by']}",
-            f"मुख्य कलाकार: {movie['main_cast']}",
-            f"शैली: {translate_genres_hi(movie['genre'])}",
-            f"अवधि: {movie['runtime']}",
-            f"प्रमाणपत्र: {movie['rating']}",
-            f"रेटिंग: {movie['imdb_rating']}",
+        ]
+        if has_cast:
+            lines.append(f"मुख्य कलाकार: {cast_val}")
+        if genre_val:
+            lines.append(f"शैली: {translate_genres_hi(genre_val)}")
+        if runtime_val:
+            lines.append(f"अवधि: {runtime_val}")
+        if cert_val:
+            lines.append(f"प्रमाणपत्र: {cert_val}")
+        if imdb_val:
+            lbl = "TMDb रेटिंग" if "tmdb" in imdb_val.lower() else "IMDb रेटिंग"
+            lines.append(f"{lbl}: {imdb_val}")
+        if rt_val:
+            lines.append(f"Rotten Tomatoes: {rt_val}")
+        lines.extend([
             "",
             "AI-सहायता प्राप्त सूचनात्मक ग्राफ़िक। #MoviesInDemand #HollywoodInHindi #CinemaUpdates",
-        ]
+        ])
         return "\n".join(lines)
 
     lines = [
@@ -216,14 +277,24 @@ def build_caption(movie, region, window_type, status_line, template_id):
         f"Releasing on: {status_line}" if not status_line.startswith("Available") else f"Status: {status_line}",
         f"Region: {region} ({window_type})",
         f"Presented by: {movie['presented_by']}",
-        f"Main Cast: {movie['main_cast']}",
-        f"Genre: {movie['genre']}",
-        f"Runtime: {movie['runtime']}",
-        f"Rating: {movie['rating']}",
-        f"IMDb Rating: {movie['imdb_rating']}",
+    ]
+    if has_cast:
+        lines.append(f"Main Cast: {cast_val}")
+    if genre_val:
+        lines.append(f"Genre: {genre_val}")
+    if runtime_val:
+        lines.append(f"Runtime: {runtime_val}")
+    if cert_val:
+        lines.append(f"Rating: {cert_val}")
+    if imdb_val:
+        lbl = "TMDb Rating" if "tmdb" in imdb_val.lower() else "IMDb Rating"
+        lines.append(f"{lbl}: {imdb_val}")
+    if rt_val:
+        lines.append(f"Rotten Tomatoes: {rt_val}")
+    lines.extend([
         "",
         "AI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood",
-    ]
+    ])
     return "\n".join(lines)
 
 
@@ -262,6 +333,11 @@ def main():
         credits = tmdb_get(f"/movie/{movie_id}/credits", {"language": "en-US"})
         rel_dates = tmdb_get(f"/movie/{movie_id}/release_dates")
         providers = tmdb_get(f"/movie/{movie_id}/watch/providers")
+        try:
+            ext_ids = tmdb_get(f"/movie/{movie_id}/external_ids")
+        except Exception:
+            ext_ids = {}
+        imdb_id = clean_rating_value(ext_ids.get("imdb_id") or details.get("imdb_id"))
 
         region_dates = extract_region_dates(rel_dates, europe_countries)
         if not region_dates:
@@ -279,7 +355,11 @@ def main():
         runtime_min = details.get("runtime")
         runtime_str = f"{runtime_min // 60}h {runtime_min % 60:02d} min" if runtime_min else "N/A"
         vote = details.get("vote_average")
-        imdb_rating_str = f"{vote:.1f} (TMDb)" if isinstance(vote, (int, float)) and vote > 0 else "N/A"
+        tmdb_rating_str = f"{vote:.1f}/10 (TMDb)" if isinstance(vote, (int, float)) and vote > 0 else ""
+        omdb = fetch_omdb_ratings(details.get("title", ""), details.get("release_date", ""), imdb_id)
+        imdb_id = omdb["imdb_id"] or imdb_id
+        imdb_rating_str = omdb["imdb_rating"] or tmdb_rating_str or ""
+        rotten_tomatoes_str = omdb["rotten_tomatoes"] or ""
         poster_path = details.get("poster_path") or ""
         backdrop_path = details.get("backdrop_path") or ""
         poster_url = f"https://image.tmdb.org/t/p/w780{poster_path}" if poster_path else ""
@@ -297,6 +377,9 @@ def main():
             "genre": genres,
             "runtime": runtime_str,
             "vote_average": vote,
+            "imdb_id": imdb_id or None,
+            "imdb_rating": imdb_rating_str or None,
+            "rotten_tomatoes": rotten_tomatoes_str or None,
             "overview": (details.get("overview") or "").strip(),
             "tagline": (details.get("tagline") or "").strip(),
             "poster_path": poster_path,
@@ -332,7 +415,9 @@ def main():
                 "genre": genres,
                 "runtime": runtime_str,
                 "rating": cert or "N/A",
+                "imdb_id": imdb_id,
                 "imdb_rating": imdb_rating_str,
+                "rotten_tomatoes": rotten_tomatoes_str,
                 "overview": movie_record["overview"],
                 "poster_url": poster_url,
                 "backdrop_url": backdrop_url,
@@ -355,7 +440,12 @@ def main():
                 "target_meta_path": f"out/queue/{job_id}.json",
                 "fields": movie_payload,
                 "caption": build_caption(
-                    {**movie_record, "rating": cert or "N/A", "imdb_rating": imdb_rating_str},
+                    {
+                        **movie_record,
+                        "rating": cert or "N/A",
+                        "imdb_rating": imdb_rating_str,
+                        "rotten_tomatoes": rotten_tomatoes_str,
+                    },
                     region,
                     "THEATER",
                     ev["status_line"],
@@ -399,7 +489,9 @@ def main():
                         "genre": genres,
                         "runtime": runtime_str,
                         "rating": "N/A",
+                        "imdb_id": imdb_id,
                         "imdb_rating": imdb_rating_str,
+                        "rotten_tomatoes": rotten_tomatoes_str,
                         "overview": movie_record["overview"],
                         "poster_url": poster_url,
                         "backdrop_url": backdrop_url,
@@ -407,7 +499,12 @@ def main():
                         "language": ott_lang,
                     },
                     "caption": build_caption(
-                        {**movie_record, "rating": "N/A", "imdb_rating": imdb_rating_str},
+                        {
+                            **movie_record,
+                            "rating": "N/A",
+                            "imdb_rating": imdb_rating_str,
+                            "rotten_tomatoes": rotten_tomatoes_str,
+                        },
                         ott_cc,
                         "OTT",
                         status_line,
