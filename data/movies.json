@@ -1,28 +1,6 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "movies": [
-    {
-      "id": 453,
-      "title": "A Beautiful Mind",
-      "release_date": "2001-12-14",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Russell Crowe, Jennifer Connelly, Ed Harris",
-      "genre": "Drama, Romance",
-      "runtime": "2h 16 min",
-      "vote_average": 7.854,
-      "ott_providers": "Amazon Prime Video, JioHotstar",
-      "ott_region": "IN",
-      "regions": {
-        "USA": {
-          "date": "2001-12-21",
-          "certification": "PG-13"
-        },
-        "EUROPE": {
-          "date": "2002-02-13",
-          "certification": "12"
-        }
-      }
-    },
     {
       "id": 1422,
       "title": "The Departed",
@@ -241,7 +219,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.524,
+      "vote_average": 6.528,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -300,28 +278,6 @@
       }
     },
     {
-      "id": 1078446,
-      "title": "Violent Night 2",
-      "release_date": "2026-12-02",
-      "presented_by": "Movies in Demand",
-      "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
-      "genre": "Action, Comedy",
-      "runtime": "1h 50 min",
-      "vote_average": 7.023,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-04",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2026-12-02",
-          "certification": "12"
-        }
-      }
-    },
-    {
       "id": 1091227,
       "title": "Hurricanna",
       "release_date": "2027-01-08",
@@ -347,7 +303,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.414,
+      "vote_average": 7.423,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -435,7 +391,7 @@
       "main_cast": "Anthony Ippolito, AnnaSophia Robb, P.J. Byrne",
       "genre": "Drama, History",
       "runtime": "2h 08 min",
-      "vote_average": 8.2,
+      "vote_average": 8.186,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -516,6 +472,28 @@
       }
     },
     {
+      "id": 1299329,
+      "title": "Josephine",
+      "release_date": "2026-11-19",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Mason Reeves, Channing Tatum, Gemma Chan",
+      "genre": "Drama, Crime",
+      "runtime": "2h 01 min",
+      "vote_average": 8.595,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-11-20",
+          "certification": "R"
+        },
+        "EUROPE": {
+          "date": "2026-11-20",
+          "certification": "18"
+        }
+      }
+    },
+    {
       "id": 1300926,
       "title": "The Angry Birds Movie 3",
       "release_date": "2026-12-23",
@@ -523,7 +501,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Adventure, Animation",
       "runtime": "1h 38 min",
-      "vote_average": 7.1,
+      "vote_average": 6.906,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -536,7 +514,7 @@
           "certification": "U"
         },
         "INDIA": {
-          "date": "2027-01-01",
+          "date": "2027-01-08",
           "certification": "N/A"
         }
       }
@@ -590,6 +568,28 @@
       }
     },
     {
+      "id": 1372443,
+      "title": "Mr. Irrelevant",
+      "release_date": "2026-12-24",
+      "presented_by": "Movies in Demand",
+      "main_cast": "David Corenswet, Isabel May, Michael Shannon",
+      "genre": "Drama",
+      "runtime": "2h 05 min",
+      "vote_average": 7.3,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-25",
+          "certification": "PG-13"
+        },
+        "EUROPE": {
+          "date": "2027-02-11",
+          "certification": "12"
+        }
+      }
+    },
+    {
       "id": 1379537,
       "title": "The Gallerist",
       "release_date": "2026-12-04",
@@ -637,7 +637,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.056,
+      "vote_average": 7.051,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -663,7 +663,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.2,
+      "vote_average": 7.212,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -689,7 +689,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 46 min",
-      "vote_average": 6.9,
+      "vote_average": 6.86,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -737,7 +737,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.6,
+      "vote_average": 7.615,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -799,7 +799,7 @@
       "main_cast": "Pedro Pascal, Olivia Wilde, Eva Victor",
       "genre": "Music, Drama",
       "runtime": "2h 07 min",
-      "vote_average": 6.991,
+      "vote_average": 7.009,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -821,7 +821,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.326,
+      "vote_average": 7.314,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -836,6 +836,24 @@
         "INDIA": {
           "date": "2026-11-25",
           "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1461490,
+      "title": "Hershey",
+      "release_date": "2026-11-25",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck",
+      "genre": "Drama, History",
+      "runtime": "1h 48 min",
+      "vote_average": 8.122,
+      "ott_providers": "Angel Studios",
+      "ott_region": "US",
+      "regions": {
+        "USA": {
+          "date": "2026-11-25",
+          "certification": "PG"
         }
       }
     },
@@ -869,7 +887,7 @@
       "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
       "genre": "Drama, Comedy",
       "runtime": "2h 21 min",
-      "vote_average": 7.2,
+      "vote_average": 7.25,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -957,7 +975,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.5,
+      "vote_average": 6.472,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -986,28 +1004,6 @@
         "USA": {
           "date": "2027-01-16",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1595124,
-      "title": "Steps",
-      "release_date": "2026-11-20",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Ali Wong, Amanda Seyfried, Stephanie Hsu",
-      "genre": "Animation, Family",
-      "runtime": "1h 47 min",
-      "vote_average": 7.464,
-      "ott_providers": "Netflix, Netflix Kids",
-      "ott_region": "IN",
-      "regions": {
-        "USA": {
-          "date": "2026-11-20",
-          "certification": "PG"
-        },
-        "EUROPE": {
-          "date": "2026-11-20",
-          "certification": "PG"
         }
       }
     },
@@ -1044,6 +1040,24 @@
         "USA": {
           "date": "2027-01-15",
           "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1692422,
+      "title": "The Watcher",
+      "release_date": "2026-12-18",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Dudley O'Shaughnessy, Jessie Mei Li, Lorenzo Richelmy",
+      "genre": "Drama, Thriller",
+      "runtime": "1h 47 min",
+      "vote_average": 7.091,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-18",
+          "certification": "NR"
         }
       }
     },
@@ -1181,6 +1195,42 @@
       "regions": {
         "USA": {
           "date": "2027-01-16",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1884240,
+      "title": "Doomsday Avengers",
+      "release_date": "2026-12-04",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
+      "genre": "Action, Fantasy",
+      "runtime": "1h 23 min",
+      "vote_average": 4.6,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2026-12-04",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1890369,
+      "title": "Gay Guy Straight Guy Situation",
+      "release_date": "2027-01-09",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Brian Jordan Alvarez, Peter Vack, Lila Jung",
+      "genre": "Comedy",
+      "runtime": "2h 05 min",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-09",
           "certification": "N/A"
         }
       }
