@@ -575,7 +575,9 @@
       "last_weekly_date": "2026-12-25"
     },
     "1544948:USA:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "T-15"
+      ],
       "last_weekly_date": null
     },
     "1595124:USA:THEATER": {
