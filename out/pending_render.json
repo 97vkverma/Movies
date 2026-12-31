@@ -1,4 +1,77 @@
 {
-  "updated_at": "2026-12-30",
-  "jobs": []
+  "updated_at": "2026-12-31",
+  "jobs": [
+    {
+      "job_id": "1260649_INDIA_THEATER_LAUNCH",
+      "dedupe_hash": "471b65a65a1c",
+      "movie_id": 1260649,
+      "region": "INDIA",
+      "window_type": "THEATER",
+      "milestone": "LAUNCH",
+      "days_left": 0,
+      "is_released": true,
+      "template_id": "woodcut_print",
+      "target_image_path": "out/queue/1260649_INDIA_THEATER_LAUNCH.png",
+      "target_meta_path": "out/queue/1260649_INDIA_THEATER_LAUNCH.json",
+      "fields": {
+        "movie_name": "Jumanji: Open World",
+        "releasing_on": "Available in Theaters / Cinema",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
+        "genre": "Adventure, Comedy",
+        "runtime": "2h 01 min",
+        "rating": "N/A",
+        "imdb_rating": "6.9 (TMDb)"
+      },
+      "caption": "Movie Name: Jumanji: Open World\nStatus: Available in Theaters / Cinema\nRegion: INDIA (THEATER)\nPresented by: Movies in Demand\nMain Cast: Dwayne Johnson, Kevin Hart, Jack Black\nGenre: Adventure, Comedy\nRuntime: 2h 01 min\nRating: N/A\nIMDb Rating: 6.9 (TMDb)\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1288248_USA_THEATER_T-7",
+      "dedupe_hash": "e2e13ed28c4c",
+      "movie_id": 1288248,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "T-7",
+      "days_left": 7,
+      "is_released": false,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1288248_USA_THEATER_T-7.png",
+      "target_meta_path": "out/queue/1288248_USA_THEATER_T-7.json",
+      "fields": {
+        "movie_name": "Trüebadour",
+        "releasing_on": "Releasing on 07 January 2027",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Ryan Bergara, Kevin Kreider, Matt Gottlieb",
+        "genre": "Science Fiction, Thriller",
+        "runtime": "1h 34 min",
+        "rating": "N/A",
+        "imdb_rating": "N/A"
+      },
+      "caption": "Movie Name: Trüebadour\nReleasing on: Releasing on 07 January 2027\nRegion: USA (THEATER)\nPresented by: Movies in Demand\nMain Cast: Ryan Bergara, Kevin Kreider, Matt Gottlieb\nGenre: Science Fiction, Thriller\nRuntime: 1h 34 min\nRating: N/A\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    },
+    {
+      "job_id": "1874718_USA_THEATER_T-15",
+      "dedupe_hash": "7c661a80942c",
+      "movie_id": 1874718,
+      "region": "USA",
+      "window_type": "THEATER",
+      "milestone": "T-15",
+      "days_left": 16,
+      "is_released": false,
+      "template_id": "swiss_navy",
+      "target_image_path": "out/queue/1874718_USA_THEATER_T-15.png",
+      "target_meta_path": "out/queue/1874718_USA_THEATER_T-15.json",
+      "fields": {
+        "movie_name": "What Remains",
+        "releasing_on": "Releasing on 16 January 2027",
+        "presented_by": "Movies in Demand",
+        "main_cast": "Cast TBA",
+        "genre": "Documentary",
+        "runtime": "0h 14 min",
+        "rating": "N/A",
+        "imdb_rating": "N/A"
+      },
+      "caption": "Movie Name: What Remains\nReleasing on: Releasing on 16 January 2027\nRegion: USA (THEATER)\nPresented by: Movies in Demand\nMain Cast: Cast TBA\nGenre: Documentary\nRuntime: 0h 14 min\nRating: N/A\nIMDb Rating: N/A\n\nAI-assisted informational graphic. #MovieInfo #CinemaSchedule #Hollywood"
+    }
+  ]
 }

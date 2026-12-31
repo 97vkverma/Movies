@@ -238,7 +238,9 @@
       "last_weekly_date": "2026-12-25"
     },
     "1260649:INDIA:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "LAUNCH"
+      ],
       "last_weekly_date": null
     },
     "1286030:USA:THEATER": {
@@ -276,7 +278,9 @@
       "last_weekly_date": null
     },
     "1288248:USA:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "T-7"
+      ],
       "last_weekly_date": null
     },
     "1300926:USA:THEATER": {
@@ -677,7 +681,9 @@
       "last_weekly_date": null
     },
     "1874718:USA:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "T-15"
+      ],
       "last_weekly_date": null
     },
     "1884240:USA:THEATER": {

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "movies": [
     {
       "id": 1422,
@@ -105,7 +105,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.6,
+      "vote_average": 8.594,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.86,
+      "vote_average": 7.858,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -171,7 +171,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.395,
+      "vote_average": 8.393,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -197,7 +197,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.522,
+      "vote_average": 6.51,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -241,7 +241,7 @@
       "main_cast": "Oscar Isaac, Jacob Elordi, Christoph Waltz",
       "genre": "Drama, Fantasy",
       "runtime": "2h 30 min",
-      "vote_average": 7.6,
+      "vote_average": 7.578,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -325,7 +325,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.406,
+      "vote_average": 7.4,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -387,7 +387,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.915,
+      "vote_average": 6.927,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -464,28 +464,6 @@
         "USA": {
           "date": "2027-01-07",
           "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1299329,
-      "title": "Josephine",
-      "release_date": "2026-11-19",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Mason Reeves, Channing Tatum, Gemma Chan",
-      "genre": "Drama, Crime",
-      "runtime": "2h 01 min",
-      "vote_average": 8.568,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-11-20",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2026-11-20",
-          "certification": "18"
         }
       }
     },
@@ -607,7 +585,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.1,
+      "vote_average": 7.06,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -659,7 +637,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 6.8,
+      "vote_average": 6.839,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -685,7 +663,7 @@
       "main_cast": "Deva Cassel, Jamie Ward, Jim Caviezel",
       "genre": "Drama, Thriller",
       "runtime": "1h 55 min",
-      "vote_average": 7.706,
+      "vote_average": 7.7,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -809,7 +787,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.289,
+      "vote_average": 7.238,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -985,7 +963,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.466,
+      "vote_average": 6.459,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
