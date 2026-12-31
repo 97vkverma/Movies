@@ -883,6 +883,11 @@
     "1421903_USA_THEATER_WEEKLY-1": {
       "fb_post_id": "1593707600482674_122104358013592686",
       "image_path": "out/queue/1421903_USA_THEATER_WEEKLY-1.png"
+    },
+    "1532610_EUROPE_THEATER_LAUNCH": {
+      "post_id": "1593707600482674_122108926017592686",
+      "posted_at": "2026-12-31T11:50:04.746935+00:00",
+      "source_meta": "1532610_EUROPE_THEATER_LAUNCH.json"
     }
   }
 }
