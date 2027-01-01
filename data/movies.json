@@ -105,7 +105,7 @@
       "main_cast": "Ryan Gosling, Sandra Hüller, James Ortiz",
       "genre": "Science Fiction, Adventure",
       "runtime": "2h 37 min",
-      "vote_average": 8.592,
+      "vote_average": 8.593,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.811,
+      "vote_average": 7.815,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -171,7 +171,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.394,
+      "vote_average": 8.393,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -197,7 +197,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.495,
+      "vote_average": 6.491,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -325,7 +325,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.411,
+      "vote_average": 7.4,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -475,7 +475,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Animation, Adventure",
       "runtime": "1h 38 min",
-      "vote_average": 6.639,
+      "vote_average": 6.775,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -585,7 +585,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.037,
+      "vote_average": 7.028,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -611,7 +611,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.345,
+      "vote_average": 7.367,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -685,7 +685,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.567,
+      "vote_average": 7.476,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -765,7 +765,7 @@
       "main_cast": "Pedro Pascal, Olivia Wilde, Eva Victor",
       "genre": "Music, Drama",
       "runtime": "2h 07 min",
-      "vote_average": 7.075,
+      "vote_average": 7.1,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -787,7 +787,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.244,
+      "vote_average": 7.253,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -919,7 +919,7 @@
       "main_cast": "Jack O'Connell, Guy Pearce, Claire Foy",
       "genre": "History, Drama",
       "runtime": "1h 56 min",
-      "vote_average": 6.3,
+      "vote_average": 6.267,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -991,24 +991,6 @@
       "regions": {
         "USA": {
           "date": "2027-01-16",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1563758,
-      "title": "The Panic",
-      "release_date": "2027-01-22",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Colm Meaney, Cary Elwes, Cristiana Dell'Anna",
-      "genre": "Drama",
-      "runtime": "2h 10 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-22",
           "certification": "N/A"
         }
       }
@@ -1195,7 +1177,7 @@
       "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
       "genre": "Action, Fantasy",
       "runtime": "1h 23 min",
-      "vote_average": 4.6,
+      "vote_average": 4.714,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
