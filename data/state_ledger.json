@@ -110,15 +110,17 @@
     },
     "940009:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "940009:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "940009:IN:OTT": {
       "sent_milestones": [
@@ -146,25 +148,29 @@
     },
     "1003596:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1003596:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1003596:INDIA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1029639:USA:THEATER": {
       "sent_milestones": [
-        "T-15"
+        "T-15",
+        "T-7"
       ],
       "last_weekly_date": null
     },
@@ -184,45 +190,52 @@
     },
     "1078446:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1078446:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1091227:USA:THEATER": {
       "sent_milestones": [
-        "T-15"
+        "T-15",
+        "T-7"
       ],
       "last_weekly_date": null
     },
     "1170608:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1170608:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1170608:INDIA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1213643:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-3"
+        "WEEKLY-3",
+        "WEEKLY-4"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1260649:USA:THEATER": {
       "sent_milestones": [
@@ -233,15 +246,17 @@
     },
     "1260649:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1260649:INDIA:THEATER": {
       "sent_milestones": [
-        "LAUNCH"
+        "LAUNCH",
+        "WEEKLY-1"
       ],
-      "last_weekly_date": null
+      "last_weekly_date": "2027-01-01"
     },
     "1286030:USA:THEATER": {
       "sent_milestones": [
@@ -269,9 +284,10 @@
     },
     "1287365:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-8"
+        "WEEKLY-8",
+        "WEEKLY-9"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1287365:EUROPE:THEATER": {
       "sent_milestones": [],
@@ -285,15 +301,17 @@
     },
     "1300926:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1300926:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1300926:INDIA:THEATER": {
       "sent_milestones": [
@@ -321,9 +339,10 @@
     },
     "1316999:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1316999:EUROPE:THEATER": {
       "sent_milestones": [],
@@ -342,9 +361,10 @@
     },
     "1379537:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1379537:IN:OTT": {
       "sent_milestones": [
@@ -366,27 +386,31 @@
     },
     "1381273:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-7"
+        "WEEKLY-7",
+        "WEEKLY-8"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1381273:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1381273:INDIA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1391239:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-3"
+        "WEEKLY-3",
+        "WEEKLY-4"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1391239:EUROPE:THEATER": {
       "sent_milestones": [
@@ -403,27 +427,31 @@
     },
     "1400336:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1400336:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1400336:INDIA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1408207:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-3"
+        "WEEKLY-3",
+        "WEEKLY-4"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1408207:EUROPE:THEATER": {
       "sent_milestones": [
@@ -441,7 +469,8 @@
     },
     "1421903:EUROPE:THEATER": {
       "sent_milestones": [
-        "T-7"
+        "T-7",
+        "LAUNCH"
       ],
       "last_weekly_date": null
     },
@@ -465,21 +494,24 @@
     },
     "1452168:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1452168:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1457866:WORLDWIDE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1457866:IN:OTT": {
       "sent_milestones": [
@@ -489,9 +521,10 @@
     },
     "1461490:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1461490:US:OTT": {
       "sent_milestones": [
@@ -501,9 +534,10 @@
     },
     "1473784:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-3"
+        "WEEKLY-3",
+        "WEEKLY-4"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1473784:EUROPE:THEATER": {
       "sent_milestones": [],
@@ -522,7 +556,8 @@
     },
     "1492198:INDIA:THEATER": {
       "sent_milestones": [
-        "T-15"
+        "T-15",
+        "T-7"
       ],
       "last_weekly_date": null
     },
@@ -552,27 +587,31 @@
     },
     "1532610:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-3"
+        "WEEKLY-3",
+        "WEEKLY-4"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1532610:EUROPE:THEATER": {
       "sent_milestones": [
-        "T-7"
+        "T-7",
+        "LAUNCH"
       ],
       "last_weekly_date": null
     },
     "1538497:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1538497:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-5"
+        "WEEKLY-5",
+        "WEEKLY-6"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1544948:USA:THEATER": {
       "sent_milestones": [
@@ -626,9 +665,10 @@
     },
     "1692422:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-2"
+        "WEEKLY-2",
+        "WEEKLY-3"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1732420:USA:THEATER": {
       "sent_milestones": [],
@@ -636,9 +676,10 @@
     },
     "1732420:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-6"
+        "WEEKLY-6",
+        "WEEKLY-7"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1804909:USA:THEATER": {
       "sent_milestones": [
@@ -654,9 +695,10 @@
     },
     "1804914:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-6"
+        "WEEKLY-6",
+        "WEEKLY-7"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1805774:USA:THEATER": {
       "sent_milestones": [
@@ -672,9 +714,10 @@
     },
     "1806775:EUROPE:THEATER": {
       "sent_milestones": [
-        "WEEKLY-6"
+        "WEEKLY-6",
+        "WEEKLY-7"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1809664:USA:THEATER": {
       "sent_milestones": [
@@ -690,9 +733,10 @@
     },
     "1884240:USA:THEATER": {
       "sent_milestones": [
-        "WEEKLY-4"
+        "WEEKLY-4",
+        "WEEKLY-5"
       ],
-      "last_weekly_date": "2026-12-25"
+      "last_weekly_date": "2027-01-01"
     },
     "1616344:USA:THEATER": {
       "sent_milestones": [
