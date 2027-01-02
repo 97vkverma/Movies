@@ -9,7 +9,7 @@
       "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
       "genre": "Drama, Thriller",
       "runtime": "2h 31 min",
-      "vote_average": 8.161,
+      "vote_average": 8.162,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.818,
+      "vote_average": 7.819,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -171,7 +171,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.391,
+      "vote_average": 8.4,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -197,7 +197,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.471,
+      "vote_average": 6.472,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -263,7 +263,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 7.0,
+      "vote_average": 6.964,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -453,7 +453,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Animation, Adventure",
       "runtime": "1h 38 min",
-      "vote_average": 6.9,
+      "vote_average": 6.833,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -563,7 +563,7 @@
       "main_cast": "Adam Driver, Miles Teller, Scarlett Johansson",
       "genre": "Crime, Drama",
       "runtime": "1h 55 min",
-      "vote_average": 7.025,
+      "vote_average": 7.031,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -615,7 +615,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 6.7,
+      "vote_average": 6.709,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -641,7 +641,7 @@
       "main_cast": "Deva Cassel, Jamie Ward, Jim Caviezel",
       "genre": "Drama, Thriller",
       "runtime": "1h 55 min",
-      "vote_average": 7.7,
+      "vote_average": 7.778,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -663,7 +663,7 @@
       "main_cast": "Aaron Taylor-Johnson, Willem Dafoe, Lily-Rose Depp",
       "genre": "Horror",
       "runtime": "2h 01 min",
-      "vote_average": 7.426,
+      "vote_average": 7.5,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -941,7 +941,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.507,
+      "vote_average": 6.484,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -951,6 +951,24 @@
         },
         "EUROPE": {
           "date": "2026-11-25",
+          "certification": "N/A"
+        }
+      }
+    },
+    {
+      "id": 1544948,
+      "title": "Holy Father",
+      "release_date": "2027-01-16",
+      "presented_by": "Movies in Demand",
+      "main_cast": "Eric Roberts, Mario Lirette, Robert Gunton",
+      "genre": "Horror",
+      "runtime": "N/A",
+      "vote_average": 0.0,
+      "ott_providers": null,
+      "ott_region": null,
+      "regions": {
+        "USA": {
+          "date": "2027-01-16",
           "certification": "N/A"
         }
       }
@@ -1143,24 +1161,6 @@
       "regions": {
         "USA": {
           "date": "2026-12-04",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
-      "id": 1890369,
-      "title": "Gay Guy Straight Guy Situation",
-      "release_date": "2027-01-09",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Brian Jordan Alvarez, Peter Vack, Lila Jung",
-      "genre": "Comedy",
-      "runtime": "2h 05 min",
-      "vote_average": 0.0,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2027-01-09",
           "certification": "N/A"
         }
       }
