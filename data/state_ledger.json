@@ -240,9 +240,10 @@
     "1260649:USA:THEATER": {
       "sent_milestones": [
         "LAUNCH",
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-26"
+      "last_weekly_date": "2027-01-02"
     },
     "1260649:EUROPE:THEATER": {
       "sent_milestones": [
@@ -351,9 +352,10 @@
     "1372443:USA:THEATER": {
       "sent_milestones": [
         "LAUNCH",
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-26"
+      "last_weekly_date": "2027-01-02"
     },
     "1372443:EUROPE:THEATER": {
       "sent_milestones": [],
@@ -456,23 +458,26 @@
     "1408207:EUROPE:THEATER": {
       "sent_milestones": [
         "LAUNCH",
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-26"
+      "last_weekly_date": "2027-01-02"
     },
     "1421903:USA:THEATER": {
       "sent_milestones": [
         "LAUNCH",
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-26"
+      "last_weekly_date": "2027-01-02"
     },
     "1421903:EUROPE:THEATER": {
       "sent_milestones": [
         "T-7",
-        "LAUNCH"
+        "LAUNCH",
+        "WEEKLY-1"
       ],
-      "last_weekly_date": null
+      "last_weekly_date": "2027-01-02"
     },
     "1440769:USA:THEATER": {
       "sent_milestones": [
@@ -546,12 +551,15 @@
     "1492198:USA:THEATER": {
       "sent_milestones": [
         "LAUNCH",
-        "WEEKLY-1"
+        "WEEKLY-1",
+        "WEEKLY-2"
       ],
-      "last_weekly_date": "2026-12-26"
+      "last_weekly_date": "2027-01-02"
     },
     "1492198:EUROPE:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "T-15"
+      ],
       "last_weekly_date": null
     },
     "1492198:INDIA:THEATER": {
@@ -595,9 +603,10 @@
     "1532610:EUROPE:THEATER": {
       "sent_milestones": [
         "T-7",
-        "LAUNCH"
+        "LAUNCH",
+        "WEEKLY-1"
       ],
-      "last_weekly_date": null
+      "last_weekly_date": "2027-01-02"
     },
     "1538497:USA:THEATER": {
       "sent_milestones": [
@@ -757,7 +766,9 @@
       "last_weekly_date": "2026-12-27"
     },
     "1890369:USA:THEATER": {
-      "sent_milestones": [],
+      "sent_milestones": [
+        "T-7"
+      ],
       "last_weekly_date": null
     },
     "1299329:USA:THEATER": {

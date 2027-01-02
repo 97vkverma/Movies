@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "movies": [
     {
       "id": 1422,
@@ -9,7 +9,7 @@
       "main_cast": "Leonardo DiCaprio, Matt Damon, Jack Nicholson",
       "genre": "Drama, Thriller",
       "runtime": "2h 31 min",
-      "vote_average": 8.162,
+      "vote_average": 8.161,
       "ott_providers": "Amazon Prime Video, Amazon Prime Video with Ads",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.811,
+      "vote_average": 7.818,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -171,7 +171,7 @@
       "main_cast": "Tom Holland, Sadie Sink, Tramell Tillman",
       "genre": "Science Fiction, Action",
       "runtime": "2h 25 min",
-      "vote_average": 8.4,
+      "vote_average": 8.391,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -197,7 +197,7 @@
       "main_cast": "Robert Downey Jr., Chris Evans, Chris Hemsworth",
       "genre": "Science Fiction, Action",
       "runtime": "2h 32 min",
-      "vote_average": 6.5,
+      "vote_average": 6.471,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -263,7 +263,7 @@
       "main_cast": "David Harbour, Jared Harris, Daniela Melchior",
       "genre": "Action, Comedy",
       "runtime": "1h 50 min",
-      "vote_average": 6.964,
+      "vote_average": 7.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -325,7 +325,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.4,
+      "vote_average": 7.397,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -387,7 +387,7 @@
       "main_cast": "Dwayne Johnson, Kevin Hart, Jack Black",
       "genre": "Adventure, Comedy",
       "runtime": "2h 01 min",
-      "vote_average": 6.897,
+      "vote_average": 6.879,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -453,7 +453,7 @@
       "main_cast": "Jason Sudeikis, Josh Gad, Rachel Bloom",
       "genre": "Animation, Adventure",
       "runtime": "1h 38 min",
-      "vote_average": 7.1,
+      "vote_average": 6.9,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -545,7 +545,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.023,
+      "vote_average": 6.04,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -589,7 +589,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.4,
+      "vote_average": 7.38,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -765,7 +765,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.257,
+      "vote_average": 7.246,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -791,7 +791,7 @@
       "main_cast": "Finn Wittrock, Alexandra Daddario, Alan Ruck",
       "genre": "Drama, History",
       "runtime": "1h 48 min",
-      "vote_average": 8.2,
+      "vote_average": 8.088,
       "ott_providers": "Angel Studios",
       "ott_region": "US",
       "regions": {
@@ -828,7 +828,7 @@
       "title": "Artificial",
       "release_date": "2026-12-25",
       "presented_by": "Movies in Demand",
-      "main_cast": "Andrew Garfield, Yura Borisov, Jason Schwartzman",
+      "main_cast": "Yura Borisov, Andrew Garfield, Jason Schwartzman",
       "genre": "Drama, Comedy",
       "runtime": "2h 21 min",
       "vote_average": 7.3,
@@ -897,7 +897,7 @@
       "main_cast": "Jack O'Connell, Guy Pearce, Claire Foy",
       "genre": "History, Drama",
       "runtime": "1h 56 min",
-      "vote_average": 6.267,
+      "vote_average": 6.313,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -956,19 +956,19 @@
       }
     },
     {
-      "id": 1544948,
-      "title": "Holy Father",
-      "release_date": "2027-01-16",
+      "id": 1563758,
+      "title": "The Panic",
+      "release_date": "2027-01-22",
       "presented_by": "Movies in Demand",
-      "main_cast": "Eric Roberts, Mario Lirette, Robert Gunton",
-      "genre": "Horror",
-      "runtime": "N/A",
+      "main_cast": "Colm Meaney, Cary Elwes, Cristiana Dell'Anna",
+      "genre": "Drama",
+      "runtime": "2h 10 min",
       "vote_average": 0.0,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
         "USA": {
-          "date": "2027-01-16",
+          "date": "2027-01-22",
           "certification": "N/A"
         }
       }
@@ -1137,7 +1137,7 @@
       "main_cast": "Eli Cottle, Sydney Culbertson, Olivia Garcia",
       "genre": "Action, Fantasy",
       "runtime": "1h 23 min",
-      "vote_average": 4.714,
+      "vote_average": 4.7,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
