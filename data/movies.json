@@ -57,7 +57,7 @@
       "main_cast": "Tom Hanks, Leslie Zemeckis, Eddie Deezen",
       "genre": "Adventure, Animation",
       "runtime": "1h 40 min",
-      "vote_average": 6.734,
+      "vote_average": 6.733,
       "ott_providers": "Netflix, JioHotstar",
       "ott_region": "IN",
       "regions": {
@@ -149,7 +149,7 @@
       "main_cast": "Sam Rockwell, Scarlett Johansson, Tom Waits",
       "genre": "Animation, Science Fiction",
       "runtime": "2h 00 min",
-      "vote_average": 7.819,
+      "vote_average": 7.823,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -325,7 +325,7 @@
       "main_cast": "Timothée Chalamet, Zendaya, Jason Momoa",
       "genre": "Science Fiction, Drama",
       "runtime": "2h 31 min",
-      "vote_average": 7.398,
+      "vote_average": 7.387,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -545,7 +545,7 @@
       "main_cast": "Natalie Portman, Jenna Ortega, Catherine Zeta-Jones",
       "genre": "Comedy, Drama",
       "runtime": "1h 29 min",
-      "vote_average": 6.04,
+      "vote_average": 6.0,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -589,7 +589,7 @@
       "main_cast": "Julianne Moore, Paul Giamatti, Halle Bailey",
       "genre": "Music, Comedy",
       "runtime": "1h 45 min",
-      "vote_average": 7.4,
+      "vote_average": 7.404,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -615,7 +615,7 @@
       "main_cast": "Ben Stiller, Ariana Grande, Robert De Niro",
       "genre": "Comedy, Romance",
       "runtime": "1h 45 min",
-      "vote_average": 6.709,
+      "vote_average": 6.72,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -641,7 +641,7 @@
       "main_cast": "Deva Cassel, Jamie Ward, Jim Caviezel",
       "genre": "Drama, Thriller",
       "runtime": "1h 55 min",
-      "vote_average": 7.778,
+      "vote_average": 7.8,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -765,7 +765,7 @@
       "main_cast": "Brad Pitt, Elizabeth Debicki, Scott Caan",
       "genre": "Comedy, Crime",
       "runtime": "2h 23 min",
-      "vote_average": 7.249,
+      "vote_average": 7.242,
       "ott_providers": "Netflix",
       "ott_region": "IN",
       "regions": {
@@ -831,7 +831,7 @@
       "main_cast": "Yura Borisov, Andrew Garfield, Jason Schwartzman",
       "genre": "Drama, Comedy",
       "runtime": "2h 21 min",
-      "vote_average": 7.3,
+      "vote_average": 7.714,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
@@ -890,28 +890,6 @@
       }
     },
     {
-      "id": 1532610,
-      "title": "INK",
-      "release_date": "2026-12-10",
-      "presented_by": "Movies in Demand",
-      "main_cast": "Jack O'Connell, Guy Pearce, Claire Foy",
-      "genre": "History, Drama",
-      "runtime": "1h 56 min",
-      "vote_average": 6.313,
-      "ott_providers": null,
-      "ott_region": null,
-      "regions": {
-        "USA": {
-          "date": "2026-12-11",
-          "certification": "R"
-        },
-        "EUROPE": {
-          "date": "2027-01-01",
-          "certification": "N/A"
-        }
-      }
-    },
-    {
       "id": 1534221,
       "title": "A Long Winter",
       "release_date": "2026-12-04",
@@ -941,7 +919,7 @@
       "main_cast": "Hailee Steinfeld, Rashida Jones, Jodie Foster",
       "genre": "Animation, Adventure",
       "runtime": "1h 43 min",
-      "vote_average": 6.484,
+      "vote_average": 6.503,
       "ott_providers": null,
       "ott_region": null,
       "regions": {
